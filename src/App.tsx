@@ -1,8 +1,8 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  Activity, BookOpen, Bookmark, Check, ChevronLeft, ChevronRight, Clock3,
-  GraduationCap, HeartPulse, Home, Layers, Library, ListChecks, Moon, Play,
-  RotateCcw, Search, Shuffle, Sun, Target, Trash2, Trophy, X,
+  Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
+  Flame, GraduationCap, HeartPulse, Home, Layers, Library, ListChecks, Moon, Play,
+  RotateCcw, Search, Shuffle, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
@@ -28,6 +28,60 @@ function loadSessions(): Session[] {
   try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; }
 }
 
+/* ---------- source identity: gradient + icon per source ---------- */
+const PALETTES: [string, string][] = [
+  ["#0a84ff", "#5e5ce6"], ["#ff375f", "#ff9f0a"], ["#30d158", "#64d2ff"],
+  ["#bf5af2", "#ff375f"], ["#64d2ff", "#0a84ff"], ["#ff9f0a", "#ffd60a"],
+  ["#5e5ce6", "#bf5af2"], ["#30d158", "#0a84ff"], ["#ff6482", "#bf5af2"],
+  ["#64d2ff", "#30d158"],
+];
+const ICONS = [HeartPulse, Brain, Stethoscope, Activity, Zap, GraduationCap, Layers, Sparkles, BookOpen, Target];
+function sourceMeta(id: string) {
+  let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  const [a, b] = PALETTES[h % PALETTES.length];
+  return { grad: `linear-gradient(135deg, ${a}, ${b})`, a, b, Icon: ICONS[h % ICONS.length] };
+}
+
+/* ---------- animated primitives ---------- */
+function CountUp({ value, suffix = "" }: { value: number; suffix?: string }) {
+  const [n, setN] = useState(0);
+  const raf = useRef<number>();
+  useEffect(() => {
+    const t0 = performance.now(), dur = 1100;
+    const tick = (t: number) => {
+      const p = Math.min((t - t0) / dur, 1);
+      setN(Math.round(value * (1 - Math.pow(1 - p, 4))));
+      if (p < 1) raf.current = requestAnimationFrame(tick);
+    };
+    raf.current = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf.current!);
+  }, [value]);
+  return <>{n.toLocaleString()}{suffix}</>;
+}
+
+function Ring({ value, size = 132, stroke = 13, children }: { value: number; size?: number; stroke?: number; children?: React.ReactNode }) {
+  const r = (size - stroke) / 2, c = 2 * Math.PI * r;
+  const [shown, setShown] = useState(0);
+  useEffect(() => { const t = setTimeout(() => setShown(value), 120); return () => clearTimeout(t); }, [value]);
+  return (
+    <div className="ring" style={{ width: size, height: size }}>
+      <svg width={size} height={size}>
+        <defs>
+          <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#64d2ff" /><stop offset="55%" stopColor="#0a84ff" /><stop offset="100%" stopColor="#bf5af2" />
+          </linearGradient>
+        </defs>
+        <circle cx={size / 2} cy={size / 2} r={r} className="ring-track" strokeWidth={stroke} />
+        <circle cx={size / 2} cy={size / 2} r={r} className="ring-fill" strokeWidth={stroke}
+          strokeDasharray={c} strokeDashoffset={c - (c * Math.min(shown, 100)) / 100} />
+      </svg>
+      <div className="ring-center">{children}</div>
+    </div>
+  );
+}
+
+const stagger = (i: number) => ({ animationDelay: `${Math.min(i * 70, 560)}ms` } as React.CSSProperties);
+
 export default function App() {
   const [tab, setTab] = useState<Tab>("today");
   const [sessions, setSessions] = useState<Session[]>(loadSessions);
@@ -52,7 +106,8 @@ export default function App() {
       if (seen.has(+id)) return; seen.add(+id);
       if (p.state === "correct" || p.state === "incorrect") { answered++; if (p.state === "correct") correct++; }
     }));
-    return { answered, correct, accuracy: pct(correct, answered) };
+    const days = new Set(sessions.map((s) => s.updatedAt.slice(0, 10)));
+    return { answered, correct, accuracy: pct(correct, answered), activeDays: days.size };
   }, [sessions]);
 
   const start = (group: ExamGroup, subCat: string, mode: Mode, random: boolean) => {
@@ -73,49 +128,76 @@ export default function App() {
 
   const sections = [...new Set(examGroups.map((g) => g.section))];
   const filtered = examGroups.filter((g) => (g.label + g.description).toLowerCase().includes(query.toLowerCase()));
+  const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  const featured = ["prep-2026", "mcckap-2023", "study-all", "critical-thinking-quiz"]
+    .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
+  const continueSessions = sessions.filter((s) => s.status === "active").slice(0, 3);
+  const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
+  const tabIndex = tabs.findIndex(([id]) => id === tab);
 
   return (
     <div className="app">
-      <main className="screen">
+      <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
+      <main className="screen" key={tab}>
         {tab === "today" && (
           <>
-            <header className="large-title">
-              <p className="eyebrow">Pediatric Critical Care</p>
-              <h1>Know what<br />comes next.</h1>
-              <p className="subtitle">{allQuestions.length.toLocaleString()} questions · explanations · offline</p>
+            <header className="hero rise" style={stagger(0)}>
+              <p className="eyebrow">{today}</p>
+              <h1>Know what<br /><span className="grad-text">comes next.</span></h1>
+              <p className="subtitle">Pediatric critical care · {allQuestions.length.toLocaleString()} questions · offline</p>
             </header>
 
-            <section className="hero-card">
-              <div className="hero-icon"><HeartPulse size={26} /></div>
-              <div>
+            <section className="hero-card rise" style={stagger(1)}>
+              <Ring value={stats.accuracy}>
+                <strong><CountUp value={stats.accuracy} suffix="%" /></strong>
+                <small>Accuracy</small>
+              </Ring>
+              <div className="hero-copy">
                 <h2>{stats.answered ? "Keep the momentum" : "Start your review"}</h2>
-                <p>{stats.answered ? `${stats.answered} answered · ${stats.accuracy}% accuracy` : "Pick a source and practice at your pace."}</p>
+                <p>{stats.answered
+                  ? `${stats.correct} correct of ${stats.answered} answered. Pick up where you left off.`
+                  : "Board-style PICU questions with clear explanations, at your pace."}</p>
+                <button className="pill-btn" onClick={() => setTab("library")}>
+                  <Play size={15} fill="currentColor" /> {stats.answered ? "Continue" : "Practice now"}
+                </button>
               </div>
-              <button className="pill-btn" onClick={() => setTab("library")}><Play size={16} fill="currentColor" /> Practice</button>
             </section>
 
             <div className="stat-grid">
-              <Stat icon={<Layers />} value={allQuestions.length.toLocaleString()} label="Questions" />
-              <Stat icon={<Target />} value={`${stats.accuracy}%`} label="Accuracy" />
-              <Stat icon={<ListChecks />} value={String(stats.answered)} label="Answered" />
+              {[
+                { icon: <Layers size={19} />, v: allQuestions.length, label: "Questions", tint: "#0a84ff" },
+                { icon: <ListChecks size={19} />, v: stats.answered, label: "Answered", tint: "#30d158" },
+                { icon: <Flame size={19} />, v: stats.activeDays, label: "Active days", tint: "#ff9f0a" },
+              ].map((s, i) => (
+                <div className="stat glass rise" key={s.label} style={stagger(2 + i)}>
+                  <span className="stat-icon" style={{ background: s.tint }}>{s.icon}</span>
+                  <strong><CountUp value={s.v} /></strong><small>{s.label}</small>
+                </div>
+              ))}
             </div>
 
-            {sessions.filter((s) => s.status === "active").length > 0 && (
+            {continueSessions.length > 0 && (
               <>
-                <h3 className="section-title">Continue</h3>
-                <div className="grouped">
-                  {sessions.filter((s) => s.status === "active").slice(0, 3).map((s) => (
-                    <SessionRow key={s.id} s={s} onOpen={() => setActiveId(s.id)} />
-                  ))}
+                <h3 className="section-title rise" style={stagger(5)}>Continue</h3>
+                <div className="grouped glass rise" style={stagger(6)}>
+                  {continueSessions.map((s) => <SessionRow key={s.id} s={s} onOpen={() => setActiveId(s.id)} />)}
                 </div>
               </>
             )}
 
-            <h3 className="section-title">Featured</h3>
-            <div className="grouped">
-              {["prep-2026", "mcckap-2023", "study-all"].map((id) => {
-                const g = examGroups.find((x) => x.id === id)!;
-                return <GroupRow key={id} g={g} count={counts.get(id) || 0} onOpen={() => setSetup(g)} />;
+            <h3 className="section-title rise" style={stagger(7)}>Featured sources</h3>
+            <div className="featured-scroll rise" style={stagger(8)}>
+              {featured.map((g) => {
+                const m = sourceMeta(g.id);
+                return (
+                  <button key={g.id} className="feature-card" style={{ background: m.grad }} onClick={() => setSetup(g)}>
+                    <span className="feature-glow" />
+                    <span className="feature-icon"><m.Icon size={24} /></span>
+                    <strong>{g.label}</strong>
+                    <small>{g.description}</small>
+                    <span className="feature-count">{(counts.get(g.id) || 0).toLocaleString()} questions <ChevronRight size={14} /></span>
+                  </button>
+                );
               })}
             </div>
           </>
@@ -123,27 +205,41 @@ export default function App() {
 
         {tab === "library" && (
           <>
-            <header className="large-title"><h1>Library</h1><p className="subtitle">Choose a source to review.</p></header>
-            <label className="search"><Search size={18} /><input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search sources" /></label>
-            {sections.map((sec) => {
+            <header className="large-title rise" style={stagger(0)}>
+              <p className="eyebrow">All sources</p><h1>Library</h1>
+              <p className="subtitle">Choose a source to review.</p>
+            </header>
+            <label className="search glass rise" style={stagger(1)}>
+              <Search size={18} />
+              <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search sources" />
+              {query && <button aria-label="Clear" onClick={() => setQuery("")}><X size={16} /></button>}
+            </label>
+            {sections.map((sec, si) => {
               const items = filtered.filter((g) => g.section === sec && (counts.get(g.id) || 0) > 0);
               if (!items.length) return null;
               return (
-                <div key={sec}>
+                <div key={sec} className="rise" style={stagger(2 + si)}>
                   <h3 className="section-title">{sec}</h3>
-                  <div className="grouped">{items.map((g) => <GroupRow key={g.id} g={g} count={counts.get(g.id) || 0} onOpen={() => setSetup(g)} />)}</div>
+                  <div className="grouped glass">
+                    {items.map((g) => <GroupRow key={g.id} g={g} count={counts.get(g.id) || 0} onOpen={() => setSetup(g)} />)}
+                  </div>
                 </div>
               );
             })}
+            {filtered.length === 0 && <div className="empty"><Search size={34} /><p>No sources match “{query}”.</p></div>}
           </>
         )}
 
         {tab === "sessions" && (
           <>
-            <header className="large-title"><h1>Sessions</h1><p className="subtitle">Saved on this device.</p></header>
+            <header className="large-title rise" style={stagger(0)}>
+              <p className="eyebrow">Your progress</p><h1>Sessions</h1>
+              <p className="subtitle">Saved on this device.</p>
+            </header>
             {sessions.length === 0
-              ? <div className="empty"><Clock3 size={34} /><p>No sessions yet.<br />Start one from the Library.</p></div>
-              : <div className="grouped">{sessions.map((s) => (
+              ? <div className="empty rise" style={stagger(1)}><span className="empty-icon"><Clock3 size={30} /></span><p>No sessions yet.<br />Start one from the Library.</p>
+                  <button className="pill-btn dark" onClick={() => setTab("library")}><Play size={15} fill="currentColor" /> Browse sources</button></div>
+              : <div className="grouped glass rise" style={stagger(1)}>{sessions.map((s) => (
                   <SessionRow key={s.id} s={s} onOpen={() => setActiveId(s.id)}
                     onDelete={() => setSessions((p) => p.filter((x) => x.id !== s.id))} />
                 ))}</div>}
@@ -152,31 +248,34 @@ export default function App() {
 
         {tab === "more" && (
           <>
-            <header className="large-title"><h1>More</h1></header>
-            <div className="grouped">
+            <header className="large-title rise" style={stagger(0)}>
+              <p className="eyebrow">Settings</p><h1>More</h1>
+            </header>
+            <div className="grouped glass rise" style={stagger(1)}>
               <button className="row" onClick={() => setDark(!dark)}>
-                <span className="row-icon">{dark ? <Sun size={19} /> : <Moon size={19} />}</span>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#5e5ce6,#bf5af2)" }}>{dark ? <Sun size={18} /> : <Moon size={18} />}</span>
                 <span className="row-main"><strong>Appearance</strong><small>{dark ? "Dark" : "Light"}</small></span>
-                <ChevronRight size={18} className="chev" />
+                <span className={`switch ${dark ? "on" : ""}`}><i /></span>
               </button>
               <div className="row static">
-                <span className="row-icon"><GraduationCap size={19} /></span>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#0a84ff,#64d2ff)" }}><GraduationCap size={18} /></span>
                 <span className="row-main"><strong>PICU MCQ Bank</strong><small>For education and exam preparation only — not medical advice.</small></span>
               </div>
               <div className="row static">
-                <span className="row-icon"><Activity size={19} /></span>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#30d158,#64d2ff)" }}><Activity size={18} /></span>
                 <span className="row-main"><strong>Privacy</strong><small>No accounts, no tracking. Progress stays on your device.</small></span>
               </div>
             </div>
-            <p className="footnote">Suggestions or notes?<br /><a href="mailto:sajjad.alkadhem@gmail.com">sajjad.alkadhem@gmail.com</a></p>
+            <p className="footnote rise" style={stagger(2)}>Suggestions or notes?<br /><a href="mailto:sajjad.alkadhem@gmail.com">sajjad.alkadhem@gmail.com</a></p>
           </>
         )}
       </main>
 
-      <nav className="tabbar">
-        {([["today", Home, "Today"], ["library", Library, "Library"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const).map(([id, Icon, label]) => (
-          <button key={id} className={tab === id ? "active" : ""} onClick={() => setTab(id)}>
-            <Icon size={24} strokeWidth={tab === id ? 2.4 : 1.9} /><span>{label}</span>
+      <nav className="tabbar" aria-label="Main">
+        <span className="tab-pill" style={{ transform: `translateX(${tabIndex * 100}%)` }} />
+        {tabs.map(([id, Icon, label]) => (
+          <button key={id} className={tab === id ? "active" : ""} onClick={() => setTab(id)} aria-label={label}>
+            <Icon size={23} strokeWidth={tab === id ? 2.4 : 1.9} /><span>{label}</span>
           </button>
         ))}
       </nav>
@@ -186,30 +285,31 @@ export default function App() {
   );
 }
 
-function Stat({ icon, value, label }: any) {
-  return <div className="stat"><span className="stat-icon">{icon}</span><strong>{value}</strong><small>{label}</small></div>;
-}
 function GroupRow({ g, count, onOpen }: { g: ExamGroup; count: number; onOpen: () => void }) {
+  const m = sourceMeta(g.id);
   return (
     <button className="row" onClick={onOpen}>
-      <span className="row-icon"><BookOpen size={19} /></span>
+      <span className="row-icon" style={{ background: m.grad }}><m.Icon size={18} /></span>
       <span className="row-main"><strong>{g.label}</strong><small>{g.description}</small></span>
-      <span className="count">{count.toLocaleString()}</span><ChevronRight size={18} className="chev" />
+      <span className="count">{count.toLocaleString()}</span><ChevronRight size={17} className="chev" />
     </button>
   );
 }
 function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; onDelete?: () => void }) {
   const done = Object.keys(s.progress).length;
+  const m = sourceMeta(s.examId);
   return (
     <div className="row-wrap">
       <button className="row grow" onClick={onOpen}>
-        <span className="row-icon">{s.status === "completed" ? <Trophy size={19} /> : <Play size={19} />}</span>
+        <span className="row-icon" style={{ background: s.status === "completed" ? "linear-gradient(135deg,#ff9f0a,#ffd60a)" : m.grad }}>
+          {s.status === "completed" ? <Trophy size={18} /> : <Play size={18} fill="currentColor" />}
+        </span>
         <span className="row-main">
           <strong>{s.examLabel}</strong>
           <small>{s.mode === "study" ? "Practice" : "Test"} · {done}/{s.questionIds.length} answered{s.status === "completed" ? " · Completed" : ""}</small>
           <span className="mini-bar"><i style={{ width: `${pct(done, s.questionIds.length)}%` }} /></span>
         </span>
-        <ChevronRight size={18} className="chev" />
+        <ChevronRight size={17} className="chev" />
       </button>
       {onDelete && <button className="delete" aria-label="Delete session" onClick={onDelete}><Trash2 size={18} /></button>}
     </div>
@@ -220,21 +320,28 @@ function SetupSheet({ group, close, start }: { group: ExamGroup; close: () => vo
   const [mode, setMode] = useState<Mode>("study");
   const [random, setRandom] = useState(false);
   const [subCat, setSubCat] = useState("all");
+  const [closing, setClosing] = useState(false);
   const subs = useMemo(() => {
     if (!group.subCategoryPrefix) return [];
     return [...new Set(allQuestions.filter(group.match).map((q) => q.category))].sort();
   }, [group]);
   const count = allQuestions.filter(group.match).filter((q) => subCat === "all" || q.category === subCat).length;
+  const m = sourceMeta(group.id);
+  const dismiss = () => { setClosing(true); setTimeout(close, 260); };
   return (
-    <div className="sheet-backdrop" onClick={close}>
+    <div className={`sheet-backdrop ${closing ? "closing" : ""}`} onClick={dismiss}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
         <div className="grabber" />
-        <h2>{group.label}</h2><p className="subtitle">{group.description}</p>
+        <div className="sheet-head">
+          <span className="sheet-icon" style={{ background: m.grad }}><m.Icon size={26} /></span>
+          <div><h2>{group.label}</h2><p className="subtitle">{group.description}</p></div>
+        </div>
         <div className="segmented">
+          <span className="seg-pill" style={{ transform: mode === "test" ? "translateX(100%)" : "none" }} />
           <button className={mode === "study" ? "active" : ""} onClick={() => setMode("study")}>Practice</button>
           <button className={mode === "test" ? "active" : ""} onClick={() => setMode("test")}>Test</button>
         </div>
-        <p className="hint">{mode === "study" ? "See the explanation after each answer." : "Answer first, review explanations as you go."}</p>
+        <p className="hint" key={mode}>{mode === "study" ? "See the explanation after each answer." : "Answer first, review explanations as you go."}</p>
         <button className="toggle-row" onClick={() => setRandom(!random)}>
           <span><Shuffle size={18} /> Shuffle questions</span>
           <span className={`switch ${random ? "on" : ""}`}><i /></span>
@@ -246,9 +353,9 @@ function SetupSheet({ group, close, start }: { group: ExamGroup; close: () => vo
           </div>
         )}
         <button className="primary" disabled={!count} onClick={() => start(group, subCat, mode, random)}>
-          Start · {count.toLocaleString()} questions
+          <Play size={17} fill="currentColor" /> Start · {count.toLocaleString()} questions
         </button>
-        <button className="ghost" onClick={close}>Cancel</button>
+        <button className="ghost" onClick={dismiss}>Cancel</button>
       </div>
     </div>
   );
@@ -261,11 +368,13 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const [revealed, setRevealed] = useState(false);
   const [summary, setSummary] = useState(session.status === "completed");
   const [showGrid, setShowGrid] = useState(false);
+  const [dir, setDir] = useState(1);
   const q = questions[index];
 
   useEffect(() => {
     const saved = q ? session.progress[q.id] : undefined;
     setSelected(saved?.selected || null); setRevealed(!!saved);
+    window.scrollTo({ top: 0, behavior: "smooth" });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
 
@@ -287,7 +396,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
     else record(selected || "", "unkeyed");
     setRevealed(true);
   };
-  const go = (i: number) => { setIndex(i); patch({ currentIndex: i }); setShowGrid(false); };
+  const go = (i: number) => { setDir(i >= index ? 1 : -1); setIndex(i); patch({ currentIndex: i }); setShowGrid(false); };
   const next = () => {
     if (index + 1 >= questions.length) { patch({ status: "completed", currentIndex: index }); setSummary(true); }
     else go(index + 1);
@@ -295,21 +404,37 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
   if (summary) {
     const wrong = Object.values(session.progress).filter((p) => p.state === "incorrect").length;
+    const score = pct(correct, correct + wrong);
     return (
-      <div className="app"><main className="screen summary">
-        <div className="trophy"><Trophy size={40} /></div>
-        <h1>Session complete</h1>
-        <p className="subtitle">{session.examLabel}</p>
-        <div className="stat-grid">
-          <Stat icon={<Check />} value={String(correct)} label="Correct" />
-          <Stat icon={<X />} value={String(wrong)} label="Incorrect" />
-          <Stat icon={<Target />} value={`${pct(correct, correct + wrong)}%`} label="Score" />
-        </div>
-        <button className="primary" onClick={() => { patch({ progress: {}, currentIndex: 0, status: "active" }); setSummary(false); setIndex(0); }}>
-          <RotateCcw size={17} /> Restart session
-        </button>
-        <button className="ghost" onClick={close}>Done</button>
-      </main></div>
+      <div className="app">
+        <div className="aurora" aria-hidden><i className="blob b1" /><i className="blob b2" /><i className="blob b3" /></div>
+        <main className="screen summary">
+          <div className="trophy rise"><Trophy size={42} /></div>
+          <h1 className="rise" style={stagger(1)}>Session complete</h1>
+          <p className="subtitle rise" style={stagger(2)}>{session.examLabel}</p>
+          <div className="summary-ring rise" style={stagger(3)}>
+            <Ring value={score} size={190} stroke={16}>
+              <strong className="big"><CountUp value={score} suffix="%" /></strong><small>Score</small>
+            </Ring>
+          </div>
+          <div className="stat-grid">
+            {[
+              { icon: <Check size={19} />, v: correct, label: "Correct", tint: "#30d158" },
+              { icon: <X size={19} />, v: wrong, label: "Incorrect", tint: "#ff453a" },
+              { icon: <ListChecks size={19} />, v: done, label: "Answered", tint: "#0a84ff" },
+            ].map((s, i) => (
+              <div className="stat glass rise" key={s.label} style={stagger(4 + i)}>
+                <span className="stat-icon" style={{ background: s.tint }}>{s.icon}</span>
+                <strong><CountUp value={s.v} /></strong><small>{s.label}</small>
+              </div>
+            ))}
+          </div>
+          <button className="primary rise" style={stagger(7)} onClick={() => { patch({ progress: {}, currentIndex: 0, status: "active" }); setSummary(false); setIndex(0); }}>
+            <RotateCcw size={17} /> Restart session
+          </button>
+          <button className="ghost rise" style={stagger(8)} onClick={close}>Done</button>
+        </main>
+      </div>
     );
   }
 
@@ -319,64 +444,70 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   ];
   const explanationFigures = q.visuals?.explanation || [];
   const clinical = q.clinicalData?.length ? q.clinicalData : (inlineClinicalData as any)[q.id] || [];
+  const wasCorrect = revealed && selected === q.correctAnswer;
 
   return (
     <div className="app quiz">
-      <header className="quiz-nav">
-        <button className="icon-btn" onClick={close} aria-label="Close"><X size={20} /></button>
+      <header className="quiz-nav glass-bar">
+        <button className="icon-btn" onClick={close} aria-label="Close"><X size={19} /></button>
         <button className="quiz-title" onClick={() => setShowGrid(true)}>
           <strong>{session.examLabel}</strong><small>{index + 1} of {questions.length} · {done} answered</small>
         </button>
         <button className={`icon-btn ${marked ? "marked" : ""}`} aria-label="Mark question"
           onClick={() => patch({ marked: marked ? session.marked.filter((id) => id !== q.id) : [...session.marked, q.id] })}>
-          <Bookmark size={20} fill={marked ? "currentColor" : "none"} />
+          <Bookmark size={19} fill={marked ? "currentColor" : "none"} />
         </button>
       </header>
       <div className="progress"><i style={{ width: `${pct(index + 1, questions.length)}%` }} /></div>
 
-      <main className="screen quiz-screen" key={q.id}>
-        <p className="eyebrow">{q.category}{q.source ? ` · ${q.source}` : ""}</p>
-        <h2 className="q-title">{q.title}</h2>
-        <p className="scenario">{q.displayScenario || q.scenario}</p>
-        {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
-        <Figures figures={figures} />
+      <main className="screen quiz-screen">
+        <div key={q.id} className={dir >= 0 ? "q-enter" : "q-enter back"}>
+          <p className="eyebrow">{q.category}{q.source ? ` · ${q.source}` : ""}</p>
+          <h2 className="q-title">{q.title}</h2>
+          <p className="scenario">{q.displayScenario || q.scenario}</p>
+          {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
+          <Figures figures={figures} />
 
-        <div className="choices">
-          {Object.entries(q.choices).map(([letter, text]) => {
-            const isCorrect = revealed && q.correctAnswer === letter;
-            const isWrong = revealed && selected === letter && q.correctAnswer && q.correctAnswer !== letter;
-            return (
-              <button key={letter} disabled={revealed}
-                className={`choice ${selected === letter ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong" : ""}`}
-                onClick={() => setSelected(letter)}>
-                <span className="letter">{isCorrect ? <Check size={16} /> : isWrong ? <X size={16} /> : letter}</span>
-                <span>{text}</span>
-              </button>
-            );
-          })}
+          <div className="choices">
+            {Object.entries(q.choices).map(([letter, text], i) => {
+              const isCorrect = revealed && q.correctAnswer === letter;
+              const isWrong = revealed && selected === letter && q.correctAnswer && q.correctAnswer !== letter;
+              return (
+                <button key={letter} disabled={revealed} style={stagger(i)}
+                  className={`choice glass ${selected === letter ? "selected" : ""} ${isCorrect ? "correct" : ""} ${isWrong ? "wrong shake" : ""} ${revealed && !isCorrect && !isWrong ? "dim" : ""}`}
+                  onClick={() => setSelected(letter)}>
+                  <span className="letter">{isCorrect ? <Check size={16} strokeWidth={3} /> : isWrong ? <X size={16} strokeWidth={3} /> : letter}</span>
+                  <span className="choice-text">{text}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {revealed && (
+            <section className={`explanation glass ${wasCorrect ? "good" : ""}`}>
+              <div className="exp-head">
+                <span className="exp-badge">{wasCorrect ? <Check size={18} strokeWidth={3} /> : <Sparkles size={18} />}</span>
+                <h3>{q.correctAnswer ? `Answer ${q.correctAnswer}${q.correctAnswerText ? ` — ${q.correctAnswerText}` : ""}` : "No keyed answer"}</h3>
+              </div>
+              {q.explanation && <p>{q.explanation}</p>}
+              {(q.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
+              <Figures figures={explanationFigures} />
+              {!!q.references?.length && <><h4>References</h4><ul>{q.references.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
+              {!!q.sourceNotes?.length && <><h4>Source notes</h4><ul>{q.sourceNotes.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
+            </section>
+          )}
         </div>
-
-        {revealed && (
-          <section className="explanation">
-            <h3>{q.correctAnswer ? `Answer ${q.correctAnswer}${q.correctAnswerText ? ` — ${q.correctAnswerText}` : ""}` : "No keyed answer"}</h3>
-            {q.explanation && <p>{q.explanation}</p>}
-            {(q.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
-            <Figures figures={explanationFigures} />
-            {!!q.references?.length && <><h4>References</h4><ul>{q.references.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
-            {!!q.sourceNotes?.length && <><h4>Source notes</h4><ul>{q.sourceNotes.map((r, i) => <li key={i}>{r}</li>)}</ul></>}
-          </section>
-        )}
       </main>
 
       <footer className="quiz-footer">
-        <button className="icon-btn" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
+        <button className="icon-btn glass" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
         {!revealed ? (
           <>
-            <button className="secondary" onClick={reveal}>Reveal</button>
+            <button className="secondary glass" onClick={reveal}>Reveal</button>
             <button className="primary grow" disabled={!selected} onClick={submit}>Check answer</button>
           </>
         ) : (
-          <button className="primary grow" onClick={next}>{index + 1 >= questions.length ? "Finish" : "Next question"} <ChevronRight size={18} /></button>
+          <button className="primary grow pop" onClick={next}>{index + 1 >= questions.length ? "Finish" : "Next question"} <ChevronRight size={18} /></button>
         )}
       </footer>
 
@@ -384,10 +515,11 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
         <div className="sheet-backdrop" onClick={() => setShowGrid(false)}>
           <div className="sheet tall" onClick={(e) => e.stopPropagation()}>
             <div className="grabber" /><h2>Questions</h2>
+            <p className="subtitle">{done} of {questions.length} answered</p>
             <div className="grid-nums">
               {questions.map((qq, i) => {
                 const p = session.progress[qq.id];
-                return <button key={qq.id} className={`${i === index ? "current" : ""} ${p?.state || ""} ${session.marked.includes(qq.id) ? "marked" : ""}`} onClick={() => go(i)}>{i + 1}</button>;
+                return <button key={qq.id} style={stagger(Math.min(i, 24))} className={`${i === index ? "current" : ""} ${p?.state || ""} ${session.marked.includes(qq.id) ? "marked" : ""}`} onClick={() => go(i)}>{i + 1}</button>;
               })}
             </div>
           </div>
@@ -402,7 +534,7 @@ function Figures({ figures }: { figures: QuestionFigure[] }) {
   return (
     <div className="figures">
       {figures.map((f, i) => (
-        <figure key={i}><img src={asset(f.src)} alt={f.label} loading="lazy" />
+        <figure key={i} className="glass"><img src={asset(f.src)} alt={f.label} loading="lazy" />
           {(f.label || f.caption) && <figcaption>{f.label}{f.caption ? ` — ${f.caption}` : ""}</figcaption>}
         </figure>
       ))}
@@ -411,7 +543,7 @@ function Figures({ figures }: { figures: QuestionFigure[] }) {
 }
 function DataTable({ block }: { block: ClinicalDataBlock }) {
   return (
-    <div className="data-table">
+    <div className="data-table glass">
       <h4>{block.title}</h4>
       <div className="table-scroll"><table>
         {block.columns && <thead><tr>{block.columns.map((c, i) => <th key={i}>{c}</th>)}</tr></thead>}
