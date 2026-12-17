@@ -77,7 +77,7 @@ export const selfAssessment2024Questions: Question[] = [
       "B": "Acute kidney allograft rejection",
       "C": "Chronic rejection",
       "D": "Pyelonephritis",
-      "E": "Leakage at the anastamosis site"
+      "E": "Leakage at the anastomosis site"
     },
     "correctAnswer": "B",
     "correctAnswerText": "Acute kidney allograft rejection",

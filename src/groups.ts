@@ -30,9 +30,6 @@ export const examGroups: ExamGroup[] = [
   { id: "picumcq-book", label: "PICU MCQ Review", description: "Complete question set with explanations and figures", section: "Books & Reviews", match: (q) => q.category === "PICU MCQ Review" },
   { id: "critical-thinking-quiz", label: "PICU Critical Thinking Quiz", description: "342 questions in 31 quiz sets with cases, figures and tables", section: "Books & Reviews", match: (q) => q.source === "PICU Critical Thinking Quiz", subCategoryPrefix: "PICU Critical Thinking Quiz" },
   { id: "passmachine-pediatrics", label: "American Physician Institute 2012–2020", description: "283 source items across 31 chapters", section: "Books & Reviews", match: (q) => q.category.startsWith("American Physician Institute 2012-2020"), subCategoryPrefix: "American Physician Institute 2012-2020" },
-  { id: "picu-final-2026", label: "PICU Final 2026", description: "Final exam questions with explanations", section: "Exams", match: (q) => q.category === "PICU Final 2026" },
-  { id: "picu-final-2022", label: "PICU Final 2022", description: "Final exam questions", section: "Exams", match: (q) => q.category === "PICU Final 2022" },
-  { id: "picu-promotion", label: "PICU Promotion 2021–2022", description: "Promotion exam questions", section: "Exams", match: (q) => q.category.startsWith("PICU Promotion"), subCategoryPrefix: "PICU Promotion" },
   { id: "study-prep", label: "Study All PREP", description: "All PREP questions combined (2019–2026)", section: "Collections", match: (q) => q.category.startsWith("PREP") },
   { id: "study-all", label: "Study Everything", description: "All questions from all sources combined", section: "Collections", match: () => true },
 ];
