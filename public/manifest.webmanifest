@@ -1,0 +1,14 @@
+{
+  "name": "PICU MCQ Bank",
+  "short_name": "PICU MCQ",
+  "description": "Pediatric critical care question practice with explanations.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f2f7",
+  "theme_color": "#0a84ff",
+  "icons": [
+    { "src": "icon.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "1254x1254", "type": "image/png", "purpose": "maskable" }
+  ]
+}

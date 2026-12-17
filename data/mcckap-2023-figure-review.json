@@ -1,0 +1,586 @@
+{
+  "exam": "MCCKAP 2023",
+  "sourceFile": "MCCKAP 2024.pdf",
+  "sourceSha256": "eaa6359caafcacbde5e24e18ea4ba9bba0e85e62ffeb3f650c129be9c798c377",
+  "reviewMethod": "Visually reviewed all 229 source pages, including continuation pages, and compared every source image/graph/table panel with its website attachment. Also inspected every existing extracted asset for clipping.",
+  "reviewedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229
+  ],
+  "reviewedQuestions": 200,
+  "sourceRasterPanels": 25,
+  "sourceFigureGroups": 22,
+  "expectedAssetOccurrences": 23,
+  "corrections": [
+    {
+      "questionNumber": 110,
+      "reason": "The previous combined crop ended before the complete lower source panel. Replace it with two separately labeled crops of the complete supplied figures.",
+      "figures": [
+        {
+          "role": "question",
+          "page": 129,
+          "displayCropPoints": [
+            346,
+            187,
+            490,
+            330
+          ],
+          "filename": "q110-figure-a-ecg.png",
+          "label": "Figure A — ECG",
+          "caption": "Original ECG provided with question 110."
+        },
+        {
+          "role": "question",
+          "page": 129,
+          "displayCropPoints": [
+            346,
+            394,
+            490,
+            537
+          ],
+          "filename": "q110-figure-b-cvp.png",
+          "label": "Figure B — central venous pressure waveform",
+          "caption": "Original central venous pressure waveform provided with question 110."
+        }
+      ]
+    },
+    {
+      "questionNumber": 184,
+      "reason": "The original VO2–DO2 graph was not attached by the automatic figure detector.",
+      "figures": [
+        {
+          "role": "question",
+          "page": 210,
+          "displayCropPoints": [
+            267,
+            213,
+            567,
+            461
+          ],
+          "filename": "q184-vo2-do2.png",
+          "label": "VO2–DO2 relationship",
+          "caption": "Original source graph showing Curves 1 and 2."
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "questionNumber": 5,
+      "page": 5,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q005-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 29,
+      "page": 30,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q029-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 39,
+      "page": 43,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q039-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 43,
+      "page": 49,
+      "role": "question",
+      "sourcePanels": 2,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q043-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 44,
+      "page": 51,
+      "role": "explanation",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q044-explanation.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 47,
+      "page": 54,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q047-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 56,
+      "page": 68,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2024-restored/q056-ecg.png"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 73,
+      "page": 86,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q073-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 80,
+      "page": 94,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q080-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 86,
+      "page": 100,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q086-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 92,
+      "page": 107,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q092-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 99,
+      "page": 116,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q099-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 107,
+      "page": 125,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q107-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 110,
+      "page": 129,
+      "role": "question",
+      "sourcePanels": 2,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023-reviewed/q110-figure-a-ecg.png",
+        "/PICUMCQBANK/images/mcckap-2023-reviewed/q110-figure-b-cvp.png"
+      ],
+      "status": "replaced-clipped"
+    },
+    {
+      "questionNumber": 113,
+      "page": 133,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q113-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 130,
+      "page": 152,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q130-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 165,
+      "page": 188,
+      "role": "question",
+      "sourcePanels": 2,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q165-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 174,
+      "page": 198,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q174-question.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 176,
+      "page": 202,
+      "role": "explanation",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q176-explanation.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 184,
+      "page": 210,
+      "role": "question",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023-reviewed/q184-vo2-do2.png"
+      ],
+      "status": "restored-missing"
+    },
+    {
+      "questionNumber": 187,
+      "page": 215,
+      "role": "explanation",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q187-explanation.jpg"
+      ],
+      "status": "present-and-reviewed"
+    },
+    {
+      "questionNumber": 200,
+      "page": 229,
+      "role": "explanation",
+      "sourcePanels": 1,
+      "assets": [
+        "/PICUMCQBANK/images/mcckap-2023/q200-explanation.jpg"
+      ],
+      "status": "present-and-reviewed"
+    }
+  ],
+  "structuredDataRetained": [
+    {
+      "questionNumber": 28,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 63,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 87,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 107,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 114,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 122,
+      "clinicalTables": 1,
+      "explanationTables": 1
+    },
+    {
+      "questionNumber": 125,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 141,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 180,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 187,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    },
+    {
+      "questionNumber": 200,
+      "clinicalTables": 1,
+      "explanationTables": 0
+    }
+  ],
+  "sourceOnlyReferencesWithoutImages": [
+    {
+      "questionNumber": 22,
+      "page": 23,
+      "note": "Commentary refers to an illustration below, but the supplied page contains no illustration and has no continuation page."
+    },
+    {
+      "questionNumber": 23,
+      "page": 24,
+      "note": "Commentary refers to an immunodeficiency classification table below, but the supplied page contains no such table and has no continuation page."
+    }
+  ]
+}

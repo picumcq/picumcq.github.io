@@ -1,0 +1,1474 @@
+{
+  "questions": 60,
+  "blocks": 3,
+  "withExplanations": 60,
+  "withPrepPearls": 60,
+  "clinicalTables": 14,
+  "explanationDataBlocks": 2,
+  "questionFigures": 17,
+  "explanationFigures": 11,
+  "sourceNotes": 2,
+  "duplicateAnswerFiguresLinkedToQuestion": 7,
+  "sources": [
+    {
+      "block": 1,
+      "kind": "Questions",
+      "filename": "PREP_2026_Block01_Questions.pdf",
+      "sha256": "cf046819355dd4086807e3a336912fcadf896525857bb7029cb5ca6ffc32d091",
+      "pages": 20
+    },
+    {
+      "block": 1,
+      "kind": "Answers",
+      "filename": "PREP_2026_Block01_Answers 2.pdf",
+      "sha256": "d29829ad9659ce437402de5a0662205724e81f63ed1230f20ae143f4b346961c",
+      "pages": 21
+    },
+    {
+      "block": 2,
+      "kind": "Questions",
+      "filename": "PREP_2026_Block02_Questions.pdf",
+      "sha256": "dabed64dc26d9476fb2f3f4cdb0b40ca3b5046edec32ada6dbc3fd74dbdd6912",
+      "pages": 20
+    },
+    {
+      "block": 2,
+      "kind": "Answers",
+      "filename": "PREP_2026_Block02_Answers.pdf",
+      "sha256": "550bcb0aa94c1417872fe6ef4eac2609ef5543a6941c7c64a0b09ca91ff4ba98",
+      "pages": 22
+    },
+    {
+      "block": 3,
+      "kind": "Questions",
+      "filename": "PREP_2026_Block03_Questions.pdf",
+      "sha256": "72b36794b58b7a18d267976988ce0d468e848d2296bbe01e91c746d8e6e9ac15",
+      "pages": 22
+    },
+    {
+      "block": 3,
+      "kind": "Answers",
+      "filename": "PREP_2026_Block03_Answers.pdf",
+      "sha256": "2823ecea1deb53f27f042f1b492cb68ac28c7518e3bfbc19b87a6ce2cab8afa2",
+      "pages": 38
+    }
+  ],
+  "items": [
+    {
+      "block": 1,
+      "questionNumber": 1,
+      "id": 9001,
+      "questionPage": 1,
+      "answerPages": [
+        2
+      ],
+      "answer": "A",
+      "sourceAnswerText": "Argatroban",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 1028,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 2,
+      "id": 9002,
+      "questionPage": 2,
+      "answerPages": [
+        3
+      ],
+      "answer": "B",
+      "sourceAnswerText": "Decrease dextrose concentration to 15% and maintain amino acid and",
+      "tableRows": 10,
+      "pearls": 2,
+      "critiqueCharacters": 830,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 3,
+      "id": 9003,
+      "questionPage": 3,
+      "answerPages": [
+        4
+      ],
+      "answer": "C",
+      "sourceAnswerText": "Dual-chamber sensing and pacing (DDD)",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 716,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 4,
+      "id": 9004,
+      "questionPage": 4,
+      "answerPages": [
+        5
+      ],
+      "answer": "B",
+      "sourceAnswerText": "Greater than minimal risk, without established direct benefit, but likely to",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 813,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 5,
+      "id": 9005,
+      "questionPage": 5,
+      "answerPages": [
+        6
+      ],
+      "answer": "C",
+      "sourceAnswerText": "Surgery can proceed as an emergency exception to informed consent",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 625,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 6,
+      "id": 9006,
+      "questionPage": 6,
+      "answerPages": [
+        7
+      ],
+      "answer": "B",
+      "sourceAnswerText": "Calcium blockade preventing excitation–contraction coupling",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 813,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 7,
+      "id": 9007,
+      "questionPage": 7,
+      "answerPages": [
+        8
+      ],
+      "answer": "D",
+      "sourceAnswerText": "Laryngoscopy and bronchoscopy",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 815,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 8,
+      "id": 9008,
+      "questionPage": 8,
+      "answerPages": [
+        9
+      ],
+      "answer": "D",
+      "sourceAnswerText": "Normal saline 20 mL/kg",
+      "tableRows": 13,
+      "pearls": 2,
+      "critiqueCharacters": 793,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 9,
+      "id": 9009,
+      "questionPage": 9,
+      "answerPages": [
+        10
+      ],
+      "answer": "B",
+      "sourceAnswerText": "Central venous catheter–associated bacteremia",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 826,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 10,
+      "id": 9010,
+      "questionPage": 10,
+      "answerPages": [
+        11
+      ],
+      "answer": "B",
+      "sourceAnswerText": "Hematologic malignancy",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 684,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 11,
+      "id": 9011,
+      "questionPage": 11,
+      "answerPages": [
+        12
+      ],
+      "answer": "A",
+      "sourceAnswerText": "Enoxaparin",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 762,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 12,
+      "id": 9012,
+      "questionPage": 12,
+      "answerPages": [
+        13
+      ],
+      "answer": "A",
+      "sourceAnswerText": "Begin enteral metolazone 0.2 mg/kg/day",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 725,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 13,
+      "id": 9013,
+      "questionPage": 13,
+      "answerPages": [
+        14
+      ],
+      "answer": "D",
+      "sourceAnswerText": "Trauma during right internal jugular catheterization",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 806,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 14,
+      "id": 9014,
+      "questionPage": 14,
+      "answerPages": [
+        15
+      ],
+      "answer": "C",
+      "sourceAnswerText": "Nicotinamide adenine dinucleotide phosphate oxidase (NADPH oxidase)",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 1082,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 15,
+      "id": 9015,
+      "questionPage": 15,
+      "answerPages": [
+        16
+      ],
+      "answer": "C",
+      "sourceAnswerText": "Initiate an inotrope infusion",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 727,
+      "sourceNotes": [
+        "The marked answer in the source is C, an inotrope infusion. Improving contractility may help restore aortic valve opening. However, the supplied critique repeatedly emphasizes afterload reduction with a vasodilator as the preferred immediate maneuver in a hypertensive, stunned left ventricle. This inconsistency between the marked option and the accompanying explanation should be recognized rather than hidden."
+      ],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 16,
+      "id": 9016,
+      "questionPage": 16,
+      "answerPages": [
+        17
+      ],
+      "answer": "A",
+      "sourceAnswerText": "Area A (anterior horn motor neuron)",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 951,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 1
+    },
+    {
+      "block": 1,
+      "questionNumber": 17,
+      "id": 9017,
+      "questionPage": 17,
+      "answerPages": [
+        18
+      ],
+      "answer": "A",
+      "sourceAnswerText": "Decrease PEEP from 8 to 5 cm H₂O",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 837,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 18,
+      "id": 9018,
+      "questionPage": 18,
+      "answerPages": [
+        19
+      ],
+      "answer": "C",
+      "sourceAnswerText": "Total anomalous pulmonary venous drainage",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 1000,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 19,
+      "id": 9019,
+      "questionPage": 19,
+      "answerPages": [
+        20
+      ],
+      "answer": "B",
+      "sourceAnswerText": "Calcium gluconate",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 992,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 1,
+      "questionNumber": 20,
+      "id": 9020,
+      "questionPage": 20,
+      "answerPages": [
+        21
+      ],
+      "answer": "D",
+      "sourceAnswerText": "Vecuronium",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 1027,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 1,
+      "id": 9021,
+      "questionPage": 1,
+      "answerPages": [
+        1
+      ],
+      "answer": "A",
+      "sourceAnswerText": "andexanet alfa",
+      "tableRows": 0,
+      "pearls": 4,
+      "critiqueCharacters": 718,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 2,
+      "id": 9022,
+      "questionPage": 2,
+      "answerPages": [
+        2
+      ],
+      "answer": "A",
+      "sourceAnswerText": "bronchodilators",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 726,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 3,
+      "id": 9023,
+      "questionPage": 3,
+      "answerPages": [
+        3
+      ],
+      "answer": "A",
+      "sourceAnswerText": "desmopressin",
+      "tableRows": 4,
+      "pearls": 3,
+      "critiqueCharacters": 860,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 4,
+      "id": 9024,
+      "questionPage": 4,
+      "answerPages": [
+        4
+      ],
+      "answer": "A",
+      "sourceAnswerText": "administering an inotropic agent",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 807,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 5,
+      "id": 9025,
+      "questionPage": 5,
+      "answerPages": [
+        5
+      ],
+      "answer": "C",
+      "sourceAnswerText": "oscillometric pressure readings",
+      "tableRows": 0,
+      "pearls": 4,
+      "critiqueCharacters": 803,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 6,
+      "id": 9026,
+      "questionPage": 6,
+      "answerPages": [
+        6
+      ],
+      "answer": "A",
+      "sourceAnswerText": "bronchoscopy",
+      "tableRows": 0,
+      "pearls": 4,
+      "critiqueCharacters": 722,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 7,
+      "id": 9027,
+      "questionPage": 7,
+      "answerPages": [
+        7
+      ],
+      "answer": "D",
+      "sourceAnswerText": "obstruction of cerebrospinal fluid drainage at the foramina of Monro",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 695,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 8,
+      "id": 9028,
+      "questionPage": 8,
+      "answerPages": [
+        8
+      ],
+      "answer": "C",
+      "sourceAnswerText": "µ receptor",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 707,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 9,
+      "id": 9029,
+      "questionPage": 9,
+      "answerPages": [
+        9
+      ],
+      "answer": "D",
+      "sourceAnswerText": "discontinue nephrotoxic medications",
+      "tableRows": 0,
+      "pearls": 4,
+      "critiqueCharacters": 775,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 10,
+      "id": 9030,
+      "questionPage": 10,
+      "answerPages": [
+        10
+      ],
+      "answer": "C",
+      "sourceAnswerText": "magnetic resonance lymphangiogram",
+      "tableRows": 4,
+      "pearls": 3,
+      "critiqueCharacters": 730,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 11,
+      "id": 9031,
+      "questionPage": 11,
+      "answerPages": [
+        11
+      ],
+      "answer": "D",
+      "sourceAnswerText": "stop sevoflurane",
+      "tableRows": 11,
+      "pearls": 3,
+      "critiqueCharacters": 705,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 12,
+      "id": 9032,
+      "questionPage": 12,
+      "answerPages": [
+        12
+      ],
+      "answer": "B",
+      "sourceAnswerText": "creatine kinase",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 769,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 13,
+      "id": 9033,
+      "questionPage": 13,
+      "answerPages": [
+        13
+      ],
+      "answer": "C",
+      "sourceAnswerText": "rasburicase",
+      "tableRows": 11,
+      "pearls": 3,
+      "critiqueCharacters": 773,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 14,
+      "id": 9034,
+      "questionPage": 14,
+      "answerPages": [
+        14
+      ],
+      "answer": "D",
+      "sourceAnswerText": "increased alveolar dead space",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 649,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 15,
+      "id": 9035,
+      "questionPage": 15,
+      "answerPages": [
+        15
+      ],
+      "answer": "C",
+      "sourceAnswerText": "intravenous propofol bolus",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 751,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 16,
+      "id": 9036,
+      "questionPage": 16,
+      "answerPages": [
+        16
+      ],
+      "answer": "C",
+      "sourceAnswerText": "genetic analysis",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 721,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 17,
+      "id": 9037,
+      "questionPage": 17,
+      "answerPages": [
+        17,
+        18
+      ],
+      "answer": "D",
+      "sourceAnswerText": "targeted temperature management to maintain temperature of 36 to 37.5°C",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 783,
+      "sourceNotes": [],
+      "questionFigures": 2,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 18,
+      "id": 9038,
+      "questionPage": 18,
+      "answerPages": [
+        19
+      ],
+      "answer": "D",
+      "sourceAnswerText": "David",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 645,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 19,
+      "id": 9039,
+      "questionPage": 19,
+      "answerPages": [
+        20,
+        21
+      ],
+      "answer": "D",
+      "sourceAnswerText": "soluble interleukin-2 receptor level",
+      "tableRows": 28,
+      "pearls": 3,
+      "critiqueCharacters": 883,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 2,
+      "questionNumber": 20,
+      "id": 9040,
+      "questionPage": 20,
+      "answerPages": [
+        22
+      ],
+      "answer": "B",
+      "sourceAnswerText": "increased antidiuretic hormone secretion",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 740,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 1,
+      "id": 9041,
+      "questionPage": 1,
+      "questionPages": [
+        1
+      ],
+      "answerPages": [
+        2,
+        3
+      ],
+      "answer": "C",
+      "sourceAnswerText": "sodium phenylacetate and sodium benzoate",
+      "tableRows": 9,
+      "pearls": 4,
+      "critiqueCharacters": 5186,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 1
+    },
+    {
+      "block": 3,
+      "questionNumber": 2,
+      "id": 9042,
+      "questionPage": 2,
+      "questionPages": [
+        2
+      ],
+      "answerPages": [
+        4
+      ],
+      "answer": "B",
+      "sourceAnswerText": "dorsal alveolar recruitment",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 3622,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 3,
+      "id": 9043,
+      "questionPage": 3,
+      "questionPages": [
+        3
+      ],
+      "answerPages": [
+        5,
+        6
+      ],
+      "answer": "B",
+      "sourceAnswerText": "high resolution computed tomography scan",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 4642,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 1
+    },
+    {
+      "block": 3,
+      "questionNumber": 4,
+      "id": 9044,
+      "questionPage": 4,
+      "questionPages": [
+        4
+      ],
+      "answerPages": [
+        7,
+        8
+      ],
+      "answer": "B",
+      "sourceAnswerText": "ketamine",
+      "tableRows": 7,
+      "pearls": 4,
+      "critiqueCharacters": 5694,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 5,
+      "id": 9045,
+      "questionPage": 5,
+      "questionPages": [
+        5,
+        6
+      ],
+      "answerPages": [
+        9,
+        10
+      ],
+      "answer": "C",
+      "sourceAnswerText": "pediatric surgery consult",
+      "tableRows": 17,
+      "pearls": 3,
+      "critiqueCharacters": 5168,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 6,
+      "id": 9046,
+      "questionPage": 7,
+      "questionPages": [
+        7
+      ],
+      "answerPages": [
+        11,
+        12
+      ],
+      "answer": "C",
+      "sourceAnswerText": "peripherally inserted central catheter in the cephalic vein",
+      "tableRows": 0,
+      "pearls": 2,
+      "critiqueCharacters": 4296,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 1
+    },
+    {
+      "block": 3,
+      "questionNumber": 7,
+      "id": 9047,
+      "questionPage": 8,
+      "questionPages": [
+        8
+      ],
+      "answerPages": [
+        13,
+        14
+      ],
+      "answer": "A",
+      "sourceAnswerText": "abnormal angiogenesis and increased presence of pulmonary vasodilators",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 4192,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 8,
+      "id": 9048,
+      "questionPage": 9,
+      "questionPages": [
+        9
+      ],
+      "answerPages": [
+        15
+      ],
+      "answer": "C",
+      "sourceAnswerText": "nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB)",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 2677,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 9,
+      "id": 9049,
+      "questionPage": 10,
+      "questionPages": [
+        10
+      ],
+      "answerPages": [
+        16,
+        17
+      ],
+      "answer": "C",
+      "sourceAnswerText": "serial monitoring of vital signs and hemoglobin",
+      "tableRows": 0,
+      "pearls": 4,
+      "critiqueCharacters": 4436,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 10,
+      "id": 9050,
+      "questionPage": 11,
+      "questionPages": [
+        11
+      ],
+      "answerPages": [
+        18,
+        19
+      ],
+      "answer": "A",
+      "sourceAnswerText": "administer a fluid bolus",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 3947,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 11,
+      "id": 9051,
+      "questionPage": 12,
+      "questionPages": [
+        12,
+        13
+      ],
+      "answerPages": [
+        20,
+        21
+      ],
+      "answer": "B",
+      "sourceAnswerText": "ehrlichiosis",
+      "tableRows": 11,
+      "pearls": 3,
+      "critiqueCharacters": 4791,
+      "sourceNotes": [
+        "The source prints a temperature of 39.5 °F and gives inconsistent paired units for some laboratory values. The printed values are retained."
+      ],
+      "questionFigures": 1,
+      "explanationFigures": 2
+    },
+    {
+      "block": 3,
+      "questionNumber": 12,
+      "id": 9052,
+      "questionPage": 14,
+      "questionPages": [
+        14
+      ],
+      "answerPages": [
+        22,
+        23
+      ],
+      "answer": "C",
+      "sourceAnswerText": "stop cefepime and start meropenem",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 5501,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 13,
+      "id": 9053,
+      "questionPage": 15,
+      "questionPages": [
+        15
+      ],
+      "answerPages": [
+        24
+      ],
+      "answer": "C",
+      "sourceAnswerText": "epinephrine",
+      "tableRows": 0,
+      "pearls": 4,
+      "critiqueCharacters": 2985,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 14,
+      "id": 9054,
+      "questionPage": 16,
+      "questionPages": [
+        16
+      ],
+      "answerPages": [
+        25
+      ],
+      "answer": "C",
+      "sourceAnswerText": "heparin",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 3502,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 15,
+      "id": 9055,
+      "questionPage": 17,
+      "questionPages": [
+        17
+      ],
+      "answerPages": [
+        26,
+        27
+      ],
+      "answer": "A",
+      "sourceAnswerText": "macrophage activation syndrome",
+      "tableRows": 9,
+      "pearls": 3,
+      "critiqueCharacters": 4259,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 16,
+      "id": 9056,
+      "questionPage": 18,
+      "questionPages": [
+        18
+      ],
+      "answerPages": [
+        28,
+        29,
+        30
+      ],
+      "answer": "A",
+      "sourceAnswerText": "defect in the branched-chain α-ketoacid dehydrogenase complex",
+      "tableRows": 12,
+      "pearls": 4,
+      "critiqueCharacters": 5114,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 2
+    },
+    {
+      "block": 3,
+      "questionNumber": 17,
+      "id": 9057,
+      "questionPage": 19,
+      "questionPages": [
+        19
+      ],
+      "answerPages": [
+        31
+      ],
+      "answer": "C",
+      "sourceAnswerText": "secondary phase: oxidative stress, acute inflammation, mitochondrial dysfunction",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 2733,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 18,
+      "id": 9058,
+      "questionPage": 20,
+      "questionPages": [
+        20
+      ],
+      "answerPages": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "answer": "A",
+      "sourceAnswerText": "allowing sufficient time for formation of new neuromuscular junctions",
+      "tableRows": 3,
+      "pearls": 5,
+      "critiqueCharacters": 5171,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 2
+    },
+    {
+      "block": 3,
+      "questionNumber": 19,
+      "id": 9059,
+      "questionPage": 21,
+      "questionPages": [
+        21
+      ],
+      "answerPages": [
+        36
+      ],
+      "answer": "A",
+      "sourceAnswerText": "delay brain death testing until pentobarbital level is less than 5 μg/mL",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 2911,
+      "sourceNotes": [],
+      "questionFigures": 0,
+      "explanationFigures": 0
+    },
+    {
+      "block": 3,
+      "questionNumber": 20,
+      "id": 9060,
+      "questionPage": 22,
+      "questionPages": [
+        22
+      ],
+      "answerPages": [
+        37,
+        38
+      ],
+      "answer": "C",
+      "sourceAnswerText": "rasburicase",
+      "tableRows": 0,
+      "pearls": 3,
+      "critiqueCharacters": 4615,
+      "sourceNotes": [],
+      "questionFigures": 1,
+      "explanationFigures": 1
+    }
+  ],
+  "media": [
+    {
+      "block": 1,
+      "question": 1,
+      "kind": "Questions",
+      "page": 1,
+      "filename": "block1-q01-question-1.png",
+      "sha256": "91eaf7caa4540d85d9289a4f76044826291c13b2a172d448013ac64c18d2133f",
+      "pixelSha256": "0be9a7dd72c7feee0345e03572aa396c17e4f1da954236ed244c45c5f7c11ed5"
+    },
+    {
+      "block": 1,
+      "question": 3,
+      "kind": "Questions",
+      "page": 3,
+      "filename": "block1-q03-question-1.png",
+      "sha256": "d7e812fe29582b5aedd577414dd440f53bce141cab0657e2dcc98ed5515fadaa",
+      "pixelSha256": "ac646b71bcde2f46f68c006eff4476625230130d27579051beebb7fcc0e41d47"
+    },
+    {
+      "block": 1,
+      "question": 3,
+      "kind": "Answers",
+      "page": 4,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "ac646b71bcde2f46f68c006eff4476625230130d27579051beebb7fcc0e41d47"
+    },
+    {
+      "block": 1,
+      "question": 16,
+      "kind": "Questions",
+      "page": 16,
+      "filename": "block1-q16-question-1.png",
+      "sha256": "2ddae36188436f8de2b19b5e8d585955eeee05d5f211d8a3d1ee528f85001115",
+      "pixelSha256": "44807fb607ad5a4afa9d70b2dc9d3000646cb08c0215fd185b8b31a7ea4bf3c2"
+    },
+    {
+      "block": 1,
+      "question": 16,
+      "kind": "Answers",
+      "page": 17,
+      "filename": "block1-q16-explanation-1.png",
+      "sha256": "dda39322177dd12706dee9bd78ffef4da5a909816b9f22fb3e352a8e918fcf8c",
+      "pixelSha256": "99cfa18c6f0419c091827c34040e652a260c740fd20fcd2578f0c3e7707df5fd"
+    },
+    {
+      "block": 1,
+      "question": 18,
+      "kind": "Questions",
+      "page": 18,
+      "filename": "block1-q18-question-1.png",
+      "sha256": "c9a7b918d9bcfecb52d8c9289abf8518fb0e212e40fdc3c46dc98423f692314b",
+      "pixelSha256": "bf327e8b4ecc7401e63cc7c21324b80eedad97f61222ca740752ddc3496f9729"
+    },
+    {
+      "block": 1,
+      "question": 19,
+      "kind": "Questions",
+      "page": 19,
+      "filename": "block1-q19-question-1.png",
+      "sha256": "3f339cc8a89ebd0810d9d0dcd153ef40b18cfd41d5bf4444bc88fc727f5341d0",
+      "pixelSha256": "077eb749c88315dbace1e891f5f7cd750a13f7342cba1958f125e9b46f085f5f"
+    },
+    {
+      "block": 2,
+      "question": 7,
+      "kind": "Questions",
+      "page": 7,
+      "filename": "block2-q07-question-1.png",
+      "sha256": "f6152b0b2cac80adf53f6f29584936b11ff18c70cfc0e8a6de61007c22ec2f56",
+      "pixelSha256": "52c1e21dd630892e28b9fe75566f4f035e53927f490a6abaf5c81d906de830a7"
+    },
+    {
+      "block": 2,
+      "question": 7,
+      "kind": "Answers",
+      "page": 7,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "52c1e21dd630892e28b9fe75566f4f035e53927f490a6abaf5c81d906de830a7"
+    },
+    {
+      "block": 2,
+      "question": 12,
+      "kind": "Questions",
+      "page": 12,
+      "filename": "block2-q12-question-1.png",
+      "sha256": "b40dd391ea659d0057d97c8d322f98f88e8684beaa2cd027061fb1511c95678e",
+      "pixelSha256": "f5ac41bba6b0234b4e93b36216db2b3bdd9500aae8247fa085c4b53f12cf36b5"
+    },
+    {
+      "block": 2,
+      "question": 12,
+      "kind": "Answers",
+      "page": 12,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "f5ac41bba6b0234b4e93b36216db2b3bdd9500aae8247fa085c4b53f12cf36b5"
+    },
+    {
+      "block": 2,
+      "question": 14,
+      "kind": "Questions",
+      "page": 14,
+      "filename": "block2-q14-question-1.png",
+      "sha256": "d9a1a4d7292d614221f1f2bf09b143ae9291c9594c778638fc2100d70a07d6b9",
+      "pixelSha256": "7a9596e135f691c1735ab8513306beb64ba23c48df0090c9bb7f775bcc4a5e28"
+    },
+    {
+      "block": 2,
+      "question": 14,
+      "kind": "Answers",
+      "page": 14,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "7a9596e135f691c1735ab8513306beb64ba23c48df0090c9bb7f775bcc4a5e28"
+    },
+    {
+      "block": 2,
+      "question": 16,
+      "kind": "Questions",
+      "page": 16,
+      "filename": "block2-q16-question-1.png",
+      "sha256": "b6623ba422ea59b013ca0aed4310d92561234121c72c4e5ea56e0a0d0e88b07a",
+      "pixelSha256": "1201b3c725d02fd43a579f1d5e2402b742e9690d51c3e1585be9c0180b18878c"
+    },
+    {
+      "block": 2,
+      "question": 16,
+      "kind": "Answers",
+      "page": 16,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "1201b3c725d02fd43a579f1d5e2402b742e9690d51c3e1585be9c0180b18878c"
+    },
+    {
+      "block": 2,
+      "question": 17,
+      "kind": "Questions",
+      "page": 17,
+      "filename": "block2-q17-question-1.png",
+      "sha256": "ceed42bbe1a020e9d0f56399781def9981efefeb83becda42ed84479f68b2578",
+      "pixelSha256": "03f35dcca2ccbdd05b8e435d15e6102fbb768fbf74014a27e120b5a10e83da4f"
+    },
+    {
+      "block": 2,
+      "question": 17,
+      "kind": "Questions",
+      "page": 17,
+      "filename": "block2-q17-question-2.png",
+      "sha256": "88d9bb43681d192878613c869d8e259094a25f293ed4cb4cbe535b3a5538d09b",
+      "pixelSha256": "84fbef533b9ef392edef675f8f0202b31fdb4ae9f94304b403d41b5ecec27492"
+    },
+    {
+      "block": 2,
+      "question": 17,
+      "kind": "Answers",
+      "page": 17,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "03f35dcca2ccbdd05b8e435d15e6102fbb768fbf74014a27e120b5a10e83da4f"
+    },
+    {
+      "block": 2,
+      "question": 17,
+      "kind": "Answers",
+      "page": 17,
+      "duplicateQuestionFigure": true,
+      "pixelSha256": "84fbef533b9ef392edef675f8f0202b31fdb4ae9f94304b403d41b5ecec27492"
+    },
+    {
+      "block": 3,
+      "question": 3,
+      "kind": "Questions",
+      "page": 3,
+      "filename": "block3-q03-question-03-1.png",
+      "sha256": "5a9925144af465efc86467a6e736a19ff71859d971085cd9b5d93e4964c03038",
+      "sourceImageSha256": "5a9925144af465efc86467a6e736a19ff71859d971085cd9b5d93e4964c03038"
+    },
+    {
+      "block": 3,
+      "question": 5,
+      "kind": "Questions",
+      "page": 5,
+      "filename": "block3-q05-question-05-1.png",
+      "sha256": "26a22b3665b4da7c58e10233850f0b959f3902862a48ddb1edf36ab905b2f76c",
+      "sourceImageSha256": "26a22b3665b4da7c58e10233850f0b959f3902862a48ddb1edf36ab905b2f76c"
+    },
+    {
+      "block": 3,
+      "question": 9,
+      "kind": "Questions",
+      "page": 10,
+      "filename": "block3-q09-question-10-1.jpeg",
+      "sha256": "71cdbe4276e8220eaaccbd143731b165c06ef3a4667709bb1aea72229940c52f",
+      "sourceImageSha256": "71cdbe4276e8220eaaccbd143731b165c06ef3a4667709bb1aea72229940c52f"
+    },
+    {
+      "block": 3,
+      "question": 11,
+      "kind": "Questions",
+      "page": 12,
+      "filename": "block3-q11-question-12-1.jpeg",
+      "sha256": "1af74ce1a983e45351434468d2e6cc65dc8ab4347f4aea2f6c376b5b9ec879a8",
+      "sourceImageSha256": "be00b2301d4f2d8f6ca58c9ca61ae2ae1dcb5ea57c5b6bdcc7019a174ff79d76"
+    },
+    {
+      "block": 3,
+      "question": 13,
+      "kind": "Questions",
+      "page": 15,
+      "filename": "block3-q13-question-15-1.png",
+      "sha256": "9846b04ac32764740e3f4d2cd93d5fc978185586534c19f39990c8d3e27e0f5e",
+      "sourceImageSha256": "9846b04ac32764740e3f4d2cd93d5fc978185586534c19f39990c8d3e27e0f5e"
+    },
+    {
+      "block": 3,
+      "question": 20,
+      "kind": "Questions",
+      "page": 22,
+      "filename": "block3-q20-question-22-1.jpeg",
+      "sha256": "673282902db741a2f47ced5df52d82f147d61aeddffbbb10f4458444ac568016",
+      "sourceImageSha256": "673282902db741a2f47ced5df52d82f147d61aeddffbbb10f4458444ac568016"
+    },
+    {
+      "block": 3,
+      "question": 1,
+      "kind": "Answers",
+      "page": 2,
+      "filename": "block3-q01-explanation-02-1.png",
+      "sha256": "9fe2bcc6dc6656b2852c77f3d97ec24222b1c3fee770e838917b15f1a80efe55",
+      "sourceImageSha256": "9fe2bcc6dc6656b2852c77f3d97ec24222b1c3fee770e838917b15f1a80efe55"
+    },
+    {
+      "block": 3,
+      "question": 3,
+      "kind": "Answers",
+      "page": 5,
+      "filename": "block3-q03-explanation-05-1.png",
+      "sha256": "48c31d7cf3354dac60a481c3d9fc3dee05723b43566b1fa6a1b26bda748380ed",
+      "sourceImageSha256": "48c31d7cf3354dac60a481c3d9fc3dee05723b43566b1fa6a1b26bda748380ed"
+    },
+    {
+      "block": 3,
+      "question": 6,
+      "kind": "Answers",
+      "page": 12,
+      "filename": "block3-q06-explanation-12-1.png",
+      "sha256": "2989244b873369f8ed1c57d49208465815aefefab720af52cef7dfe826d773b3",
+      "sourceImageSha256": "2989244b873369f8ed1c57d49208465815aefefab720af52cef7dfe826d773b3"
+    },
+    {
+      "block": 3,
+      "question": 11,
+      "kind": "Answers",
+      "page": 20,
+      "filename": "block3-q11-explanation-20-1.jpeg",
+      "sha256": "a2b863d0a298c3341077417e14bef53406a24137bc86baf8dcf26bd5ed5fbe5c",
+      "sourceImageSha256": "872a0e09e4e0206fc9dc519b83308d5172f605763ec1b1ef3282e03c91aee102"
+    },
+    {
+      "block": 3,
+      "question": 11,
+      "kind": "Answers",
+      "page": 20,
+      "filename": "block3-q11-explanation-20-2.jpeg",
+      "sha256": "d057827619b0e4f3c854c14deaba281483f691d046d6ab2a75b826616faf6c0f",
+      "sourceImageSha256": "d057827619b0e4f3c854c14deaba281483f691d046d6ab2a75b826616faf6c0f"
+    },
+    {
+      "block": 3,
+      "question": 16,
+      "kind": "Answers",
+      "page": 28,
+      "filename": "block3-q16-explanation-28-1.png",
+      "sha256": "2246dc3a43adb8e8d5e6dbfbbf07231fafe1b757b1a784a76840b9279fa5c304",
+      "sourceImageSha256": "2246dc3a43adb8e8d5e6dbfbbf07231fafe1b757b1a784a76840b9279fa5c304"
+    },
+    {
+      "block": 3,
+      "question": 16,
+      "kind": "Answers",
+      "page": 29,
+      "filename": "block3-q16-explanation-29-1.jpeg",
+      "sha256": "78d9ebe752a0f7247b5f3f2b331b554ae57ad733d4355c5f5115387be4bc2a22",
+      "sourceImageSha256": "78d9ebe752a0f7247b5f3f2b331b554ae57ad733d4355c5f5115387be4bc2a22"
+    },
+    {
+      "block": 3,
+      "question": 18,
+      "kind": "Answers",
+      "page": 33,
+      "filename": "block3-q18-explanation-33-1.png",
+      "sha256": "9065ca5ac6044c7e4b5938352fdeb89f7bf4897a6188b7d0de72fe9eb6f127af",
+      "sourceImageSha256": "9065ca5ac6044c7e4b5938352fdeb89f7bf4897a6188b7d0de72fe9eb6f127af"
+    },
+    {
+      "block": 3,
+      "question": 18,
+      "kind": "Answers",
+      "page": 34,
+      "filename": "block3-q18-explanation-34-1.png",
+      "sha256": "bfaeab8d92660bcc11b778df9c538b25df2bebc79b21a9ef11125709496455e9",
+      "sourceImageSha256": "bfaeab8d92660bcc11b778df9c538b25df2bebc79b21a9ef11125709496455e9"
+    },
+    {
+      "block": 3,
+      "question": 20,
+      "kind": "Answers",
+      "page": 38,
+      "filename": "block3-q20-explanation-38-1.png",
+      "sha256": "f586dd628eef131f95def334d3f488f7e24131a1212f0fe7a60567ae2fc5d3b2",
+      "sourceImageSha256": "f586dd628eef131f95def334d3f488f7e24131a1212f0fe7a60567ae2fc5d3b2"
+    }
+  ],
+  "provenance": "Question wording, answer markings, pearls, critiques, figures and table values are from the supplied typeset study editions. The supplied summaries are retained; no new clinical guidance or missing content is generated."
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PICU MCQ Bank</string>
+    <string name="title_activity_main">PICU MCQ Bank</string>
+    <string name="package_name">com.sajjadalkadhem.picumcqbank</string>
+    <string name="custom_url_scheme">com.sajjadalkadhem.picumcqbank</string>
+</resources>
