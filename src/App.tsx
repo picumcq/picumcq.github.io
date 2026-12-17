@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
   Flame, GraduationCap, HeartPulse, Home, Layers, Library, ListChecks, Moon, Play,
-  RotateCcw, Search, Shuffle, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
+  Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
@@ -89,6 +89,7 @@ export default function App() {
   const [activeId, setActiveId] = useState<string | null>(null);
   const [setup, setSetup] = useState<ExamGroup | null>(null);
   const [query, setQuery] = useState("");
+  const [installOpen, setInstallOpen] = useState(false);
   const [dark, setDark] = useState(() => localStorage.getItem("picu_theme") === "dark" ||
     (!localStorage.getItem("picu_theme") && matchMedia("(prefers-color-scheme: dark)").matches));
 
@@ -97,6 +98,13 @@ export default function App() {
     localStorage.setItem("picu_theme", dark ? "dark" : "light");
   }, [dark]);
   useEffect(() => { localStorage.setItem(KEY, JSON.stringify(sessions)); }, [sessions]);
+  useEffect(() => {
+    const standalone = matchMedia("(display-mode: standalone)").matches || (navigator as any).standalone === true;
+    if (!standalone && !localStorage.getItem("picu_install_dismissed")) {
+      const t = setTimeout(() => setInstallOpen(true), 900);
+      return () => clearTimeout(t);
+    }
+  }, []);
 
   const counts = useMemo(() => new Map(examGroups.map((g) => [g.id, allQuestions.filter(g.match).length])), []);
   const active = sessions.find((s) => s.id === activeId) || null;
@@ -262,6 +270,11 @@ export default function App() {
                 <span className="row-icon" style={{ background: "linear-gradient(135deg,#0b3d91,#2b7de0)" }}><GraduationCap size={18} /></span>
                 <span className="row-main"><strong>PICU MCQ Bank</strong><small>For education and exam preparation only — not medical advice.</small></span>
               </div>
+              <button className="row" onClick={() => setInstallOpen(true)}>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#c9a227)" }}><Smartphone size={18} /></span>
+                <span className="row-main"><strong>Install the app</strong><small>Add PICU MCQ Bank to your Home Screen.</small></span>
+                <ChevronRight size={17} className="chev" />
+              </button>
               <div className="row static">
                 <span className="row-icon" style={{ background: "linear-gradient(135deg,#8a6d1c,#c9a227)" }}><Activity size={18} /></span>
                 <span className="row-main"><strong>Privacy</strong><small>No accounts, no tracking. Progress stays on your device.</small></span>
@@ -282,6 +295,7 @@ export default function App() {
       </nav>
 
       {setup && <SetupSheet group={setup} close={() => setSetup(null)} start={start} />}
+      {installOpen && <InstallSheet close={() => { localStorage.setItem("picu_install_dismissed", "1"); setInstallOpen(false); }} />}
     </div>
   );
 }
@@ -313,6 +327,62 @@ function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; o
         <ChevronRight size={17} className="chev" />
       </button>
       {onDelete && <button className="delete" aria-label="Delete session" onClick={onDelete}><Trash2 size={18} /></button>}
+    </div>
+  );
+}
+
+
+function InstallSheet({ close }: { close: () => void }) {
+  const [closing, setClosing] = useState(false);
+  const [deferred, setDeferred] = useState<any>(null);
+  const ua = navigator.userAgent;
+  const isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const isAndroid = /Android/.test(ua);
+  useEffect(() => {
+    const h = (e: any) => { e.preventDefault(); setDeferred(e); };
+    window.addEventListener("beforeinstallprompt", h);
+    return () => window.removeEventListener("beforeinstallprompt", h);
+  }, []);
+  const dismiss = () => { setClosing(true); setTimeout(close, 260); };
+  const steps = isIOS
+    ? [
+        { icon: <Share size={19} />, title: "Tap Share", text: "In Safari, tap the Share button in the toolbar." },
+        { icon: <Plus size={19} />, title: "Add to Home Screen", text: "Scroll down and choose “Add to Home Screen”." },
+        { icon: <Check size={19} />, title: "Tap Add", text: "The gold P icon appears on your Home Screen — full-screen, offline." },
+      ]
+    : isAndroid
+    ? [
+        { icon: <MoreVertical size={19} />, title: "Open the browser menu", text: "In Chrome, tap the ⋮ menu at the top right." },
+        { icon: <Download size={19} />, title: "Install app", text: "Choose “Install app” or “Add to Home screen”." },
+        { icon: <Check size={19} />, title: "Confirm", text: "The gold P icon appears on your Home Screen — full-screen, offline." },
+      ]
+    : [
+        { icon: <Smartphone size={19} />, title: "Open on your phone", text: "Open this link in Safari (iPhone) or Chrome (Android)." },
+        { icon: <Share size={19} />, title: "Add to Home Screen", text: "iPhone: Share → Add to Home Screen. Android: menu → Install app." },
+        { icon: <Check size={19} />, title: "Done", text: "It opens full-screen from its own icon and works offline." },
+      ];
+  return (
+    <div className={`sheet-backdrop ${closing ? "closing" : ""}`} onClick={dismiss}>
+      <div className="sheet install-sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="grabber" />
+        <img className="install-icon" src="./icons/icon-192.png" alt="PICU MCQ Bank icon" />
+        <h2>Install PICU MCQ Bank</h2>
+        <p className="subtitle install-sub">Keep it on your Home Screen — one tap, full-screen, works offline.</p>
+        <div className="install-steps">
+          {steps.map((st, i) => (
+            <div className="install-step rise" key={st.title} style={stagger(i)}>
+              <span className="install-step-icon">{st.icon}</span>
+              <span className="row-main"><strong>{i + 1}. {st.title}</strong><small>{st.text}</small></span>
+            </div>
+          ))}
+        </div>
+        {deferred && (
+          <button className="primary" onClick={async () => { deferred.prompt(); await deferred.userChoice; dismiss(); }}>
+            <Download size={17} /> Install now
+          </button>
+        )}
+        <button className={deferred ? "ghost" : "primary"} onClick={dismiss}>{deferred ? "Not now" : "Got it"}</button>
+      </div>
     </div>
   );
 }
