@@ -29,11 +29,12 @@ function loadSessions(): Session[] {
 }
 
 /* ---------- source identity: gradient + icon per source ---------- */
+/* Sajjad's palette: royal blue + gold only */
 const PALETTES: [string, string][] = [
-  ["#0a84ff", "#5e5ce6"], ["#ff375f", "#ff9f0a"], ["#30d158", "#64d2ff"],
-  ["#bf5af2", "#ff375f"], ["#64d2ff", "#0a84ff"], ["#ff9f0a", "#ffd60a"],
-  ["#5e5ce6", "#bf5af2"], ["#30d158", "#0a84ff"], ["#ff6482", "#bf5af2"],
-  ["#64d2ff", "#30d158"],
+  ["#0b3d91", "#1565d8"], ["#071633", "#0b3d91"], ["#104a9e", "#1b74e4"],
+  ["#0a2a5e", "#1256b8"], ["#0d448f", "#2b7de0"], ["#081f47", "#0f4c9c"],
+  ["#123f7d", "#1a66c9"], ["#0a3573", "#0e5ac2"], ["#0b3d91", "#c9a227"],
+  ["#071633", "#1559b3"],
 ];
 const ICONS = [HeartPulse, Brain, Stethoscope, Activity, Zap, GraduationCap, Layers, Sparkles, BookOpen, Target];
 function sourceMeta(id: string) {
@@ -68,7 +69,7 @@ function Ring({ value, size = 132, stroke = 13, children }: { value: number; siz
       <svg width={size} height={size}>
         <defs>
           <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#64d2ff" /><stop offset="55%" stopColor="#0a84ff" /><stop offset="100%" stopColor="#bf5af2" />
+            <stop offset="0%" stopColor="#2b7de0" /><stop offset="55%" stopColor="#0b3d91" /><stop offset="100%" stopColor="#c9a227" />
           </linearGradient>
         </defs>
         <circle cx={size / 2} cy={size / 2} r={r} className="ring-track" strokeWidth={stroke} />
@@ -165,9 +166,9 @@ export default function App() {
 
             <div className="stat-grid">
               {[
-                { icon: <Layers size={19} />, v: allQuestions.length, label: "Questions", tint: "#0a84ff" },
-                { icon: <ListChecks size={19} />, v: stats.answered, label: "Answered", tint: "#30d158" },
-                { icon: <Flame size={19} />, v: stats.activeDays, label: "Active days", tint: "#ff9f0a" },
+                { icon: <Layers size={19} />, v: allQuestions.length, label: "Questions", tint: "#0b3d91" },
+                { icon: <ListChecks size={19} />, v: stats.answered, label: "Answered", tint: "#c9a227" },
+                { icon: <Flame size={19} />, v: stats.activeDays, label: "Active days", tint: "#1559b3" },
               ].map((s, i) => (
                 <div className="stat glass rise" key={s.label} style={stagger(2 + i)}>
                   <span className="stat-icon" style={{ background: s.tint }}>{s.icon}</span>
@@ -253,16 +254,16 @@ export default function App() {
             </header>
             <div className="grouped glass rise" style={stagger(1)}>
               <button className="row" onClick={() => setDark(!dark)}>
-                <span className="row-icon" style={{ background: "linear-gradient(135deg,#5e5ce6,#bf5af2)" }}>{dark ? <Sun size={18} /> : <Moon size={18} />}</span>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#0b3d91)" }}>{dark ? <Sun size={18} /> : <Moon size={18} />}</span>
                 <span className="row-main"><strong>Appearance</strong><small>{dark ? "Dark" : "Light"}</small></span>
                 <span className={`switch ${dark ? "on" : ""}`}><i /></span>
               </button>
               <div className="row static">
-                <span className="row-icon" style={{ background: "linear-gradient(135deg,#0a84ff,#64d2ff)" }}><GraduationCap size={18} /></span>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#0b3d91,#2b7de0)" }}><GraduationCap size={18} /></span>
                 <span className="row-main"><strong>PICU MCQ Bank</strong><small>For education and exam preparation only — not medical advice.</small></span>
               </div>
               <div className="row static">
-                <span className="row-icon" style={{ background: "linear-gradient(135deg,#30d158,#64d2ff)" }}><Activity size={18} /></span>
+                <span className="row-icon" style={{ background: "linear-gradient(135deg,#8a6d1c,#c9a227)" }}><Activity size={18} /></span>
                 <span className="row-main"><strong>Privacy</strong><small>No accounts, no tracking. Progress stays on your device.</small></span>
               </div>
             </div>
@@ -301,7 +302,7 @@ function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; o
   return (
     <div className="row-wrap">
       <button className="row grow" onClick={onOpen}>
-        <span className="row-icon" style={{ background: s.status === "completed" ? "linear-gradient(135deg,#ff9f0a,#ffd60a)" : m.grad }}>
+        <span className="row-icon" style={{ background: s.status === "completed" ? "linear-gradient(135deg,#a8841f,#e6c65c)" : m.grad }}>
           {s.status === "completed" ? <Trophy size={18} /> : <Play size={18} fill="currentColor" />}
         </span>
         <span className="row-main">
@@ -419,9 +420,9 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
           </div>
           <div className="stat-grid">
             {[
-              { icon: <Check size={19} />, v: correct, label: "Correct", tint: "#30d158" },
-              { icon: <X size={19} />, v: wrong, label: "Incorrect", tint: "#ff453a" },
-              { icon: <ListChecks size={19} />, v: done, label: "Answered", tint: "#0a84ff" },
+              { icon: <Check size={19} />, v: correct, label: "Correct", tint: "#c9a227" },
+              { icon: <X size={19} />, v: wrong, label: "Incorrect", tint: "#b04a44" },
+              { icon: <ListChecks size={19} />, v: done, label: "Answered", tint: "#0b3d91" },
             ].map((s, i) => (
               <div className="stat glass rise" key={s.label} style={stagger(4 + i)}>
                 <span className="stat-icon" style={{ background: s.tint }}>{s.icon}</span>
