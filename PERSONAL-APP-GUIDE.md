@@ -9,7 +9,7 @@
 يُرفع كمستودع GitHub جديد (منفصل عن موقعك الأصلي اللي ما تغيّر فيه شيء)
 ويُفعَّل GitHub Pages عليه، فيصير الرابط مثل:
 
-`https://sadaoy15.github.io/PICUMCQAPP/`
+`https://sadaoy15.github.io/PICU/`
 
 ## التثبيت على آيفون (بدون متجر وبدون رسوم)
 
