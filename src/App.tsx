@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import StatsView from "./StatsView";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
   Crown, Flame, GraduationCap, HeartPulse, History, Home, Layers, Library, List, ListChecks, Moon, Play,
@@ -93,6 +94,7 @@ const stagger = (i: number) => ({ animationDelay: `${Math.min(i * 70, 560)}ms` }
 
 export default function App() {
   const [tab, setTab] = useState<Tab>("today");
+  const [statsOpen, setStatsOpen] = useState(() => location.search.includes("stats"));
   const [sessions, setSessions] = useState<Session[]>(loadSessions);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [setup, setSetup] = useState<ExamGroup | null>(null);
@@ -347,13 +349,14 @@ export default function App() {
               </button>
               <div className="row static">
                 <span className="row-icon" style={{ background: "linear-gradient(135deg,#8a6d1c,#c9a227)" }}><Activity size={18} /></span>
-                <span className="row-main"><strong>Privacy</strong><small>No accounts, no tracking. Progress stays on your device.</small></span>
+                <span className="row-main"><strong>Privacy</strong><small>No accounts. Anonymous visit counts only. Progress stays on your device.</small></span>
               </div>
             </div>
           </>
         )}
       </main>
 
+      {statsOpen && <StatsView close={() => setStatsOpen(false)} />}
       {searchOpen && <GlobalSearch close={() => setSearchOpen(false)} open={openSearchResult} />}
 
       <nav className="tabbar" aria-label="Main">
