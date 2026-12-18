@@ -2,7 +2,7 @@ import type { Question } from "@/types/question";
 
 export interface ExamGroup {
   id: string; label: string; description: string; section: string;
-  match: (q: Question) => boolean; subCategoryPrefix?: string;
+  match: (q: Question) => boolean; subCategoryPrefix?: string; pool?: "main" | "exams";
 }
 
 const prep = [2019, 2020, 2021].map((y) => ({
@@ -32,4 +32,32 @@ export const examGroups: ExamGroup[] = [
   { id: "passmachine-pediatrics", label: "American Physician Institute 2012–2020", description: "283 source items across 31 chapters", section: "Books & Reviews", match: (q) => q.category.startsWith("American Physician Institute 2012-2020"), subCategoryPrefix: "American Physician Institute 2012-2020" },
   { id: "study-prep", label: "Study All PREP", description: "All PREP questions combined (2019–2026)", section: "Collections", match: (q) => q.category.startsWith("PREP") },
   { id: "study-all", label: "Study Everything", description: "All questions from all sources combined", section: "Collections", match: () => true },
+];
+
+/* ---------- Old Exams (native, merged from PICU Exams) ---------- */
+const finals = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2018, 2017];
+const promos = [2026, 2025, 2022, 2021, 2019, 2018];
+export const oldExamGroups: ExamGroup[] = [
+  { id: "master-2017-2026", label: "Master 2017–2026",
+    description: "All old MCQs in one file — every repeat merged, asked once",
+    section: "Master", pool: "exams",
+    match: (q: Question) => q.category === "Master 2017–2026" },
+  ...finals.map((y) => ({
+    id: `final-${y}`, label: `PICU Final ${y}`,
+    description: `Old final exam questions, as recalled (${y})`,
+    section: "Final Exams", pool: "exams" as const,
+    match: (q: Question) => q.category === `PICU Final ${y}`,
+  })),
+  ...promos.map((y) => ({
+    id: `promotion-${y}`, label: `PICU Promotion ${y}`,
+    description: `Old promotion exam questions, as recalled (${y})`,
+    section: "Promotion Exams", pool: "exams" as const,
+    match: (q: Question) => q.category === `PICU Promotion ${y}`,
+  })),
+  { id: "old-all-finals", label: "All Final Exams", description: "Every final exam year combined", section: "Collections", pool: "exams",
+    match: (q) => q.category.startsWith("PICU Final") },
+  { id: "old-all-promos", label: "All Promotion Exams", description: "Every promotion exam year combined", section: "Collections", pool: "exams",
+    match: (q) => q.category.startsWith("PICU Promotion") },
+  { id: "old-study-all", label: "Study Everything", description: "All old exam questions combined, year by year", section: "Collections", pool: "exams",
+    match: (q) => q.category !== "Master 2017–2026" },
 ];

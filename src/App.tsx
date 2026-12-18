@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
-  Flame, GraduationCap, HeartPulse, History, Home, Layers, Library, List, ListChecks, Moon, Play,
+  Crown, Flame, GraduationCap, HeartPulse, History, Home, Layers, Library, List, ListChecks, Moon, Play,
   Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
+import examsRaw from "@/data/exams.json";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
 import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/question";
-import { examGroups, type ExamGroup } from "./groups";
+import { examGroups, oldExamGroups, type ExamGroup } from "./groups";
 
 type Mode = "study" | "test";
 type Tab = "today" | "library" | "exams" | "sessions" | "more";
@@ -19,7 +20,11 @@ interface Session {
   marked: number[]; status: "active" | "completed"; updatedAt: string;
 }
 const KEY = "picu_new_sessions_v1";
-const byId = new Map(allQuestions.map((q) => [q.id, q]));
+export const EXAM_ID_OFFSET = 100000;
+const examQuestions: Question[] = (examsRaw as unknown as Question[])
+  .map((q) => ({ ...q, id: q.id + EXAM_ID_OFFSET }));
+const poolQuestions = (g: ExamGroup) => (g.pool === "exams" ? examQuestions : allQuestions);
+const byId = new Map([...allQuestions, ...examQuestions].map((q) => [q.id, q]));
 const shuffle = <T,>(a: T[]) => { const x = [...a]; for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
 const asset = (src: string) => src.replace(/^\/?PICUMCQBANK\//, "").replace(/^\//, "./");
 const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
@@ -38,6 +43,8 @@ const PALETTES: [string, string][] = [
 ];
 const ICONS = [HeartPulse, Brain, Stethoscope, Activity, Zap, GraduationCap, Layers, Sparkles, BookOpen, Target];
 function sourceMeta(id: string) {
+  if (id === "master-2017-2026")
+    return { grad: "linear-gradient(135deg, #071633, #8a6d1c 55%, #c9a227)", a: "#071633", b: "#c9a227", Icon: Crown };
   let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   const [a, b] = PALETTES[h % PALETTES.length];
   return { grad: `linear-gradient(135deg, ${a}, ${b})`, a, b, Icon: ICONS[h % ICONS.length] };
@@ -91,7 +98,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [installOpen, setInstallOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
-  const [examsOpened, setExamsOpened] = useState(false);
+  const [examQuery, setExamQuery] = useState("");
   const [dark, setDark] = useState(() => localStorage.getItem("picu_theme") === "dark" ||
     (!localStorage.getItem("picu_theme") && matchMedia("(prefers-color-scheme: dark)").matches));
 
@@ -108,7 +115,7 @@ export default function App() {
     }
   }, []);
 
-  const counts = useMemo(() => new Map(examGroups.map((g) => [g.id, allQuestions.filter(g.match).length])), []);
+  const counts = useMemo(() => new Map([...examGroups, ...oldExamGroups].map((g) => [g.id, poolQuestions(g).filter(g.match).length])), []);
   const active = sessions.find((s) => s.id === activeId) || null;
   const stats = useMemo(() => {
     let answered = 0, correct = 0;
@@ -122,7 +129,7 @@ export default function App() {
   }, [sessions]);
 
   const start = (group: ExamGroup, subCat: string, mode: Mode, random: boolean) => {
-    let qs = allQuestions.filter(group.match);
+    let qs = poolQuestions(group).filter(group.match);
     if (subCat !== "all") qs = qs.filter((q) => q.category === subCat);
     if (random) qs = shuffle(qs);
     const s: Session = {
@@ -135,7 +142,7 @@ export default function App() {
   const patch = (id: string, p: Partial<Session>) =>
     setSessions((prev) => prev.map((s) => (s.id === id ? { ...s, ...p, updatedAt: new Date().toISOString() } : s)));
   const openSearchResult = (group: ExamGroup, questionId: number) => {
-    const qs = allQuestions.filter(group.match);
+    const qs = poolQuestions(group).filter(group.match);
     const idx = Math.max(qs.findIndex((q) => q.id === questionId), 0);
     const s: Session = {
       id: `s-${Date.now()}`, examId: group.id, examLabel: group.label, subCat: "all", mode: "study", random: false,
@@ -254,6 +261,53 @@ export default function App() {
           </>
         )}
 
+        {tab === "exams" && (() => {
+          const master = oldExamGroups.find((g) => g.id === "master-2017-2026")!;
+          const rest = oldExamGroups.filter((g) => g.id !== master.id);
+          const shown = rest.filter((g) => (g.label + g.description).toLowerCase().includes(examQuery.toLowerCase()));
+          const examSections = [...new Set(rest.map((g) => g.section))];
+          return (
+            <>
+              <header className="large-title rise" style={stagger(0)}>
+                <p className="eyebrow">Final & Promotion</p><h1>Old Exams</h1>
+                <p className="subtitle">Start with the Master file, or choose an exam year.</p>
+              </header>
+              <button className="global-search-bar glass rise" style={stagger(1)} onClick={() => setSearchOpen(true)}>
+                <Search size={19} /><span>Search all {examQuestions.length.toLocaleString()} old exam questions…</span>
+              </button>
+              <label className="search glass rise" style={stagger(1)}>
+                <Search size={18} />
+                <input value={examQuery} onChange={(e) => setExamQuery(e.target.value)} placeholder="Search exams" />
+                {examQuery && <button aria-label="Clear" onClick={() => setExamQuery("")}><X size={16} /></button>}
+              </label>
+              <h3 className="section-title rise" style={stagger(2)}>Master</h3>
+              <button className="master-card rise" style={{ ...stagger(3), background: sourceMeta(master.id).grad }}
+                onClick={() => setSetup(master)}>
+                <span className="feature-glow" />
+                <span className="master-icon"><Crown size={30} /></span>
+                <span className="master-copy">
+                  <strong>Master 2017–2026 · {(counts.get(master.id) || 0).toLocaleString()} questions</strong>
+                  <small>{master.description}</small>
+                </span>
+                <span className="master-go">Start <ChevronRight size={16} /></span>
+              </button>
+              {examSections.map((sec, si) => {
+                const items = shown.filter((g) => g.section === sec && (counts.get(g.id) || 0) > 0);
+                if (!items.length) return null;
+                return (
+                  <div key={sec} className="rise" style={stagger(4 + si)}>
+                    <h3 className="section-title">{sec}</h3>
+                    <div className="grouped glass">
+                      {items.map((g) => <GroupRow key={g.id} g={g} count={counts.get(g.id) || 0} onOpen={() => setSetup(g)} />)}
+                    </div>
+                  </div>
+                );
+              })}
+              {shown.length === 0 && <div className="empty"><Search size={34} /><p>No exams match “{examQuery}”.</p></div>}
+            </>
+          );
+        })()}
+
         {tab === "sessions" && (
           <>
             <header className="large-title rise" style={stagger(0)}>
@@ -302,18 +356,10 @@ export default function App() {
 
       {searchOpen && <GlobalSearch close={() => setSearchOpen(false)} open={openSearchResult} />}
 
-      {examsOpened && (
-        <iframe
-          className={`exams-frame ${tab === "exams" ? "show" : ""}`}
-          src="https://picumcq.github.io/exams/"
-          title="PICU Old Exams"
-        />
-      )}
-
       <nav className="tabbar" aria-label="Main">
         <span className="tab-pill" style={{ transform: `translateX(${tabIndex * 100}%)` }} />
         {tabs.map(([id, Icon, label]) => (
-          <button key={id} className={tab === id ? "active" : ""} onClick={() => { if (id === "exams") setExamsOpened(true); setTab(id); }} aria-label={label}>
+          <button key={id} className={tab === id ? "active" : ""} onClick={() => setTab(id)} aria-label={label}>
             <Icon size={23} strokeWidth={tab === id ? 2.4 : 1.9} /><span>{label}</span>
           </button>
         ))}
@@ -351,14 +397,14 @@ function cleanScenario(raw?: string): string {
 }
 
 /* ---------- global search ---------- */
-const searchGroups = examGroups.filter((g) => g.section !== "Collections");
+const searchGroups = [...examGroups, ...oldExamGroups].filter((g) => g.section !== "Collections");
 const questionHome = new Map<number, { group: ExamGroup; num: number }>();
 for (const g of searchGroups) {
-  allQuestions.filter(g.match).forEach((q, i) => {
+  poolQuestions(g).filter(g.match).forEach((q, i) => {
     if (!questionHome.has(q.id)) questionHome.set(q.id, { group: g, num: i + 1 });
   });
 }
-const searchIndex = allQuestions.map((q) => ({
+const searchIndex = [...allQuestions, ...examQuestions].map((q) => ({
   q,
   home: questionHome.get(q.id),
   hay: [q.title, q.displayScenario || q.scenario, ...Object.values(q.choices || {}),
@@ -428,7 +474,7 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
           <button className="icon-btn glass" onClick={close} aria-label="Close search"><ChevronLeft size={22} /></button>
           <div>
             <h1>Search questions</h1>
-            <p className="subtitle">{allQuestions.length.toLocaleString()} questions · stem, options & explanations</p>
+            <p className="subtitle">{(allQuestions.length + examQuestions.length).toLocaleString()} questions · stem, options & explanations</p>
           </div>
         </header>
         <label className="search glass search-big">
@@ -576,9 +622,9 @@ function SetupSheet({ group, close, start }: { group: ExamGroup; close: () => vo
   const [closing, setClosing] = useState(false);
   const subs = useMemo(() => {
     if (!group.subCategoryPrefix) return [];
-    return [...new Set(allQuestions.filter(group.match).map((q) => q.category))].sort();
+    return [...new Set(poolQuestions(group).filter(group.match).map((q) => q.category))].sort();
   }, [group]);
-  const count = allQuestions.filter(group.match).filter((q) => subCat === "all" || q.category === subCat).length;
+  const count = poolQuestions(group).filter(group.match).filter((q) => subCat === "all" || q.category === subCat).length;
   const m = sourceMeta(group.id);
   const dismiss = () => { setClosing(true); setTimeout(close, 260); };
   return (
@@ -673,7 +719,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
       const k = e.key.toLowerCase();
       if (!revealed && letters.includes(k.toUpperCase())) setSelected(k.toUpperCase());
       else if (!revealed && /^[1-9]$/.test(k) && letters[+k - 1]) setSelected(letters[+k - 1]);
-      else if (e.key === "Enter") { e.preventDefault(); revealed ? next() : submit(); }
+      else if (e.key === "Enter") { e.preventDefault(); revealed ? next() : (Object.keys(q.choices).length ? submit() : reveal()); }
       else if (e.key === "ArrowRight" && revealed) next();
       else if (e.key === "ArrowLeft" && index > 0) go(index - 1);
       else if (k === "r" && !revealed) reveal();
@@ -725,6 +771,8 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const explanationFigures = q.visuals?.explanation || [];
   const clinical = q.clinicalData?.length ? q.clinicalData : (inlineClinicalData as any)[q.id] || [];
   const wasCorrect = revealed && selected === q.correctAnswer;
+  const isExam = q.id >= EXAM_ID_OFFSET;
+  const noChoices = !Object.keys(q.choices).length;
 
   return (
     <div className="app quiz">
@@ -747,6 +795,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
             <span className="q-chip">Question {(q.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || index + 1}</span>
           </div>
           <p className="scenario">{cleanScenario(q.displayScenario || q.scenario)}</p>
+          {isExam && noChoices && !revealed && <p className="hint">As recalled — options were not fully recorded for this item. Think of your answer, then reveal.</p>}
           {clinical.map((b: ClinicalDataBlock, i: number) => <DataTable key={i} block={b} />)}
           <Figures figures={figures} />
 
@@ -769,7 +818,9 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
             <section className={`explanation glass ${wasCorrect ? "good" : ""}`}>
               <div className="exp-head">
                 <span className="exp-badge">{wasCorrect ? <Check size={18} strokeWidth={3} /> : <Sparkles size={18} />}</span>
-                <h3>{q.correctAnswer ? `Answer ${q.correctAnswer}${q.correctAnswerText ? ` — ${q.correctAnswerText}` : ""}` : "No keyed answer"}</h3>
+                <h3>{isExam
+                  ? (q.correctAnswerText ? `${q.correctAnswer ? `Answer ${q.correctAnswer} — ` : "Exam answer: "}${q.correctAnswerText}` : "No answer marked in the recall")
+                  : (q.correctAnswer ? `Answer ${q.correctAnswer}${q.correctAnswerText ? ` — ${q.correctAnswerText}` : ""}` : "No keyed answer")}</h3>
               </div>
               {q.explanation && <p>{q.explanation}</p>}
               {(q.explanationData || []).map((b, i) => <DataTable key={i} block={b} />)}
@@ -786,8 +837,12 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
         <button className="icon-btn glass" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
         {!revealed ? (
           <>
-            <button className="secondary glass" onClick={reveal}>Reveal</button>
-            <button className="primary grow" disabled={!selected} onClick={submit}>Check answer</button>
+            {isExam && noChoices
+              ? <button className="primary grow" onClick={reveal}>Reveal exam answer</button>
+              : (<>
+                  <button className="secondary glass" onClick={reveal}>Reveal</button>
+                  <button className="primary grow" disabled={!selected} onClick={submit}>Check answer</button>
+                </>)}
           </>
         ) : (
           <button className="primary grow pop" onClick={next}>{index + 1 >= questions.length ? "Finish" : "Next question"} <ChevronRight size={18} /></button>
