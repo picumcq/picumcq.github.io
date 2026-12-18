@@ -1,9 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
   Crown, Flame, GraduationCap, HeartPulse, History, Home, Layers, Library, List, ListChecks, Moon, Play,
-  Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
+  Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, StickyNote, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
+import { NotePanel, hasNote, loadNotes, persistNotes, type NoteData, type NotesMap } from "./NotePanel";
 import { questions as allQuestions } from "@/data/questions";
 import examsRaw from "@/data/exams.json";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
@@ -667,6 +668,16 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   const [summary, setSummary] = useState(session.status === "completed");
   const [showList, setShowList] = useState(false);
   const [listQuery, setListQuery] = useState("");
+  const [notes, setNotes] = useState<NotesMap>(loadNotes);
+  const [noteOpen, setNoteOpen] = useState(false);
+  const saveNote = useCallback((qid: number, note: NoteData) => {
+    setNotes((prev) => {
+      const next = { ...prev };
+      if (hasNote(note)) next[qid] = note; else delete next[qid];
+      persistNotes(next);
+      return next;
+    });
+  }, []);
   const listRef = useRef<HTMLDivElement>(null);
   const currentRef = useRef<HTMLButtonElement>(null);
   const [dir, setDir] = useState(1);
@@ -714,8 +725,12 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
   useEffect(() => {
     const h = (e: KeyboardEvent) => {
       if (showList || summary || e.metaKey || e.ctrlKey || e.altKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT" || t.isContentEditable)) return;
       const letters = Object.keys(q.choices);
       const k = e.key.toLowerCase();
+      if (k === "n") { setNoteOpen((o) => !o); return; }
+      if (e.key === "Escape" && noteOpen) { setNoteOpen(false); return; }
       if (!revealed && letters.includes(k.toUpperCase())) setSelected(k.toUpperCase());
       else if (!revealed && /^[1-9]$/.test(k) && letters[+k - 1]) setSelected(letters[+k - 1]);
       else if (e.key === "Enter") { e.preventDefault(); revealed ? next() : (Object.keys(q.choices).length ? submit() : reveal()); }
@@ -831,6 +846,24 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
         </div>
       </main>
 
+      {!noteOpen && (
+        <button className="note-fab" onClick={() => setNoteOpen(true)}
+          aria-label={hasNote(notes[q.id]) ? "Open my note for this question" : "Add a note to this question"}>
+          <StickyNote size={24} />
+          {hasNote(notes[q.id]) && <i className="note-fab-dot" />}
+        </button>
+      )}
+      {noteOpen && (
+        <NotePanel
+          key={q.id}
+          qid={q.id}
+          qLabel={`Question ${(q.title.match(/\bQ\s?(\d+)\b/i)?.[1]) || index + 1}`}
+          initial={notes[q.id]}
+          onSave={saveNote}
+          close={() => setNoteOpen(false)}
+        />
+      )}
+
       <footer className="quiz-footer">
         <span className="kbd-hint">A–E select · Enter check / next · ← → navigate</span>
         <button className="icon-btn glass" disabled={index === 0} onClick={() => go(index - 1)} aria-label="Previous"><ChevronLeft size={22} /></button>
@@ -870,6 +903,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
               <span><i className="dot incorrect" />Incorrect</span>
               <span><i className="dot answered" />Answered</span>
               <span><Bookmark size={12} fill="currentColor" />Marked</span>
+              <span><StickyNote size={12} />Note</span>
             </div>
             <div className="drawer-list" ref={listRef}>
               {questions.map((qq, i) => {
@@ -884,6 +918,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
                     onClick={() => go(i)}>
                     <span className="drawer-num">{i + 1}</span>
                     <span className="drawer-stem">{stem || qq.title || "Question"}</span>
+                    {hasNote(notes[qq.id]) && <StickyNote size={15} className="drawer-note" aria-label="Has a note" />}
                     {session.marked.includes(qq.id) && <Bookmark size={15} fill="currentColor" className="drawer-flag" />}
                     <i className={`dot ${i === index ? "current" : status || "todo"}`} />
                   </button>
