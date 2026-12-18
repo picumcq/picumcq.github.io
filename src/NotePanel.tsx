@@ -19,6 +19,7 @@ const COLORS = [
   { id: "navy", value: "#0b3d91", label: "Navy pen" },
   { id: "gold", value: "#b8860b", label: "Gold pen" },
   { id: "black", value: "#16181d", label: "Black pen" },
+  { id: "red", value: "#d92d20", label: "Red pen" },
 ];
 
 export function loadNotes(): NotesMap {
