@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   Activity, BookOpen, Bookmark, Brain, Check, ChevronLeft, ChevronRight, Clock3,
-  Flame, GraduationCap, HeartPulse, Home, Layers, Library, List, ListChecks, Moon, Play,
+  Flame, GraduationCap, HeartPulse, History, Home, Layers, Library, List, ListChecks, Moon, Play,
   Download, MoreVertical, Plus, RotateCcw, Search, Share, Shuffle, Smartphone, Sparkles, Stethoscope, Sun, Target, Trash2, Trophy, X, Zap,
 } from "lucide-react";
 import { questions as allQuestions } from "@/data/questions";
@@ -10,7 +10,7 @@ import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/questi
 import { examGroups, type ExamGroup } from "./groups";
 
 type Mode = "study" | "test";
-type Tab = "today" | "library" | "sessions" | "more";
+type Tab = "today" | "library" | "exams" | "sessions" | "more";
 type AnswerState = "correct" | "incorrect" | "revealed" | "unkeyed";
 interface Session {
   id: string; examId: string; examLabel: string; subCat: string; mode: Mode;
@@ -91,6 +91,7 @@ export default function App() {
   const [query, setQuery] = useState("");
   const [installOpen, setInstallOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [examsOpened, setExamsOpened] = useState(false);
   const [dark, setDark] = useState(() => localStorage.getItem("picu_theme") === "dark" ||
     (!localStorage.getItem("picu_theme") && matchMedia("(prefers-color-scheme: dark)").matches));
 
@@ -152,7 +153,7 @@ export default function App() {
   const featured = ["prep-2026", "mcckap-2023", "study-all", "critical-thinking-quiz"]
     .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
   const continueSessions = sessions.filter((s) => s.status === "active").slice(0, 3);
-  const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
+  const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["exams", History, "Old Exams"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
   const tabIndex = tabs.findIndex(([id]) => id === tab);
 
   return (
@@ -301,10 +302,18 @@ export default function App() {
 
       {searchOpen && <GlobalSearch close={() => setSearchOpen(false)} open={openSearchResult} />}
 
+      {examsOpened && (
+        <iframe
+          className={`exams-frame ${tab === "exams" ? "show" : ""}`}
+          src="https://picumcq.github.io/exams/"
+          title="PICU Old Exams"
+        />
+      )}
+
       <nav className="tabbar" aria-label="Main">
         <span className="tab-pill" style={{ transform: `translateX(${tabIndex * 100}%)` }} />
         {tabs.map(([id, Icon, label]) => (
-          <button key={id} className={tab === id ? "active" : ""} onClick={() => setTab(id)} aria-label={label}>
+          <button key={id} className={tab === id ? "active" : ""} onClick={() => { if (id === "exams") setExamsOpened(true); setTab(id); }} aria-label={label}>
             <Icon size={23} strokeWidth={tab === id ? 2.4 : 1.9} /><span>{label}</span>
           </button>
         ))}
