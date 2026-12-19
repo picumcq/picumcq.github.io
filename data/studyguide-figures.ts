@@ -4,6 +4,7 @@ import { QuestionVisuals } from "@/types/question";
 // only to the question ranges explicitly stated in the source.
 export const studyGuideVisualAssets: Record<number, QuestionVisuals> = {
   2975: { question: [{ src: "/images/studyguide/verified/sg-ch2-q12.png", label: "Oxygen delivery and consumption graph", caption: "" }] },
+  3013: { question: [{ src: "/images/studyguide/verified/sg-ch7-q3.png", label: "Three acini with different airway resistance and compliance", caption: "" }] },
   3089: { question: [{ src: "/images/studyguide/verified/sg-ch16-q2-4.png", label: "Arterial pressure waveform", caption: "" }] },
   3090: { question: [{ src: "/images/studyguide/verified/sg-ch16-q2-4.png", label: "Arterial pressure waveform", caption: "" }] },
   3091: { question: [{ src: "/images/studyguide/verified/sg-ch16-q2-4.png", label: "Arterial pressure waveform", caption: "" }] },

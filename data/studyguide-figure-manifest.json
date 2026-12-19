@@ -16,6 +16,21 @@
   },
   {
     "ids": [
+      3013
+    ],
+    "page": 186,
+    "sourceQuestion": "ch7-q3",
+    "label": "Three acini with different airway resistance and compliance",
+    "rect": [
+      76,
+      132,
+      326,
+      374
+    ],
+    "src": "/images/studyguide/verified/sg-ch7-q3.png"
+  },
+  {
+    "ids": [
       3089,
       3090,
       3091
