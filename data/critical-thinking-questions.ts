@@ -487,7 +487,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "A more homogeneous ventilation distribution is achieved due to favorable changes in thoraco-abdominal compliance",
-    "explanation": "Original source answer: A more homogenous ventilation distribution is achieved due to favorable changes in thoraco-abdominal compliance.\n\nSupplementary explanation from the supplied PowerPoint: Proning makes ventilation distribution more homogeneous via changes in chest-wall/abdominal compliance and lung shape matching. PROSEVA showed a mortality benefit; proning aids secretion drainage; sessions of ~16 h were used.",
+    "explanation": "Original source answer: C. A more homogenous ventilation distribution is achieved due to favorable changes in thoraco-abdominal compliance.\n\nSupplementary explanation from the supplied PowerPoint: Proning makes ventilation distribution more homogeneous via changes in chest-wall/abdominal compliance and lung shape matching. PROSEVA showed a mortality benefit; proning aids secretion drainage; sessions of ~16 h were used.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
