@@ -10184,11 +10184,10 @@ export const pcckmpArchiveQuestions: Question[] = [
     "title": "PCCKMP 2017 Question 74",
     "scenario": "A previously well, 3-year-old boy is intubated for respiratory failure due to lobar pneumonia with pleural empyema. He is placed on a dexmedetomidine infusion following intubation for sedation. Which of the following best describes the mechanism of action of demedetomidine in this patient?",
     "choices": {
-      "A": "Peripheral alpha, agonist",
+      "A": "Peripheral alpha agonist",
       "B": "Central alpha agonist",
-      "C": "Peripheral alpha agonist",
-      "D": "Central alpha antagonist",
-      "E": "Peripheral alpha, antagonist"
+      "C": "Central alpha antagonist",
+      "D": "Peripheral alpha antagonist"
     },
     "correctAnswer": null,
     "correctAnswerText": null,
