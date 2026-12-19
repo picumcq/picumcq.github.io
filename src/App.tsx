@@ -12,6 +12,7 @@ import { inlineClinicalData } from "@/lib/inline-clinical-data";
 import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/question";
 import { examGroups, oldExamGroups, type ExamGroup } from "./groups";
 
+declare const __BUILD_DATE__: string;
 type Mode = "study" | "test";
 type Tab = "today" | "library" | "exams" | "sessions" | "more";
 type AnswerState = "correct" | "incorrect" | "revealed" | "unkeyed";
@@ -176,6 +177,7 @@ export default function App() {
               <div className="hero-top"><p className="eyebrow">{today}</p><button className="search-fab glass" onClick={() => setSearchOpen(true)} aria-label="Search all questions"><Search size={21} /></button></div>
               <h1>Know what<br /><span className="grad-text">comes next.</span></h1>
               <p className="subtitle">Pediatric critical care · {allQuestions.length.toLocaleString()} questions · offline</p>
+              <p className="last-update"><span className="last-update-dot" aria-hidden />Last update: {__BUILD_DATE__}</p>
             </header>
 
             <section className="hero-card rise" style={stagger(1)}>
