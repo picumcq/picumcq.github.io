@@ -102,7 +102,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 01",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Sharma & Khilnani, JPCC 2020;7(1)",
@@ -419,7 +418,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint.",
       "This quiz's printed key gave 'excessive sensitivity to PTH'. The same question appears in Quiz 22 of this file, keyed to the parathyroid answer, which matches the physiology and is shown here."
     ],
     "references": [
@@ -443,7 +441,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Sharma & Khilnani, JPCC 2020;7:99-101",
@@ -467,7 +464,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Sharma & Khilnani, JPCC 2020;7:99-101",
@@ -491,7 +487,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Sharma & Khilnani, JPCC 2020;7:99-101",
@@ -1966,7 +1961,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 09",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Vinayak & Sharma, JPCC 2019;6(3):81-84 (Haematology-oncology)",
@@ -3935,7 +3929,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -3958,7 +3951,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -3979,7 +3971,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4003,7 +3994,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4026,7 +4016,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4049,7 +4038,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4072,7 +4060,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4095,7 +4082,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4118,7 +4104,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4139,7 +4124,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4162,7 +4146,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4185,7 +4168,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4209,7 +4191,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4232,7 +4213,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4255,7 +4235,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4278,7 +4257,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4301,7 +4279,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4324,7 +4301,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4347,7 +4323,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -4370,7 +4345,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2017;4(2):106-107 (ECMO)",
@@ -5157,7 +5131,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5181,7 +5154,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5205,7 +5177,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5228,7 +5199,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5252,7 +5222,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5276,7 +5245,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5299,7 +5267,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5323,7 +5290,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5346,7 +5312,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5370,7 +5335,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(1):65-66 (Physiology)",
@@ -5394,7 +5358,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5418,7 +5381,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5442,7 +5404,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5466,7 +5427,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5490,7 +5450,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5513,7 +5472,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5537,7 +5495,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5561,7 +5518,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5585,7 +5541,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5609,7 +5564,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(2):74-76",
@@ -5632,7 +5586,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5655,7 +5608,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5678,7 +5630,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5701,7 +5652,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5725,7 +5675,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5749,7 +5698,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5773,7 +5721,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5796,7 +5743,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5819,7 +5765,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key and MAP formula; the supplementary explanation is retained from the supplied PowerPoint."
+      "The original PDF provides an answer key and MAP formula."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -5852,7 +5798,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2016;3(3):85-86 (Respiratory physiology)",
@@ -6305,7 +6250,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6329,7 +6273,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6353,7 +6296,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6377,7 +6319,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6401,7 +6342,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6425,7 +6365,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6449,7 +6388,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6473,7 +6411,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "clinicalData": [
       {
@@ -6540,7 +6477,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6564,7 +6500,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6588,7 +6523,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6612,7 +6546,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6636,7 +6569,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6660,7 +6592,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(3):88-90",
@@ -6684,7 +6615,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6707,7 +6637,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6730,7 +6659,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6754,7 +6682,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6778,7 +6705,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6802,7 +6728,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6826,7 +6751,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6850,7 +6774,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6873,7 +6796,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6896,7 +6818,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6919,7 +6840,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6942,7 +6862,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",
@@ -6966,7 +6885,6 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
-      "The original PDF provides an answer key only; the supplementary explanation is retained from the supplied PowerPoint."
     ],
     "references": [
       "Khilnani, JPCC 2015;2(4):61-62 (Renal & cardiovascular physiology)",

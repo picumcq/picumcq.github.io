@@ -4926,9 +4926,9 @@ export const passMachineQuestions: Question[] = [
     "choices": {
       "A": "Tolerance",
       "B": "Tachyphylaxis",
-      "F": "ICU delirium",
-      "C": "Drug accumulation",
-      "D": "Addiction"
+      "C": "ICU delirium",
+      "D": "Drug accumulation",
+      "E": "Addiction"
     },
     "correctAnswer": "A",
     "correctAnswerText": "Tolerance",
