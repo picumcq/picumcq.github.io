@@ -196,7 +196,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q009-question-s020-fig1.png",
           "label": "Q9 — Question figure 1",
-          "caption": "Cardiovascular: Contractility & Monitoring. Supplied PowerPoint slide 20."
+          "caption": "Cardiovascular: Contractility & Monitoring."
         }
       ]
     }
@@ -247,7 +247,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q011-question-s025-fig1.png",
           "label": "Q11 — Question figure 1",
-          "caption": "Cardiovascular: Electrophysiology & Blood Flow. Supplied PowerPoint slide 25."
+          "caption": "Cardiovascular: Electrophysiology & Blood Flow."
         }
       ]
     }
@@ -298,7 +298,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q013-question-s029-fig1.png",
           "label": "Q13 — Question figure 1",
-          "caption": "Cardiovascular: Electrophysiology & Blood Flow. Supplied PowerPoint slide 29."
+          "caption": "Cardiovascular: Electrophysiology & Blood Flow."
         }
       ]
     }
@@ -328,7 +328,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q014-question-s031-fig1.png",
           "label": "Q14 — Question figure 1",
-          "caption": "Cardiovascular: Electrophysiology & Blood Flow. Supplied PowerPoint slide 31."
+          "caption": "Cardiovascular: Electrophysiology & Blood Flow."
         }
       ]
     }
@@ -379,7 +379,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q016-question-s035-fig1.png",
           "label": "Q16 — Question figure 1",
-          "caption": "Cardiovascular: Electrophysiology & Blood Flow. Supplied PowerPoint slide 35."
+          "caption": "Cardiovascular: Electrophysiology & Blood Flow."
         }
       ]
     }
@@ -493,7 +493,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q021-question-s046-fig1.png",
           "label": "Q21 — Question figure 1",
-          "caption": "Cardiovascular: Congenital Heart Disease. Supplied PowerPoint slide 46."
+          "caption": "Cardiovascular: Congenital Heart Disease."
         }
       ]
     }
@@ -523,7 +523,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q022-question-s048-fig1.png",
           "label": "Q22 — Question figure 1",
-          "caption": "Cardiovascular: Congenital Heart Disease. Supplied PowerPoint slide 48."
+          "caption": "Cardiovascular: Congenital Heart Disease."
         }
       ]
     }
@@ -700,7 +700,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q030-explanation-s066-fig1.png",
           "label": "Q30 — Answer figure 1",
-          "caption": "Cardiovascular: Medical Illnesses. Supplied PowerPoint slide 66."
+          "caption": "Cardiovascular: Medical Illnesses."
         }
       ]
     }
@@ -793,7 +793,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q034-question-s073-fig1.png",
           "label": "Q34 — Question figure 1",
-          "caption": "Cardiovascular: Medical Illnesses. Supplied PowerPoint slide 73."
+          "caption": "Cardiovascular: Medical Illnesses."
         }
       ]
     }
@@ -864,12 +864,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q037-explanation-s081-fig1.png",
           "label": "Q37 — Answer figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 81."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q037-explanation-s081-fig2.png",
           "label": "Q37 — Answer figure 2",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 81."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -941,12 +941,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q040-question-s086-fig1.png",
           "label": "Q40 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 86."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q040-question-s086-fig2.png",
           "label": "Q40 — Question figure 2",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 86."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -977,12 +977,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q040-question-s086-fig1.png",
           "label": "Q40 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 86."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q040-question-s086-fig2.png",
           "label": "Q40 — Question figure 2",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 86."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1117,7 +1117,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q047-question-s100-fig1.png",
           "label": "Q47 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 100."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1147,22 +1147,22 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q048-question-s102-fig1.png",
           "label": "Q48 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 102."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q048-question-s102-fig2.png",
           "label": "Q48 — Question figure 2",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 102."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q048-question-s102-fig3.png",
           "label": "Q48 — Question figure 3",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 102."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q048-question-s102-fig4.png",
           "label": "Q48 — Question figure 4",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 102."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1192,7 +1192,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q049-question-s105-fig1.png",
           "label": "Q49 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 105."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1222,12 +1222,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q050-question-s107-fig1.png",
           "label": "Q50 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 107."
+          "caption": "Respiration: Development of the Respiratory System."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q050-question-s107-fig2.png",
           "label": "Q50 — Question figure 2",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 107."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     },
@@ -1258,7 +1258,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q051-question-s109-fig1.png",
           "label": "Q51 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 109."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1393,7 +1393,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q057-question-s121-fig1.png",
           "label": "Q57 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 121."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1463,7 +1463,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q060-question-s128-fig1.png",
           "label": "Q60 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 128."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1493,7 +1493,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q061-question-s130-fig1.png",
           "label": "Q61 — Question figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 130."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     },
@@ -1524,7 +1524,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q062-explanation-s133-fig1.png",
           "label": "Q62 — Answer figure 1",
-          "caption": "Respiration: Development of the Respiratory System. Supplied PowerPoint slide 133."
+          "caption": "Respiration: Development of the Respiratory System."
         }
       ]
     }
@@ -1575,7 +1575,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q064-explanation-s138-fig1.png",
           "label": "Q64 — Answer figure 1",
-          "caption": "Respiration: Pulmonary Physiology. Supplied PowerPoint slide 138."
+          "caption": "Respiration: Pulmonary Physiology."
         }
       ]
     }
@@ -1605,7 +1605,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q065-explanation-s140-fig1.png",
           "label": "Q65 — Answer figure 1",
-          "caption": "Respiration: Pulmonary Physiology. Supplied PowerPoint slide 140."
+          "caption": "Respiration: Pulmonary Physiology."
         }
       ]
     }
@@ -1635,7 +1635,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q066-explanation-s142-fig1.png",
           "label": "Q66 — Answer figure 1",
-          "caption": "Respiration: Pulmonary Physiology. Supplied PowerPoint slide 142."
+          "caption": "Respiration: Pulmonary Physiology."
         }
       ]
     }
@@ -1665,7 +1665,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q067-question-s143-fig1.png",
           "label": "Q67 — Question figure 1",
-          "caption": "Respiration: Pulmonary Physiology. Supplied PowerPoint slide 143."
+          "caption": "Respiration: Pulmonary Physiology."
         }
       ]
     }
@@ -1716,7 +1716,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q069-question-s147-fig1.png",
           "label": "Q69 — Question figure 1",
-          "caption": "Respiration: Pulmonary Physiology. Supplied PowerPoint slide 147."
+          "caption": "Respiration: Pulmonary Physiology."
         }
       ]
     }
@@ -1809,12 +1809,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q073-explanation-s157-fig1.png",
           "label": "Q73 — Answer figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 157."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q073-explanation-s157-fig2.png",
           "label": "Q73 — Answer figure 2",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 157."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -1844,12 +1844,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q074-explanation-s159-fig1.png",
           "label": "Q74 — Answer figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 159."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q074-explanation-s159-fig2.png",
           "label": "Q74 — Answer figure 2",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 159."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -1878,7 +1878,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q075-question-s160-fig1.png",
           "label": "Q75 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 160."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -1907,7 +1907,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q076-question-s162-fig1.png",
           "label": "Q76 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 162."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -1937,12 +1937,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q077-explanation-s165-fig1.png",
           "label": "Q77 — Answer figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 165."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q077-explanation-s165-fig2.png",
           "label": "Q77 — Answer figure 2",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 165."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -1993,7 +1993,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q079-question-s168-fig1.png",
           "label": "Q79 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 168."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2024,7 +2024,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q079-question-s168-fig1.png",
           "label": "Q79 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 168."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2054,7 +2054,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q081-question-s172-fig1.png",
           "label": "Q81 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 172."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2084,7 +2084,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q082-question-s174-fig1.png",
           "label": "Q82 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 174."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2114,7 +2114,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q083-question-s176-fig1.png",
           "label": "Q83 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 176."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2228,7 +2228,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q088-question-s186-fig1.png",
           "label": "Q88 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 186."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2258,7 +2258,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q089-question-s188-fig1.png",
           "label": "Q89 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 188."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2288,17 +2288,17 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q090-question-s190-fig1.png",
           "label": "Q90 — Question figure 1",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 190."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q090-question-s190-fig2.png",
           "label": "Q90 — Question figure 2",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 190."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q090-question-s190-fig3.png",
           "label": "Q90 — Question figure 3",
-          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation. Supplied PowerPoint slide 190."
+          "caption": "Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation."
         }
       ]
     }
@@ -2391,12 +2391,12 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q094-explanation-s200-fig1.png",
           "label": "Q94 — Answer figure 1",
-          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function. Supplied PowerPoint slide 200."
+          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function."
         },
         {
           "src": "/PICUMCQBANK/images/pass-machine/q094-explanation-s200-fig2.png",
           "label": "Q94 — Answer figure 2",
-          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function. Supplied PowerPoint slide 200."
+          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function."
         }
       ]
     }
@@ -2450,7 +2450,7 @@ export const passMachineQuestions: Question[] = [
     "choices": {
       "A": "Hb F",
       "B": "Hypothermia",
-      "C": "Low 2, 3 disphosphoglycerate (DPG)",
+      "C": "Low 2,3-diphosphoglycerate (DPG)",
       "D": "Carbon monoxide poisoning",
       "E": "A pH of 7.2"
     },
@@ -2468,7 +2468,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q097-question-s205-fig1.png",
           "label": "Q97 — Question figure 1",
-          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function. Supplied PowerPoint slide 205."
+          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function."
         }
       ]
     }
@@ -2498,7 +2498,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q098-question-s207-fig1.png",
           "label": "Q98 — Question figure 1",
-          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function. Supplied PowerPoint slide 207."
+          "caption": "Respiration: Mechanical Abnormalities of Pulmonary Function."
         }
       ]
     }
@@ -3203,7 +3203,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q131-question-s278-fig1.png",
           "label": "Q131 — Question figure 1",
-          "caption": "Neurology & Neuromuscular I: Neurological Evaluation. Supplied PowerPoint slide 278."
+          "caption": "Neurology & Neuromuscular I: Neurological Evaluation."
         }
       ]
     }
@@ -3254,7 +3254,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q133-question-s282-fig1.png",
           "label": "Q133 — Question figure 1",
-          "caption": "Neurology & Neuromuscular I: Neurological Evaluation. Supplied PowerPoint slide 282."
+          "caption": "Neurology & Neuromuscular I: Neurological Evaluation."
         }
       ]
     }
@@ -3347,7 +3347,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q137-question-s291-fig1.png",
           "label": "Q137 — Question figure 1",
-          "caption": "Neurology & Neuromuscular II: Brain Vasculature & Disorders. Supplied PowerPoint slide 291."
+          "caption": "Neurology & Neuromuscular II: Brain Vasculature & Disorders."
         }
       ]
     }
@@ -3398,7 +3398,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q139-question-s295-fig1.png",
           "label": "Q139 — Question figure 1",
-          "caption": "Neurology & Neuromuscular II: Brain Vasculature & Disorders. Supplied PowerPoint slide 295."
+          "caption": "Neurology & Neuromuscular II: Brain Vasculature & Disorders."
         }
       ]
     }
@@ -3449,7 +3449,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q141-question-s299-fig1.png",
           "label": "Q141 — Question figure 1",
-          "caption": "Neurology & Neuromuscular II: Brain Vasculature & Disorders. Supplied PowerPoint slide 299."
+          "caption": "Neurology & Neuromuscular II: Brain Vasculature & Disorders."
         }
       ]
     }
@@ -3584,7 +3584,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q147-explanation-s313-fig1.png",
           "label": "Q147 — Answer figure 1",
-          "caption": "Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology. Supplied PowerPoint slide 313."
+          "caption": "Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology."
         }
       ]
     }
@@ -3617,7 +3617,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q148-question-s314-fig1.png",
           "label": "Q148 — Question figure 1",
-          "caption": "Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology. Supplied PowerPoint slide 314."
+          "caption": "Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology."
         }
       ]
     }
@@ -3878,7 +3878,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q160-question-s339-fig1.png",
           "label": "Q160 — Question figure 1",
-          "caption": "Core Knowledge in Scholarly Activities: Biostatistics. Supplied PowerPoint slide 339."
+          "caption": "Core Knowledge in Scholarly Activities: Biostatistics."
         }
       ]
     }
@@ -3932,7 +3932,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q162-question-s343-fig1.png",
           "label": "Q162 — Question figure 1",
-          "caption": "Core Knowledge in Scholarly Activities: Biostatistics. Supplied PowerPoint slide 343."
+          "caption": "Core Knowledge in Scholarly Activities: Biostatistics."
         }
       ]
     }
@@ -3962,7 +3962,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q163-question-s345-fig1.png",
           "label": "Q163 — Question figure 1",
-          "caption": "Core Knowledge in Scholarly Activities: Biostatistics. Supplied PowerPoint slide 345."
+          "caption": "Core Knowledge in Scholarly Activities: Biostatistics."
         }
       ]
     }
@@ -3995,7 +3995,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q164-question-s347-fig1.png",
           "label": "Q164 — Question figure 1",
-          "caption": "Core Knowledge in Scholarly Activities: Biostatistics. Supplied PowerPoint slide 347."
+          "caption": "Core Knowledge in Scholarly Activities: Biostatistics."
         }
       ]
     },
@@ -4092,7 +4092,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q168-question-s356-fig1.png",
           "label": "Q168 — Question figure 1",
-          "caption": "Core Knowledge in Scholarly Activities: Study Design & Ethics. Supplied PowerPoint slide 356."
+          "caption": "Core Knowledge in Scholarly Activities: Study Design & Ethics."
         }
       ]
     }
@@ -4311,7 +4311,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q178-question-s377-fig1.png",
           "label": "Q178 — Question figure 1",
-          "caption": "Pharmacology: Pharmacokinetics & Pharmacodynamics. Supplied PowerPoint slide 377."
+          "caption": "Pharmacology: Pharmacokinetics & Pharmacodynamics."
         }
       ]
     }
@@ -4551,7 +4551,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q189-question-s401-fig1.png",
           "label": "Q189 — Question figure 1",
-          "caption": "Renal & Electrolytes. Supplied PowerPoint slide 401."
+          "caption": "Renal & Electrolytes."
         }
       ]
     }
@@ -4686,7 +4686,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q195-question-s413-fig1.png",
           "label": "Q195 — Question figure 1",
-          "caption": "Renal & Electrolytes. Supplied PowerPoint slide 413."
+          "caption": "Renal & Electrolytes."
         }
       ]
     }
@@ -4716,7 +4716,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q196-question-s415-fig1.png",
           "label": "Q196 — Question figure 1",
-          "caption": "Renal & Electrolytes. Supplied PowerPoint slide 415."
+          "caption": "Renal & Electrolytes."
         }
       ]
     }
@@ -4851,7 +4851,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q202-question-s428-fig1.png",
           "label": "Q202 — Question figure 1",
-          "caption": "Acid Base Balance, Renal Failure, & Hypertension. Supplied PowerPoint slide 428."
+          "caption": "Acid Base Balance, Renal Failure, & Hypertension."
         }
       ]
     }
@@ -5157,7 +5157,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q216-explanation-s459-fig1.png",
           "label": "Q216 — Answer figure 1",
-          "caption": "Gastroenterology & Nutrition. Supplied PowerPoint slide 459."
+          "caption": "Gastroenterology & Nutrition."
         }
       ]
     }
@@ -5869,7 +5869,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q249-explanation-s529-fig1.png",
           "label": "Q249 — Answer figure 1",
-          "caption": "Metabolism & Endocrinology. Supplied PowerPoint slide 529."
+          "caption": "Metabolism & Endocrinology."
         }
       ]
     }
@@ -6086,7 +6086,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q259-question-s549-fig1.png",
           "label": "Q259 — Question figure 1",
-          "caption": "Principles of Monitoring. Supplied PowerPoint slide 549."
+          "caption": "Principles of Monitoring."
         }
       ]
     }
@@ -6179,7 +6179,7 @@ export const passMachineQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/pass-machine/q263-question-s557-fig1.png",
           "label": "Q263 — Question figure 1",
-          "caption": "Principles of Monitoring. Supplied PowerPoint slide 557."
+          "caption": "Principles of Monitoring."
         }
       ]
     }

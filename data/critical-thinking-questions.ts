@@ -98,7 +98,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Neck flexion.",
-    "explanation": "Original source answer: Neck flexion\n\nSupplementary explanation from the supplied PowerPoint: Neck flexion moves the ETT tip down toward the carina (\"the hose follows the nose\"); extension moves it up.",
+    "explanation": "Original source answer: Neck flexion\n\nNeck flexion moves the ETT tip down toward the carina (\"the hose follows the nose\"); extension moves it up.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 01",
     "sourceNotes": [
@@ -238,7 +238,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz01-q09-question-p003-1.jpeg",
           "label": "Quiz 1, Question 9 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 1, Question 9."
+          "caption": ""
         }
       ]
     }
@@ -356,7 +356,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz02-q04-question-p007-1.jpeg",
           "label": "Quiz 2, Question 4 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 2, Question 4."
+          "caption": ""
         }
       ]
     }
@@ -415,7 +415,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "PTH should be low if the parathyroid is functioning normally; thus, the problem is in the parathyroid gland",
-    "explanation": "Original source answer: Child is excessively sensitive to PTH since normal levels are stimulating excessive calcium mobilization from bone.\n\nSupplementary explanation from the supplied PowerPoint: Raised calcium should suppress PTH via the calcium-sensing receptor. A 'normal' PTH in hypercalcaemia is inappropriately high, so the problem is parathyroid autonomy (primary hyperparathyroidism).",
+    "explanation": "Original source answer: Child is excessively sensitive to PTH since normal levels are stimulating excessive calcium mobilization from bone.\n\nRaised calcium should suppress PTH via the calcium-sensing receptor. A 'normal' PTH in hypercalcaemia is inappropriately high, so the problem is parathyroid autonomy (primary hyperparathyroidism).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
@@ -439,7 +439,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "If Ti is directly set, the expiratory time decreases with increasing ventilator frequency",
-    "explanation": "Original source answer: If Ti is directly set, the expiratory time decreases with increasing ventilator frequency.\n\nSupplementary explanation from the supplied PowerPoint: With a fixed Ti, the cycle time (60/rate) shortens as rate increases, so all the shortening falls on expiratory time. With an I:E ratio, Ti changes with rate; an inspiratory hold may delay expiration; normal Ti is far shorter than 3–4 s.",
+    "explanation": "Original source answer: If Ti is directly set, the expiratory time decreases with increasing ventilator frequency.\n\nWith a fixed Ti, the cycle time (60/rate) shortens as rate increases, so all the shortening falls on expiratory time. With an I:E ratio, Ti changes with rate; an inspiratory hold may delay expiration; normal Ti is far shorter than 3–4 s.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
@@ -463,7 +463,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "All of the above.",
-    "explanation": "Original source answer: All of the above.\n\nSupplementary explanation from the supplied PowerPoint: All raise pulmonary vascular resistance/RV afterload: PE (mechanical obstruction), protamine (acute pulmonary vasoconstriction), ARDS (hypoxic vasoconstriction, high PEEP), OSA (chronic hypoxic pulmonary hypertension).",
+    "explanation": "Original source answer: All of the above.\n\nAll raise pulmonary vascular resistance/RV afterload: PE (mechanical obstruction), protamine (acute pulmonary vasoconstriction), ARDS (hypoxic vasoconstriction, high PEEP), OSA (chronic hypoxic pulmonary hypertension).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
@@ -487,7 +487,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "A more homogeneous ventilation distribution is achieved due to favorable changes in thoraco-abdominal compliance",
-    "explanation": "Original source answer: C. A more homogenous ventilation distribution is achieved due to favorable changes in thoraco-abdominal compliance.\n\nSupplementary explanation from the supplied PowerPoint: Proning makes ventilation distribution more homogeneous via changes in chest-wall/abdominal compliance and lung shape matching. PROSEVA showed a mortality benefit; proning aids secretion drainage; sessions of ~16 h were used.",
+    "explanation": "Original source answer: C. A more homogenous ventilation distribution is achieved due to favorable changes in thoraco-abdominal compliance.\n\nProning makes ventilation distribution more homogeneous via changes in chest-wall/abdominal compliance and lung shape matching. PROSEVA showed a mortality benefit; proning aids secretion drainage; sessions of ~16 h were used.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 02",
     "sourceNotes": [
@@ -569,7 +569,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz03-q03-question-p010-1.jpeg",
           "label": "Quiz 3, Question 3 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 3, Question 3."
+          "caption": ""
         }
       ]
     }
@@ -602,7 +602,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz03-q04-question-p010-1.jpeg",
           "label": "Quiz 3, Question 4 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 3, Question 4."
+          "caption": ""
         }
       ]
     }
@@ -656,7 +656,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz03-q06-question-p010-1.jpeg",
           "label": "Quiz 3, Question 6 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 3, Question 6."
+          "caption": ""
         }
       ]
     }
@@ -686,7 +686,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz03-q07-question-p011-1.jpeg",
           "label": "Quiz 3, Question 7 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 3, Question 7."
+          "caption": ""
         }
       ]
     }
@@ -779,17 +779,17 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz04-q01-explanation-p016-1.png",
           "label": "Brain herniation diagram",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 4, Question 1."
+          "caption": ""
         },
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz04-q01-explanation-p016-2.png",
           "label": "Brain herniation syndromes table: uncal and central",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 4, Question 1."
+          "caption": ""
         },
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz04-q01-explanation-p016-3.png",
           "label": "Brain herniation syndromes table (continued)",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 4, Question 1."
+          "caption": ""
         }
       ]
     }
@@ -819,7 +819,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz04-q02-question-p014-1.jpeg",
           "label": "Quiz 4, Question 2 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 4, Question 2."
+          "caption": ""
         }
       ]
     },
@@ -1962,7 +1962,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "The presence of sepsis",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: the presence of sepsis is associated with the worst survival (no further rationale given in the source).",
+    "explanation": "The presence of sepsis is associated with the worst survival (no further rationale given in the source).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 09",
     "sourceNotes": [
@@ -2376,14 +2376,14 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz11-q07-question-p055-1.jpeg",
           "label": "Quiz 11, Question 7 — source figure",
-          "caption": "Static pressure-volume curve of the lung during inspiration and expiration. Original source: PICU Critical Thinking Quiz, Quiz 11, Question 7."
+          "caption": "Static pressure-volume curve of the lung during inspiration and expiration."
         }
       ],
       "explanation": [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz11-q07-explanation-p057-2.jpeg",
           "label": "Quiz 11, Question 7 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 11, Question 7."
+          "caption": ""
         }
       ]
     }
@@ -2474,7 +2474,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz12-q01-question-p059-1.jpeg",
           "label": "Quiz 12, Question 1 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 12, Question 1."
+          "caption": ""
         }
       ]
     }
@@ -2506,7 +2506,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz12-q02-question-p059-1.jpeg",
           "label": "Quiz 12, Question 2 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 12, Question 2."
+          "caption": ""
         }
       ]
     }
@@ -2536,7 +2536,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz12-q03-question-p059-1.jpeg",
           "label": "Quiz 12, Question 3 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 12, Question 3."
+          "caption": ""
         }
       ]
     }
@@ -2691,7 +2691,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz12-q10-question-p061-1.png",
           "label": "Quiz 12, Question 10 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 12, Question 10."
+          "caption": ""
         }
       ]
     }
@@ -3449,7 +3449,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz16-q07-explanation-p082-1.png",
           "label": "Quiz 16, Question 7 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 16, Question 7."
+          "caption": ""
         }
       ]
     }
@@ -3931,7 +3931,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Following repair of congenital heart disease",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Post-cardiotomy support after congenital heart surgery (failure to wean from bypass or low cardiac output) is the largest paediatric cardiac ECMO group in ELSO data.",
+    "explanation": "Post-cardiotomy support after congenital heart surgery (failure to wean from bypass or low cardiac output) is the largest paediatric cardiac ECMO group in ELSO data.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -3954,7 +3954,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Hydrocephalus",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: hydrocephalus is the abnormality not reported at >5% in respiratory ECMO survivors.",
+    "explanation": "Hydrocephalus is the abnormality not reported at >5% in respiratory ECMO survivors.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -3975,7 +3975,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "False",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Neurological injury patterns (haemorrhage, infarction, seizures, developmental delay) are broadly similar in cardiac and respiratory ECMO survivors.",
+    "explanation": "Neurological injury patterns (haemorrhage, infarction, seizures, developmental delay) are broadly similar in cardiac and respiratory ECMO survivors.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -3999,7 +3999,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "None of the above",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Cardiac failure needs VA support; neonatal respiratory ECMO has declined (surfactant, iNO, HFOV); E-CPR is established. Answer as keyed: none of the statements.",
+    "explanation": "Cardiac failure needs VA support; neonatal respiratory ECMO has declined (surfactant, iNO, HFOV); E-CPR is established. None of the statements.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4022,7 +4022,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Heparin clearance is significantly affected by renal failure",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: renal failure alters heparin clearance, so requirements change when CRRT is added; monitor anticoagulation closely.",
+    "explanation": "Renal failure alters heparin clearance, so requirements change when CRRT is added; monitor anticoagulation closely.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4045,7 +4045,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "VA",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Cardiac arrest needs circulatory as well as respiratory support → veno-arterial ECMO.",
+    "explanation": "Cardiac arrest needs circulatory as well as respiratory support → veno-arterial ECMO.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4068,7 +4068,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "All of the above",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: E-CPR is reasonable for in-hospital arrest when the cause is reversible (or bridge to transplant), CPR is high quality with minimal no-flow, and the team can cannulate rapidly — typically in cardiac patients in settings with ECMO protocols.",
+    "explanation": "E-CPR is reasonable for in-hospital arrest when the cause is reversible (or bridge to transplant), CPR is high quality with minimal no-flow, and the team can cannulate rapidly — typically in cardiac patients in settings with ECMO protocols.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4091,7 +4091,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Providing a left atrial vent either directly via mediastinal cannulation or doing a blade atrial septectomy in the cardiac catheterization lab.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: A non-ejecting LV on VA ECMO distends and raises LA pressure; decompress the left heart with an LA vent or balloon/blade atrial septostomy.",
+    "explanation": "A non-ejecting LV on VA ECMO distends and raises LA pressure; decompress the left heart with an LA vent or balloon/blade atrial septostomy.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4114,7 +4114,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "No specific treatment-wait for absorption",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Anticoagulated ECMO patients risk major bleeding from chest drains; small, haemodynamically insignificant pneumothoraces are observed while the lungs rest.",
+    "explanation": "Anticoagulated ECMO patients risk major bleeding from chest drains; small, haemodynamically insignificant pneumothoraces are observed while the lungs rest.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4135,7 +4135,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Atrial femoral",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: atrio-femoral flow.",
+    "explanation": "Atrio-femoral flow.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4158,7 +4158,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Greater than 80% if hct >40",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: On VV ECMO, oxygenated return mixes with native venous blood, so SaO2 of ~80–85% is acceptable if Hb and cardiac output keep oxygen delivery adequate.",
+    "explanation": "On VV ECMO, oxygenated return mixes with native venous blood, so SaO2 of ~80–85% is acceptable if Hb and cardiac output keep oxygen delivery adequate.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4181,7 +4181,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "The patients lungs are not exchanging oxygen.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Blood leaving the lungs (arterial) has the same saturation as blood entering them (PA): the native lungs add no oxygen; all oxygenation comes from the circuit.",
+    "explanation": "Blood leaving the lungs (arterial) has the same saturation as blood entering them (PA): the native lungs add no oxygen; all oxygenation comes from the circuit.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4205,7 +4205,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Discontinuation of the heparin drip",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Bleeding is managed by raising platelet/fibrinogen targets, antifibrinolytics and surgical exploration while continuing (perhaps reduced) anticoagulation; stopping heparin risks circuit thrombosis.",
+    "explanation": "Bleeding is managed by raising platelet/fibrinogen targets, antifibrinolytics and surgical exploration while continuing (perhaps reduced) anticoagulation; stopping heparin risks circuit thrombosis.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4228,7 +4228,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "blood flow from roller pump",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Oxygenation depends mainly on ECMO blood flow (fraction of cardiac output passing the oxygenator); CO2 removal depends on sweep gas flow.",
+    "explanation": "Oxygenation depends mainly on ECMO blood flow (fraction of cardiac output passing the oxygenator); CO2 removal depends on sweep gas flow.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4251,7 +4251,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Yes patients oxygenation is adequate",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: SvO2 ~70–75% indicates adequate oxygen delivery relative to consumption during the trial off.",
+    "explanation": "SvO2 ~70–75% indicates adequate oxygen delivery relative to consumption during the trial off.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4274,7 +4274,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Platelets",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Platelets adhere to and are activated by the circuit surface and are consumed continuously; platelet transfusion is the most frequent product given.",
+    "explanation": "Platelets adhere to and are activated by the circuit surface and are consumed continuously; platelet transfusion is the most frequent product given.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4297,7 +4297,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Central nervous system",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Intracranial haemorrhage is the most consequential bleeding complication (major cause of death and disability), particularly in neonates.",
+    "explanation": "Intracranial haemorrhage is the most consequential bleeding complication (major cause of death and disability), particularly in neonates.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4320,7 +4320,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Antithrombin",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Heparin binds antithrombin, accelerating its inactivation of thrombin and factor Xa ~1000-fold; low antithrombin causes heparin resistance.",
+    "explanation": "Heparin binds antithrombin, accelerating its inactivation of thrombin and factor Xa ~1000-fold; low antithrombin causes heparin resistance.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4343,7 +4343,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Premembrane saturation",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: On VA ECMO the pre-membrane (venous drainage) saturation reflects mixed venous O2 and therefore the balance of delivery and consumption.",
+    "explanation": "On VA ECMO the pre-membrane (venous drainage) saturation reflects mixed venous O2 and therefore the balance of delivery and consumption.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4366,7 +4366,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "pump flow ,right atrial size,cannula position,cardiac output",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Recirculation (reinfused oxygenated blood drained straight back) rises with high pump flow, cannula tips positioned close together, small RA size, and low cardiac output.",
+    "explanation": "Recirculation (reinfused oxygenated blood drained straight back) rises with high pump flow, cannula tips positioned close together, small RA size, and low cardiac output.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4424,7 +4424,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz20-q02-explanation-p105-1.png",
           "label": "HLH diagnostic criteria",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 20, Question 2."
+          "caption": ""
         }
       ]
     }
@@ -4610,12 +4610,12 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz20-q10-explanation-p108-1.png",
           "label": "Brain abscess: predisposing conditions and organisms",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 20, Question 10."
+          "caption": ""
         },
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz20-q10-explanation-p109-2.png",
           "label": "Brain abscess table (continued)",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 20, Question 10."
+          "caption": ""
         }
       ]
     }
@@ -4734,7 +4734,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz20-q15-explanation-p111-1.png",
           "label": "CSF findings in different types of meningitis",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 20, Question 15."
+          "caption": ""
         }
       ]
     }
@@ -5153,7 +5153,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Decreases phosphate reabsorption",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: PTH inhibits proximal-tubular phosphate reabsorption (phosphaturia), increases distal calcium reabsorption, stimulates 1α-hydroxylation of vitamin D and mobilises bone calcium — it raises, not lowers, serum calcium.",
+    "explanation": "PTH inhibits proximal-tubular phosphate reabsorption (phosphaturia), increases distal calcium reabsorption, stimulates 1α-hydroxylation of vitamin D and mobilises bone calcium — it raises, not lowers, serum calcium.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5177,7 +5177,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Hypernatremia (high sodium in plasma), hypokalemia (low potassium in plasma) and alkalosis (low hydrogen ion activity in plasma)",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Aldosterone increases ENaC-mediated sodium reabsorption and K+/H+ secretion in the collecting duct → sodium retention, hypokalaemia and metabolic alkalosis.",
+    "explanation": "Aldosterone increases ENaC-mediated sodium reabsorption and K+/H+ secretion in the collecting duct → sodium retention, hypokalaemia and metabolic alkalosis.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5201,7 +5201,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Anionic proteoglycan clusters within the glomerular basement membrane",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: negatively charged heparan-sulphate proteoglycans of the GBM provide a charge barrier repelling anionic albumin.",
+    "explanation": "Negatively charged heparan-sulphate proteoglycans of the GBM provide a charge barrier repelling anionic albumin.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5224,7 +5224,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Action potentials repolarize because the net ionic current is outward.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Repolarisation occurs when outward K+ current exceeds inward current. Hyperkalaemia depolarises (less negative) the membrane; cardioplegia uses HIGH K+ to arrest the heart; the upstroke is via voltage-gated Na+ channels, not the pump.",
+    "explanation": "Repolarisation occurs when outward K+ current exceeds inward current. Hyperkalaemia depolarises (less negative) the membrane; cardioplegia uses HIGH K+ to arrest the heart; the upstroke is via voltage-gated Na+ channels, not the pump.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5248,7 +5248,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Iodine that is released from proteolytic cleavage of thyroglobulin can be recycled from mono and diiodotyrosines by the action of type I deiodinase enzyme residing in thyroid follicular cells.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Iodotyrosine deiodinase (dehalogenase) in the thyrocyte recycles iodide from mono- and diiodotyrosine. T4 is the predominant product; iodination/coupling occurs on thyroglobulin at the apical (luminal) surface; proteolysis occurs in thyrocyte lysosomes after endocytosis.",
+    "explanation": "Iodotyrosine deiodinase (dehalogenase) in the thyrocyte recycles iodide from mono- and diiodotyrosine. T4 is the predominant product; iodination/coupling occurs on thyroglobulin at the apical (luminal) surface; proteolysis occurs in thyrocyte lysosomes after endocytosis.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5272,7 +5272,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Glycogenolysis and gluconeogenesis will promptly increase.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Glucagon acts via a G-protein-coupled receptor (cAMP) in the liver to rapidly increase glycogenolysis and gluconeogenesis; it stimulates lipolysis. GLUT4 is insulin-dependent (muscle/fat), not brain.",
+    "explanation": "Glucagon acts via a G-protein-coupled receptor (cAMP) in the liver to rapidly increase glycogenolysis and gluconeogenesis; it stimulates lipolysis. GLUT4 is insulin-dependent (muscle/fat), not brain.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5295,7 +5295,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "The PTH should be low if the parathyroid were functioning normally, thus the problem does lie in the parathyroid gland.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Hypercalcaemia should suppress PTH; a normal (high-normal) PTH is inappropriate and indicates primary hyperparathyroidism.",
+    "explanation": "Hypercalcaemia should suppress PTH; a normal (high-normal) PTH is inappropriate and indicates primary hyperparathyroidism.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5319,7 +5319,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Cholecystokinin.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: acid secretion is stimulated by acetylcholine (vagus), gastrin and histamine (H2).",
+    "explanation": "Acid secretion is stimulated by acetylcholine (vagus), gastrin and histamine (H2).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5342,7 +5342,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Nitric Oxide (NO): promotes cell growth",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: NO inhibits smooth-muscle proliferation and platelet aggregation; endothelin is a vasoconstrictor and mitogen with positive inotropic effects.",
+    "explanation": "NO inhibits smooth-muscle proliferation and platelet aggregation; endothelin is a vasoconstrictor and mitogen with positive inotropic effects.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5366,7 +5366,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "1/16",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Poiseuille's law: flow ∝ r⁴, so halving the radius reduces flow to (1/2)⁴ = 1/16 (resistance rises 16-fold).",
+    "explanation": "Poiseuille's law: flow ∝ r⁴, so halving the radius reduces flow to (1/2)⁴ = 1/16 (resistance rises 16-fold).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5390,7 +5390,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Atracurium because it is broken down Hoffmann elimination not affected by multiple system organ failure",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Atracurium/cisatracurium degrade spontaneously (Hofmann elimination and ester hydrolysis) independent of liver and kidney. Vecuronium and pancuronium have active metabolites that accumulate in renal/hepatic failure; rocuronium depends on hepatic/renal clearance.",
+    "explanation": "Atracurium/cisatracurium degrade spontaneously (Hofmann elimination and ester hydrolysis) independent of liver and kidney. Vecuronium and pancuronium have active metabolites that accumulate in renal/hepatic failure; rocuronium depends on hepatic/renal clearance.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5414,7 +5414,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Immediate Cardioversion is the treatment of choice",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: JET is an automatic tachycardia, so cardioversion is ineffective. Management: reduce catecholamines, sedation, cooling (34–35 °C), correct electrolytes (Mg), atrial pacing above the JET rate, amiodarone.",
+    "explanation": "JET is an automatic tachycardia, so cardioversion is ineffective. Management: reduce catecholamines, sedation, cooling (34–35 °C), correct electrolytes (Mg), atrial pacing above the JET rate, amiodarone.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5438,7 +5438,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Gradient of 40 mm Hg between upper extremity and lower extremity",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: After successful repair a large residual arm–leg gradient (40 mmHg) is uncommon. Recognised complications: paradoxical (rebound) hypertension, mesenteric arteritis (post-coarctectomy syndrome), spinal cord ischaemia, and associated berry aneurysm rupture.",
+    "explanation": "After successful repair a large residual arm–leg gradient (40 mmHg) is uncommon. Recognised complications: paradoxical (rebound) hypertension, mesenteric arteritis (post-coarctectomy syndrome), spinal cord ischaemia, and associated berry aneurysm rupture.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5462,7 +5462,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Propofol",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: propofol reduces CMRO2 and ICP and gives smooth induction, but it can cause hypotension, which must be avoided in TBI.",
+    "explanation": "Propofol reduces CMRO2 and ICP and gives smooth induction, but it can cause hypotension, which must be avoided in TBI.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5486,7 +5486,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Treatment can begin when withdrawal symptoms become evident",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: With prolonged exposure (>5–7 days), methadone weaning should begin pre-emptively as infusions are tapered, not after withdrawal appears; monitor with a withdrawal score (e.g., WAT-1).",
+    "explanation": "With prolonged exposure (>5–7 days), methadone weaning should begin pre-emptively as infusions are tapered, not after withdrawal appears; monitor with a withdrawal score (e.g., WAT-1).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5509,7 +5509,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Ebstein anomaly",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed (Ebstein anomaly — large a waves from atrial contraction against a poorly compliant atrialised RV/abnormal tricuspid valve).",
+    "explanation": "Ebstein anomaly — large a waves from atrial contraction against a poorly compliant atrialised RV/abnormal tricuspid valve.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5533,7 +5533,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Increasing the frequency from 7 to 8 Hz",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: On HFOV, CO2 clearance ∝ f × VT²; raising frequency shortens each cycle and reduces delivered VT, so ventilation worsens. A cuff leak, higher ΔP or longer IT increase CO2 removal.",
+    "explanation": "On HFOV, CO2 clearance ∝ f × VT²; raising frequency shortens each cycle and reduces delivered VT, so ventilation worsens. A cuff leak, higher ΔP or longer IT increase CO2 removal.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5557,7 +5557,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "The bronchodilatory effect of heliox is significantly higher than that of nebulized salbutamol and heliox is therefore a better agent when used to treat an acute upper airway inflammatory process.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Heliox is not a bronchodilator and has no anti-inflammatory effect; it only lowers gas density to reduce turbulent flow and work of breathing while definitive therapy works.",
+    "explanation": "Heliox is not a bronchodilator and has no anti-inflammatory effect; it only lowers gas density to reduce turbulent flow and work of breathing while definitive therapy works.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5581,7 +5581,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "The patient needs to be rewarmed to 37°C (98.5°F) before consideration of the diagnosis of brain death.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Hypothermia is a confounder: core temperature must be normalised (>35 °C) before brain-death examination. 'Doll's eye positive' (eyes fixed in the orbit as the head turns) actually means absent oculocephalic reflex; spinal reflexes (e.g., Lazarus-type arm movements) can occur; ancillary tests are not mandatory.",
+    "explanation": "Hypothermia is a confounder: core temperature must be normalised (>35 °C) before brain-death examination. 'Doll's eye positive' (eyes fixed in the orbit as the head turns) actually means absent oculocephalic reflex; spinal reflexes (e.g., Lazarus-type arm movements) can occur; ancillary tests are not mandatory.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5605,7 +5605,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Cerebral salt-wasting syndrome",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Hyponatraemia + high urine output + hypovolaemia (low CVP, poor perfusion) after brain injury = cerebral salt wasting. SIADH is euvolaemic with low urine output; DI causes hypernatraemia.",
+    "explanation": "Hyponatraemia + high urine output + hypovolaemia (low CVP, poor perfusion) after brain injury = cerebral salt wasting. SIADH is euvolaemic with low urine output; DI causes hypernatraemia.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5628,7 +5628,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Increases more than 10%",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: PaO2 50 → SaO2 ~85%; PaO2 100 → ~98%. CaO2 = 1.34 × 10 × SaO2 + 0.003 × PaO2 rises from ≈11.5 to ≈13.4 mL/dL (≈15%) — more than 10% because saturation rises on the steep part of the curve.",
+    "explanation": "PaO2 50 → SaO2 ~85%; PaO2 100 → ~98%. CaO2 = 1.34 × 10 × SaO2 + 0.003 × PaO2 rises from ≈11.5 to ≈13.4 mL/dL (≈15%) — more than 10% because saturation rises on the steep part of the curve.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5651,7 +5651,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Bicarbonate ion is the most important form of CO2 content in the blood.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: ~70–90% of CO2 is carried as bicarbonate (via carbonic anhydrase), ~5–10% dissolved and ~5–10% as carbamino compounds.",
+    "explanation": "~70–90% of CO2 is carried as bicarbonate (via carbonic anhydrase), ~5–10% dissolved and ~5–10% as carbamino compounds.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5674,7 +5674,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Clinically, it appears as an acute hypoxemic insult.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: TRALI: acute hypoxaemia with BILATERAL infiltrates within 6 h of transfusion, non-cardiogenic (often donor anti-HLA/HNA antibodies) — fluid overload is TACO.",
+    "explanation": "TRALI: acute hypoxaemia with BILATERAL infiltrates within 6 h of transfusion, non-cardiogenic (often donor anti-HLA/HNA antibodies) — fluid overload is TACO.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5697,7 +5697,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Lymphadenopathy is a common presenting sign.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: PTLD is mostly B-cell, EBV-driven; risk factors include EBV-seronegative recipient of a seropositive organ, young age and intense T-cell immunosuppression. Lymphadenopathy, tonsillar enlargement, fever and GI symptoms are common.",
+    "explanation": "PTLD is mostly B-cell, EBV-driven; risk factors include EBV-seronegative recipient of a seropositive organ, young age and intense T-cell immunosuppression. Lymphadenopathy, tonsillar enlargement, fever and GI symptoms are common.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5721,7 +5721,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Permissive hypercarbia to prevent ventilator-associated complications",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Low rate, long expiratory time and permissive hypercapnia limit dynamic hyperinflation, barotrauma and haemodynamic compromise; avoid prolonged paralysis (myopathy with steroids).",
+    "explanation": "Low rate, long expiratory time and permissive hypercapnia limit dynamic hyperinflation, barotrauma and haemodynamic compromise; avoid prolonged paralysis (myopathy with steroids).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5745,7 +5745,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Disruption of the alveolar-capillary barrier",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: ARDS is fundamentally increased permeability of the alveolar–capillary membrane, causing protein-rich oedema; atelectasis, surfactant dysfunction and V/Q mismatch follow.",
+    "explanation": "ARDS is fundamentally increased permeability of the alveolar–capillary membrane, causing protein-rich oedema; atelectasis, surfactant dysfunction and V/Q mismatch follow.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5769,7 +5769,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Hypoventilation",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Hypoventilation (and low inspired PO2) lowers PAO2 and PaO2 equally, so the A–a gradient stays normal. Diffusion limit, V/Q mismatch and shunt all widen it.",
+    "explanation": "Hypoventilation (and low inspired PO2) lowers PAO2 and PaO2 equally, so the A–a gradient stays normal. Diffusion limit, V/Q mismatch and shunt all widen it.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5792,7 +5792,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Carbon monoxide poisoning",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: CO binds Hb ~240× more avidly than O2; pulse oximetry and calculated SaO2 read falsely normal while O2 content and delivery fall → lactic acidosis. Measure COHb by co-oximetry; consider cyanide co-poisoning.",
+    "explanation": "CO binds Hb ~240× more avidly than O2; pulse oximetry and calculated SaO2 read falsely normal while O2 content and delivery fall → lactic acidosis. Measure COHb by co-oximetry; consider cyanide co-poisoning.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5815,7 +5815,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Increasing PEEP by 2 cm H2O",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: MAP = [(Ti × PIP) + (Te × PEEP)] / (Ti + Te). Expiration occupies most of the cycle, so raising PEEP raises MAP the most (and PIP also rises in PRVC).",
+    "explanation": "MAP = [(Ti × PIP) + (Te × PEEP)] / (Ti + Te). Expiration occupies most of the cycle, so raising PEEP raises MAP the most (and PIP also rises in PRVC).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5830,7 +5830,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz24-q09-explanation-p126-1.png",
           "label": "Mean airway pressure formula and definitions",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 24, Question 9."
+          "caption": ""
         }
       ]
     }
@@ -5848,7 +5848,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Tidal volume increases",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: At lower frequency each oscillation lasts longer, so delivered VT increases; since HFOV CO2 clearance ∝ f × VT², the gain in VT outweighs the fall in frequency.",
+    "explanation": "At lower frequency each oscillation lasts longer, so delivered VT increases; since HFOV CO2 clearance ∝ f × VT², the gain in VT outweighs the fall in frequency.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -6301,7 +6301,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Acute lung injury",
-    "explanation": "Original source answer: Acute Lung Injury\n\nSupplementary explanation from the supplied PowerPoint: AECC (1994): acute onset, bilateral infiltrates, no left-atrial hypertension; PaO2/FiO2 ≤300 = ALI, ≤200 = ARDS. Here 92/0.45 ≈ 204 → ALI. ('Mild/moderate/severe' are Berlin 2012 categories.)",
+    "explanation": "Original source answer: Acute Lung Injury\n\nAECC (1994): acute onset, bilateral infiltrates, no left-atrial hypertension; PaO2/FiO2 ≤300 = ALI, ≤200 = ARDS. Here 92/0.45 ≈ 204 → ALI. ('Mild/moderate/severe' are Berlin 2012 categories.)",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6325,7 +6325,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Right-to-left shunt",
-    "explanation": "Original source answer: Right-to-left shunt\n\nSupplementary explanation from the supplied PowerPoint: Shunted blood never contacts alveolar gas, so raising FiO2 adds little (especially with large shunts). All other mechanisms improve with supplemental oxygen.",
+    "explanation": "Original source answer: Right-to-left shunt\n\nShunted blood never contacts alveolar gas, so raising FiO2 adds little (especially with large shunts). All other mechanisms improve with supplemental oxygen.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6349,7 +6349,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Instituting a tight glycemic control regimen will be associated with an increased risk of hypoglycemia relative to standard therapy",
-    "explanation": "Original source answer: Instituting a tight glycemic control regimen will be associated with an increased risk of hypoglycemia relative to standard therapy\n\nSupplementary explanation from the supplied PowerPoint: Paediatric trials of tight glycaemic control (e.g., after cardiac surgery) consistently increased hypoglycaemia without clear benefit in infection or outcome.",
+    "explanation": "Original source answer: Instituting a tight glycemic control regimen will be associated with an increased risk of hypoglycemia relative to standard therapy\n\nPaediatric trials of tight glycaemic control (e.g., after cardiac surgery) consistently increased hypoglycaemia without clear benefit in infection or outcome.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6373,7 +6373,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Decompressive craniectomy",
-    "explanation": "Original source answer: Decompressive craniectomy\n\nSupplementary explanation from the supplied PowerPoint: Initial severe-TBI care: secure airway, normocapnia, avoid hypotension/hypoxia, ICP monitoring/CSF drainage, hyperosmolar therapy. Decompressive craniectomy is reserved for refractory intracranial hypertension.",
+    "explanation": "Original source answer: Decompressive craniectomy\n\nInitial severe-TBI care: secure airway, normocapnia, avoid hypotension/hypoxia, ICP monitoring/CSF drainage, hyperosmolar therapy. Decompressive craniectomy is reserved for refractory intracranial hypertension.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6397,7 +6397,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Decreasing ICP does not correct the underlying direct neuronal injury associated with head trauma",
-    "explanation": "Original source answer: Decreasing ICP does not correct the underlying direct neuronal injury associated with head trauma\n\nSupplementary explanation from the supplied PowerPoint: Outcome after diffuse TBI is driven largely by primary neuronal/axonal injury; controlling ICP prevents secondary injury but cannot reverse the primary lesion (DECRA trial context).",
+    "explanation": "Original source answer: Decreasing ICP does not correct the underlying direct neuronal injury associated with head trauma\n\nOutcome after diffuse TBI is driven largely by primary neuronal/axonal injury; controlling ICP prevents secondary injury but cannot reverse the primary lesion (DECRA trial context).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6421,7 +6421,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Four or more doses of epinephrine are associated with poor functional outcome in > 95% of patients.",
-    "explanation": "Original source answer: Four or more doses of epinephrine are associated with poor functional outcome in > 95% of patients.\n\nSupplementary explanation from the supplied PowerPoint: Answer as keyed: in paediatric in-hospital arrest studies, needing ≥4 epinephrine doses (reflecting prolonged CPR) was associated with poor functional outcome in nearly all survivors.",
+    "explanation": "Original source answer: Four or more doses of epinephrine are associated with poor functional outcome in > 95% of patients.\n\nIn paediatric in-hospital arrest studies, needing ≥4 epinephrine doses (reflecting prolonged CPR) was associated with poor functional outcome in nearly all survivors.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6445,7 +6445,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "The determination of brain death in neonates, infants, and children remains a clinical diagnosis",
-    "explanation": "Original source answer: The determination of brain death in neonates, infants, and children remains a clinical diagnosis\n\nSupplementary explanation from the supplied PowerPoint: 2011 guidelines: brain death is a clinical diagnosis — two examinations, each with an apnoea test; ancillary tests are not required; spinal reflexes (e.g., DTRs) are compatible; guidelines do not apply to infants <37 weeks.",
+    "explanation": "Original source answer: The determination of brain death in neonates, infants, and children remains a clinical diagnosis\n\n2011 guidelines: brain death is a clinical diagnosis — two examinations, each with an apnoea test; ancillary tests are not required; spinal reflexes (e.g., DTRs) are compatible; guidelines do not apply to infants <37 weeks.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6469,7 +6469,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Set D",
-    "explanation": "Original source answer: Set D\n\nSupplementary explanation from the supplied PowerPoint: 2011 SCCM/AAP/CNS guideline: 24 h for term neonates (37 wk to 30 days) and 12 h for infants and children >30 days to 18 years.",
+    "explanation": "Original source answer: Set D\n\n2011 SCCM/AAP/CNS guideline: 24 h for term neonates (37 wk to 30 days) and 12 h for infants and children >30 days to 18 years.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6536,7 +6536,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "The presence of sepsis",
-    "explanation": "Original source answer: The presence of sepsis\n\nSupplementary explanation from the supplied PowerPoint: Sepsis is the factor most strongly associated with mortality in ventilated children with leukaemia (same item as Quiz 9).",
+    "explanation": "Original source answer: The presence of sepsis\n\nSepsis is the factor most strongly associated with mortality in ventilated children with leukaemia (same item as Quiz 9).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6560,7 +6560,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Explain that many children with this patient’s status can have long-term survival",
-    "explanation": "Original source answer: Explain that many children with this patient’s status can have long-term survival\n\nSupplementary explanation from the supplied PowerPoint: Outcomes for children with low-risk ALL — even after PICU support with organ failure — are good, so full support including RRT is appropriate.",
+    "explanation": "Original source answer: Explain that many children with this patient’s status can have long-term survival\n\nOutcomes for children with low-risk ALL — even after PICU support with organ failure — are good, so full support including RRT is appropriate.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6584,7 +6584,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Increased use of ECMO among children with comorbid conditions",
-    "explanation": "Original source answer: Increased use of ECMO among children with comorbid conditions\n\nSupplementary explanation from the supplied PowerPoint: Over time ECMO was increasingly offered to children with comorbidities (e.g., immunodeficiency, malignancy, chronic disease), who have lower survival — offsetting technical improvements.",
+    "explanation": "Original source answer: Increased use of ECMO among children with comorbid conditions\n\nOver time ECMO was increasingly offered to children with comorbidities (e.g., immunodeficiency, malignancy, chronic disease), who have lower survival — offsetting technical improvements.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6608,7 +6608,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Tidal volume",
-    "explanation": "Original source answer: Tidal volume\n\nSupplementary explanation from the supplied PowerPoint: Answer as keyed: tidal volume (alveolar overdistension/volutrauma) was most significantly associated with pneumothorax.",
+    "explanation": "Original source answer: Tidal volume\n\nTidal volume (alveolar overdistension/volutrauma) was most significantly associated with pneumothorax.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6632,7 +6632,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Cerebral damage",
-    "explanation": "Original source answer: Cerebral damage\n\nSupplementary explanation from the supplied PowerPoint: Hyperoxic resuscitation generates free radicals and has been linked to cerebral injury and higher mortality; guidelines start term neonates on room air (21%) and titrate.",
+    "explanation": "Original source answer: Cerebral damage\n\nHyperoxic resuscitation generates free radicals and has been linked to cerebral injury and higher mortality; guidelines start term neonates on room air (21%) and titrate.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6656,7 +6656,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Severity of acute and underlying brain injury",
-    "explanation": "Original source answer: Severity of acute and underlying brain injury\n\nSupplementary explanation from the supplied PowerPoint: Injury severity is a major confounder: sicker brains have both more seizures and worse outcomes, so association does not prove causation.",
+    "explanation": "Original source answer: Severity of acute and underlying brain injury\n\nInjury severity is a major confounder: sicker brains have both more seizures and worse outcomes, so association does not prove causation.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6680,7 +6680,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Increased urinary ammonium excretion",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Most acid is excreted as NH4+ (ammoniagenesis rises markedly in acidosis); titratable acid (phosphate) is limited and free H+ is trivial (urine pH ≥4.5). Hyperventilation is respiratory compensation, not renal elimination.",
+    "explanation": "Most acid is excreted as NH4+ (ammoniagenesis rises markedly in acidosis); titratable acid (phosphate) is limited and free H+ is trivial (urine pH ≥4.5). Hyperventilation is respiratory compensation, not renal elimination.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6703,7 +6703,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Na+/H+ exchange is largely the mechanism by which hydrogen ion secretion occurs",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Apical NHE3 secretes most H+; basolateral Na+/K+-ATPase creates the gradient; bicarbonate reclamation needs carbonic anhydrase; proximal luminal pH falls only to ~6.7 (distal can reach ~4.5).",
+    "explanation": "Apical NHE3 secretes most H+; basolateral Na+/K+-ATPase creates the gradient; bicarbonate reclamation needs carbonic anhydrase; proximal luminal pH falls only to ~6.7 (distal can reach ~4.5).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6726,7 +6726,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "The pH of his blood is likely to fall more slowly than the pH of his CSF",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: CO2 crosses the blood–brain barrier freely, but CSF has little protein and haemoglobin buffering, so CSF pH falls faster than blood pH. Renal compensation takes days.",
+    "explanation": "CO2 crosses the blood–brain barrier freely, but CSF has little protein and haemoglobin buffering, so CSF pH falls faster than blood pH. Renal compensation takes days.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6750,7 +6750,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Decreases sodium reabsorption",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: ANP (released with atrial stretch) increases GFR and inhibits sodium reabsorption in the collecting duct, and suppresses renin and aldosterone → natriuresis and diuresis.",
+    "explanation": "ANP (released with atrial stretch) increases GFR and inhibits sodium reabsorption in the collecting duct, and suppresses renin and aldosterone → natriuresis and diuresis.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6774,7 +6774,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "all are correct",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Volume expansion raises preload, cardiac output, renal blood flow and GFR, stretches the atria (↑ANP) and suppresses renin.",
+    "explanation": "Volume expansion raises preload, cardiac output, renal blood flow and GFR, stretches the atria (↑ANP) and suppresses renin.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6798,7 +6798,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "None are correct",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed ('none are correct').",
+    "explanation": "'None are correct'.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6822,7 +6822,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "All are correct",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Angiotensin II stimulates proximal NHE3 sodium reabsorption, causes arteriolar vasoconstriction and stimulates aldosterone release.",
+    "explanation": "Angiotensin II stimulates proximal NHE3 sodium reabsorption, causes arteriolar vasoconstriction and stimulates aldosterone release.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6846,7 +6846,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "all are correct",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Proximal water reabsorption (~65% of filtrate) is iso-osmotic, following solute (largely Na+ via NHE3) through abundant AQP1 channels, aided by peritubular oncotic pressure.",
+    "explanation": "Proximal water reabsorption (~65% of filtrate) is iso-osmotic, following solute (largely Na+ via NHE3) through abundant AQP1 channels, aided by peritubular oncotic pressure.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6869,7 +6869,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "If membrane potential moves in the positive direction it is called depolarization.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Depolarisation = potential becomes less negative/more positive; more negative = hyperpolarisation. Resting potential is negative inside, measured between an inside and an outside electrode.",
+    "explanation": "Depolarisation = potential becomes less negative/more positive; more negative = hyperpolarisation. Resting potential is negative inside, measured between an inside and an outside electrode.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6892,7 +6892,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "It occurs when the heart rate drops to dangerously low levels.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: VT is a fast ventricular rhythm; short diastole impairs filling, so output and BP can fall dangerously. It is not a bradycardia.",
+    "explanation": "VT is a fast ventricular rhythm; short diastole impairs filling, so output and BP can fall dangerously. It is not a bradycardia.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6915,7 +6915,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Decrease in ejection velocity.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Systolic pressure rises with stiffer vessels and larger or faster ejection; slower ejection lowers systolic pressure.",
+    "explanation": "Systolic pressure rises with stiffer vessels and larger or faster ejection; slower ejection lowers systolic pressure.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6938,7 +6938,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "It decreases the rate of rise in ventricular blood pressure during systole.",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Inotropes INCREASE dP/dt max, velocity of shortening, ejection rate and stroke volume.",
+    "explanation": "Inotropes INCREASE dP/dt max, velocity of shortening, ejection rate and stroke volume.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -6962,7 +6962,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "End systolic volume",
-    "explanation": "Supplementary explanation from the supplied PowerPoint: Answer as keyed: end-systolic volume is set by contractility and afterload (the ESPVR), largely independent of preload; preload changes EDV, SV, EF and CO (Frank–Starling).",
+    "explanation": "End-systolic volume is set by contractility and afterload (the ESPVR), largely independent of preload; preload changes EDV, SV, EF and CO (Frank–Starling).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
@@ -7163,7 +7163,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz29-q09-question-p141-1.jpeg",
           "label": "Quiz 29, Question 9 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 29, Question 9."
+          "caption": ""
         }
       ]
     }
@@ -7193,7 +7193,7 @@ export const criticalThinkingQuestions: Question[] = [
         {
           "src": "/PICUMCQBANK/images/critical-thinking-original/quiz29-q10-question-p142-1.jpeg",
           "label": "Quiz 29, Question 10 — source figure",
-          "caption": "Original source: PICU Critical Thinking Quiz, Quiz 29, Question 10."
+          "caption": ""
         }
       ]
     }

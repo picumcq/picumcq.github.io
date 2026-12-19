@@ -31,7 +31,7 @@ export const mcckap2023Questions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Continue plasma volume expansion with crystalloids.",
-    "explanation": "Supplementary explanation from A patient with severe acute pancreatitis develops symptomatic hypotension and is treated with 2 L of... (PICU MCQ Review): This patient with severe acute pancreatitis has developed evidence of acute tissue hypoperfusion (hypotension and oliguria). At this time, the etiology of the circulatory insufficiency is not clear. Hypovolemia (due to either capillary leak or perhaps a hemorrhagic process in the pancreas) is possible as a source of the hypotension. Sepsis is also a potential concern. With signs of circulatory insufficiency, the patient needs aggressive resuscitation. After 2 L of crystalloid, the patient is still hypotensive and oliguric. Although fluid resuscitation in a patient with a history of congestive heart failure will warrant some degree of caution, this patient has signs of circulatory insufficiency. Therefore, a restrictive fluid resuscitation strategy would not be prudent. Although the appearance of the lung fields on the chest radiograph suggests a pulmonary edema, a noncardiac pulmonary edema is the most likely etiology. Recent administration of a high volume of crystalloid does not obviate the need for additional fluid resuscitation. Although a markedly low central venous pressure would indicate the patient needs intravascular volume expansion, a central venous pressure in this range (10 mm Hg) does not exclude the possibility that the patient’s cardiac output is still preload dependent. Fluid resuscitation should be continued in this patient to resolve the signs of circulatory insufficiency. In a patient such as this, adequate fluid resuscitation may result in the need for mechanical ventilation and positive end-expiratory pressure to maintain arterial oxygen saturation.",
+    "explanation": "This patient with severe acute pancreatitis has developed evidence of acute tissue hypoperfusion (hypotension and oliguria). At this time, the etiology of the circulatory insufficiency is not clear. Hypovolemia (due to either capillary leak or perhaps a hemorrhagic process in the pancreas) is possible as a source of the hypotension. Sepsis is also a potential concern. With signs of circulatory insufficiency, the patient needs aggressive resuscitation. After 2 L of crystalloid, the patient is still hypotensive and oliguric. Although fluid resuscitation in a patient with a history of congestive heart failure will warrant some degree of caution, this patient has signs of circulatory insufficiency. Therefore, a restrictive fluid resuscitation strategy would not be prudent. Although the appearance of the lung fields on the chest radiograph suggests a pulmonary edema, a noncardiac pulmonary edema is the most likely etiology. Recent administration of a high volume of crystalloid does not obviate the need for additional fluid resuscitation. Although a markedly low central venous pressure would indicate the patient needs intravascular volume expansion, a central venous pressure in this range (10 mm Hg) does not exclude the possibility that the patient’s cardiac output is still preload dependent. Fluid resuscitation should be continued in this patient to resolve the signs of circulatory insufficiency. In a patient such as this, adequate fluid resuscitation may result in the need for mechanical ventilation and positive end-expiratory pressure to maintain arterial oxygen saturation.",
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023",
     "category": "MCCKAP 2023",
     "sourceNotes": [
@@ -173,13 +173,13 @@ export const mcckap2023Questions: Question[] = [
     "title": "MCCKAP 2023 Question 10",
     "scenario": "Which of the following ECG abnormalities are associated with hypercalcemia?",
     "choices": {
-      "A": "Prolonged PRinterval and shortened QTc interval",
+      "A": "Prolonged PR interval and shortened QTc interval",
       "B": "Prolonged PR and QTc intervals",
       "C": "Shortened PR and QTc intervals",
       "D": "Shortened PR interval and prolonged QTc interval"
     },
     "correctAnswer": "A",
-    "correctAnswerText": "Prolonged PRinterval and shortened QTc interval",
+    "correctAnswerText": "Prolonged PR interval and shortened QTc interval",
     "explanation": "Depending on the severity of hypercalcemia, ECG results may be normal or show a prolonged PR interval, shortened QT interval, widened QRS, and T-wave abnormalities (flat or inverted). Significant rhythm disturbances are rare. Conduction abnormalities may occur, most commonly, bradydysrhythmias. In patients with hypocalcemia, the primary ECG abnormality is a prolonged QTc interval. Torsades de pointes can be precipitated by hypocalcemia, but hypokalemia and hypomagnesemia are more likely to precipitate this dysrhythmia.",
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023",
     "category": "MCCKAP 2023"
@@ -344,7 +344,7 @@ export const mcckap2023Questions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "2.5 mL/100g/min",
-    "explanation": "Supplementary explanation from A 12 year old boy suffers a traumatic brain injury after being struck by a car. He is endotracheally... (PICU MCQ Review): CMRO2 = CBF x CaO2 = CBF x (1.36 x Hgb x SaO2 - 1.34 x Hgb x SjvO2) = 50 mL blood/100g/min x (1.36 x 10 x 1.0 - 1.36 x 10 x 0.65) mL O2 / 100mL blood = 50 mL blood/100g/min x (1.36 x 10 - 1.36 x 6.5) = 50 mL blood/100g/min x (13.6 - 8.6) mL / 100mL = 50 mL blood/100g/min x 5 mL O2 / 100 mL blood = 2.5 mL O2/100g/min CMRO2 = Cerebral metabolic rate of O2 consumption (units mL O2/100g/min) CBF = cerebral blood flow (units mL blood/100g/min) CaO2 = arterial oxygen content (units mL O2 / 100 mL blood) Hgb = Hemoglobin SjvO2 = jugular venous O2 SaO2 = arterial oxygen saturation Normal cerebral metabolic rate of oxygen consumption is ~ 3.5 mL/100g/min, which is close to the patient’s CMRO2 in the vignette. In fact, after the first 24-48 hours following traumatic brain injury, CMRO2 is often depressed, not elevated. Of note, gray matter (cell bodies) consumes at least twice as much O2 as compared to white matter (axons). Positron Emission Tomography (PET) scanning is the current gold standard for measuring CMRO2.",
+    "explanation": "CMRO2 = CBF x CaO2 = CBF x (1.36 x Hgb x SaO2 - 1.34 x Hgb x SjvO2) = 50 mL blood/100g/min x (1.36 x 10 x 1.0 - 1.36 x 10 x 0.65) mL O2 / 100mL blood = 50 mL blood/100g/min x (1.36 x 10 - 1.36 x 6.5) = 50 mL blood/100g/min x (13.6 - 8.6) mL / 100mL = 50 mL blood/100g/min x 5 mL O2 / 100 mL blood = 2.5 mL O2/100g/min CMRO2 = Cerebral metabolic rate of O2 consumption (units mL O2/100g/min) CBF = cerebral blood flow (units mL blood/100g/min) CaO2 = arterial oxygen content (units mL O2 / 100 mL blood) Hgb = Hemoglobin SjvO2 = jugular venous O2 SaO2 = arterial oxygen saturation Normal cerebral metabolic rate of oxygen consumption is ~ 3.5 mL/100g/min, which is close to the patient’s CMRO2 in the vignette. In fact, after the first 24-48 hours following traumatic brain injury, CMRO2 is often depressed, not elevated. Of note, gray matter (cell bodies) consumes at least twice as much O2 as compared to white matter (axons). Positron Emission Tomography (PET) scanning is the current gold standard for measuring CMRO2.",
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023",
     "category": "MCCKAP 2023",
     "sourceNotes": [
@@ -469,7 +469,7 @@ export const mcckap2023Questions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Direct decrease in afferent arteriolar resistance resulting in an increase in renal blood flow",
-    "explanation": "Supplementary explanation adapted from PICU Critical Thinking Quiz, Quiz 31 Question 1: Atrial natriuretic peptide directly decreases afferent arteriolar resistance, increasing renal blood flow. Its increase in efferent arteriolar resistance is direct. Inhibition of sodium reabsorption in the medullary collecting duct is also direct, whereas inhibition of aldosterone release causes natriuresis indirectly. In this version, only D preserves the correct direct/indirect relationship. The related bank question asks for the least likely effect and uses different wording, so its answer letter cannot be transferred.",
+    "explanation": "Atrial natriuretic peptide directly decreases afferent arteriolar resistance, increasing renal blood flow. Its increase in efferent arteriolar resistance is direct. Inhibition of sodium reabsorption in the medullary collecting duct is also direct, whereas inhibition of aldosterone release causes natriuresis indirectly. In this version, only D preserves the correct direct/indirect relationship. The related bank question asks for the least likely effect and uses different wording, so its answer letter cannot be transferred.",
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023",
     "category": "MCCKAP 2023",
     "sourceNotes": [
@@ -863,7 +863,7 @@ export const mcckap2023Questions: Question[] = [
     "choices": {
       "A": "Prolonged QTc interval",
       "B": "Tachycardia",
-      "C": "Prolonged PRinterval",
+      "C": "Prolonged PR interval",
       "D": "Hypertension"
     },
     "correctAnswer": "A",
@@ -1528,9 +1528,9 @@ export const mcckap2023Questions: Question[] = [
     "title": "MCCKAP 2023 Question 79",
     "scenario": "A 15-year-old boy with a medical history significant for obesity and mild, intermittent asthma is evaluated for dyspnea. He recently recovered from an upper respiratory tract infection and has had progressive fatigue during the past 2 weeks, along with shortness of breath made worse by lying down. Auscultation of the chest reveals bilateral expiratory wheezes and crackles. He has an $3 gallop, easily palpable peripheral pulses, and warm distal extremities. The liver edge is barely palpable below the costal margin. A chest radiograph shows an enlarged cardiac silhouette, cephalization, and Kerley B lines. His b-type natriuretic peptide level is 3,000 pg/mL. Shortly after he is started on continuous positive airway pressure (CPAP), his oxygen saturation improves to 100% and his work of breathing appears markedly improved. Which of the following best explains how CPAP improves symptoms in this condition?",
     "choices": {
-      "A": "Itincreases right ventricular afterload.",
+      "A": "It increases right ventricular afterload.",
       "B": "It decreases left ventricular afterload.",
-      "C": "Itincreases left ventricular preload.",
+      "C": "It increases left ventricular preload.",
       "D": "It relaxes bronchial smooth muscle."
     },
     "correctAnswer": "B",
@@ -2190,7 +2190,7 @@ export const mcckap2023Questions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Ifosfamide",
-    "explanation": "Supplementary explanation from Self Assessment 2024 — Question 63 (Advanced Knowledge Assessment in Pediatric Critical Care 2024): Common side effects of methotrexate are renal insufficiency, severe mucositis, hepatic toxicity, and leukoencephalopathy. Common side effects of etoposide are hypotension and severe allergic reaction. Common side effects of doxorubicin are cardiomyopathy, arrhythmias, and hepatic toxicity. Common side effects of asparaginase are severe allergic response, pancreatitis, hepatic toxicity, and coagulation dysfunction. Common side effects of ifosfamide are altered mental status, and hemorrhagic cystitis.",
+    "explanation": "Common side effects of methotrexate are renal insufficiency, severe mucositis, hepatic toxicity, and leukoencephalopathy. Common side effects of etoposide are hypotension and severe allergic reaction. Common side effects of doxorubicin are cardiomyopathy, arrhythmias, and hepatic toxicity. Common side effects of asparaginase are severe allergic response, pancreatitis, hepatic toxicity, and coagulation dysfunction. Common side effects of ifosfamide are altered mental status, and hemorrhagic cystitis.",
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023",
     "category": "MCCKAP 2023",
     "sourceNotes": [
