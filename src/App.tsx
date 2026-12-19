@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import { NotePanel, hasNote, loadNotes, persistNotes, type NoteData, type NotesMap } from "./NotePanel";
 import { questions as allQuestions } from "@/data/questions";
-import examsRaw from "@/data/exams.json";
+import { getExamQuestions, loadExamQuestions, examsIsLoaded } from "./examsData";
 import { inlineClinicalData } from "@/lib/inline-clinical-data";
 import type { ClinicalDataBlock, Question, QuestionFigure } from "@/types/question";
 import { examGroups, oldExamGroups, type ExamGroup } from "./groups";
@@ -26,11 +26,31 @@ interface Session {
 }
 const KEY = "picu_new_sessions_v1";
 export const EXAM_ID_OFFSET = 100000;
-const examQuestions: Question[] = (examsRaw as unknown as Question[])
-  .map((q) => ({ ...q, id: q.id + EXAM_ID_OFFSET }));
-const poolQuestions = (g: ExamGroup) => (g.pool === "exams" ? examQuestions : allQuestions);
-const byId = new Map([...allQuestions, ...examQuestions].map((q) => [q.id, q]));
+const poolQuestions = (g: ExamGroup) => (g.pool === "exams" ? getExamQuestions() : allQuestions);
+let byIdCache: Map<number, Question> | null = null;
+const getById = () => {
+  if (!byIdCache) byIdCache = new Map([...allQuestions, ...getExamQuestions()].map((q) => [q.id, q]));
+  return byIdCache;
+};
 const shuffle = <T,>(a: T[]) => { const x = [...a]; for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
+const answeredCount = (progress: Record<number, { state: AnswerState }>) =>
+  Object.values(progress).filter((p) => p.state === "correct" || p.state === "incorrect").length;
+const revealedCount = (progress: Record<number, { state: AnswerState }>) =>
+  Object.values(progress).filter((p) => p.state === "revealed" || p.state === "unkeyed").length;
+const seriesKey = (q: Question) => {
+  const fig = q.visuals?.question?.[0]?.src || q.visuals?.explanation?.[0]?.src || q.images?.[0] || "";
+  return fig ? `fig:${fig}` : `stem:${(q.scenario || "").slice(0, 60)}`;
+};
+const shuffleSeries = (qs: Question[]) => {
+  const blocks: Question[][] = [];
+  for (const q of qs) {
+    const last = blocks[blocks.length - 1];
+    if (last && seriesKey(last[0]) === seriesKey(q)) last.push(q);
+    else blocks.push([q]);
+  }
+  return shuffle(blocks).flat();
+};
+
 const asset = (src: string) => src.replace(/^\/?PICUMCQBANK\//, "").replace(/^\//, "./");
 const pct = (n: number, d: number) => (d ? Math.round((n / d) * 100) : 0);
 
@@ -99,6 +119,8 @@ export default function App() {
   const [tab, setTab] = useState<Tab>("today");
   const [statsOpen, setStatsOpen] = useState(() => location.search.includes("stats"));
   const [sessions, setSessions] = useState<Session[]>(loadSessions);
+  const [examsLoaded, setExamsLoaded] = useState(examsIsLoaded());
+  useEffect(() => { loadExamQuestions().then(() => { byIdCache = null; searchCache = null; setExamsLoaded(true); }); }, []);
   const [activeId, setActiveId] = useState<string | null>(null);
   const [setup, setSetup] = useState<ExamGroup | null>(null);
   const [query, setQuery] = useState("");
@@ -115,7 +137,7 @@ export default function App() {
     }
   }, []);
 
-  const counts = useMemo(() => new Map([...examGroups, ...oldExamGroups].map((g) => [g.id, poolQuestions(g).filter(g.match).length])), []);
+  const counts = useMemo(() => new Map([...examGroups, ...oldExamGroups].map((g) => [g.id, poolQuestions(g).filter(g.match).length])), [examsLoaded]);
   const active = sessions.find((s) => s.id === activeId) || null;
   const stats = useMemo(() => {
     let answered = 0, correct = 0;
@@ -131,7 +153,7 @@ export default function App() {
   const start = (group: ExamGroup, subCat: string, mode: Mode, random: boolean) => {
     let qs = poolQuestions(group).filter(group.match);
     if (subCat !== "all") qs = qs.filter((q) => q.category === subCat);
-    if (random) qs = shuffle(qs);
+    if (random) qs = shuffleSeries(qs);
     const s: Session = {
       id: `s-${Date.now()}`, examId: group.id, examLabel: group.label, subCat, mode, random,
       questionIds: qs.map((q) => q.id), currentIndex: 0, progress: {}, marked: [],
@@ -157,7 +179,11 @@ export default function App() {
     setSessions((prev) => [s, ...prev]); setSearchOpen(false); setActiveId(s.id);
   };
 
-  if (active) return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
+  if (active) {
+    if (!examsLoaded && active.questionIds.some((id) => id >= EXAM_ID_OFFSET))
+      return <div className="app"><main className="screen"><div className="empty">Loading exams…</div></main></div>;
+    return <Quiz session={active} patch={(p) => patch(active.id, p)} close={() => setActiveId(null)} />;
+  }
 
   const sections = [...new Set(examGroups.map((g) => g.section))];
   const filtered = examGroups.filter((g) => (g.label + g.description).toLowerCase().includes(query.toLowerCase()));
@@ -167,7 +193,7 @@ export default function App() {
   const continueSessions = [...sessions].filter((s) => s.status === "active")
     .sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
   const lastSession = continueSessions.find((s) => !s.fromSearch) || continueSessions[0] || null;
-  const lastDone = lastSession ? Object.keys(lastSession.progress).length : 0;
+  const lastDone = lastSession ? answeredCount(lastSession.progress) : 0;
   const lastTotal = lastSession ? lastSession.questionIds.length : 0;
   const lastPos = lastSession ? Math.min(lastSession.currentIndex + 1, Math.max(lastTotal, 1)) : 0;
   const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["exams", History, "Old Exams"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
@@ -291,7 +317,7 @@ export default function App() {
                 <p className="subtitle">Start with the Master file, or choose an exam year.</p>
               </header>
               <button className="global-search-bar glass rise" style={stagger(1)} onClick={() => setSearchOpen(true)}>
-                <Search size={19} /><span>Search all {examQuestions.length.toLocaleString()} old exam questions…</span>
+                <Search size={19} /><span>Search all {getExamQuestions().length.toLocaleString()} old exam questions…</span>
               </button>
               <label className="search glass rise" style={stagger(1)}>
                 <Search size={18} />
@@ -416,19 +442,30 @@ function cleanScenario(raw?: string): string {
 
 /* ---------- global search ---------- */
 const searchGroups = [...examGroups, ...oldExamGroups].filter((g) => g.section !== "Collections");
-const questionHome = new Map<number, { group: ExamGroup; num: number }>();
-for (const g of searchGroups) {
-  poolQuestions(g).filter(g.match).forEach((q, i) => {
-    if (!questionHome.has(q.id)) questionHome.set(q.id, { group: g, num: i + 1 });
-  });
-}
-const searchIndex = [...allQuestions, ...examQuestions].map((q) => ({
-  q,
-  home: questionHome.get(q.id),
+let searchCache: { home: Map<number, { group: ExamGroup; num: number }>; index: SearchEntry[] } | null = null;
+type SearchEntry = {
+  q: Question;
+  home: { group: ExamGroup; num: number } | undefined;
+  hay: string;
+};
+function buildSearch() {
+  if (searchCache) return searchCache;
+  const home = new Map<number, { group: ExamGroup; num: number }>();
+  for (const g of searchGroups) {
+    poolQuestions(g).filter(g.match).forEach((q, i) => {
+      if (!home.has(q.id)) home.set(q.id, { group: g, num: i + 1 });
+    });
+  }
+  const index = [...allQuestions, ...getExamQuestions()].map((q) => ({
+    q,
+    home: home.get(q.id),
   hay: [q.title, q.displayScenario || q.scenario, ...Object.values(q.choices || {}),
     q.correctAnswerText || "", q.explanation || "", q.category, q.source || ""]
     .join(" \n ").toLowerCase(),
-}));
+  }));
+  searchCache = { home, index };
+  return searchCache;
+}
 
 function Highlight({ text, terms }: { text: string; terms: string[] }) {
   if (!terms.length) return <>{text}</>;
@@ -473,6 +510,7 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
   const terms = term.split(/\s+/).filter((t) => t.length >= 2);
   const results = useMemo(() => {
     if (!terms.length) return [];
+    const searchIndex = buildSearch().index;
     const matched: typeof searchIndex = [];
     for (const e of searchIndex) {
       if (!e.home) continue;
@@ -520,7 +558,7 @@ function GlobalSearch({ close, open }: { close: () => void; open: (g: ExamGroup,
           <button className="icon-btn glass" onClick={close} aria-label="Close search"><ChevronLeft size={22} /></button>
           <div>
             <h1>Search questions</h1>
-            <p className="subtitle">{(allQuestions.length + examQuestions.length).toLocaleString()} questions · stem, options & explanations</p>
+            <p className="subtitle">{(allQuestions.length + getExamQuestions().length).toLocaleString()} questions · stem, options & explanations</p>
           </div>
         </header>
         <label className="search glass search-big">
@@ -590,7 +628,8 @@ function GroupRow({ g, count, onOpen }: { g: ExamGroup; count: number; onOpen: (
   );
 }
 function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; onDelete?: () => void }) {
-  const done = Object.keys(s.progress).length;
+  const done = answeredCount(s.progress);
+  const revealedN = revealedCount(s.progress);
   const m = sourceMeta(s.examId);
   return (
     <div className="row-wrap">
@@ -600,7 +639,7 @@ function SessionRow({ s, onOpen, onDelete }: { s: Session; onOpen: () => void; o
         </span>
         <span className="row-main">
           <strong>{s.examLabel}</strong>
-          <small>{s.mode === "study" ? "Practice" : "Test"} · {done}/{s.questionIds.length} answered{s.status === "completed" ? " · Completed" : ""}</small>
+          <small>{s.mode === "study" ? "Practice" : "Test"} · {done}/{s.questionIds.length} answered{revealedN ? ` · ${revealedN} revealed` : ""}{s.status === "completed" ? " · Completed" : ""}</small>
           <span className="mini-bar"><i style={{ width: `${pct(done, s.questionIds.length)}%` }} /></span>
         </span>
         <ChevronRight size={17} className="chev" />
@@ -712,7 +751,7 @@ function SetupSheet({ group, close, start }: { group: ExamGroup; close: () => vo
 }
 
 function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<Session>) => void; close: () => void }) {
-  const questions = session.questionIds.map((id) => byId.get(id)).filter(Boolean) as Question[];
+  const questions = session.questionIds.map((id) => getById().get(id)).filter(Boolean) as Question[];
   const [index, setIndex] = useState(Math.min(session.currentIndex, Math.max(questions.length - 1, 0)));
   const [selected, setSelected] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
@@ -750,7 +789,8 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
 
   if (!q) return <div className="app"><main className="screen"><div className="empty">No questions in this session.</div></main></div>;
 
-  const done = Object.keys(session.progress).length;
+  const done = answeredCount(session.progress);
+  const revealedN = revealedCount(session.progress);
   const correct = Object.values(session.progress).filter((p) => p.state === "correct").length;
   const marked = session.marked.includes(q.id);
 
@@ -845,7 +885,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
       <header className="quiz-nav glass-bar">
         <button className="icon-btn" onClick={close} aria-label="Close"><X size={19} /></button>
         <button className="quiz-title" onClick={() => setShowList(true)}>
-          <strong>{session.examLabel}</strong><small>{index + 1} of {questions.length} · {done} answered</small>
+          <strong>{session.examLabel}</strong><small>{index + 1} of {questions.length} · {done} answered{revealedN ? ` · ${revealedN} revealed` : ""}</small>
         </button>
         <button className="icon-btn" onClick={() => setShowList(true)} aria-label="Question list"><List size={20} /></button>
         <button className={`icon-btn ${marked ? "marked" : ""}`} aria-label="Mark question"
@@ -939,7 +979,7 @@ function Quiz({ session, patch, close }: { session: Session; patch: (p: Partial<
             <div className="drawer-head">
               <div>
                 <h2>Questions</h2>
-                <p className="subtitle">{done} of {questions.length} answered</p>
+                <p className="subtitle">{done} of {questions.length} answered{revealedN ? ` · ${revealedN} revealed` : ""}</p>
               </div>
               <button className="icon-btn" onClick={() => setShowList(false)} aria-label="Close list"><X size={19} /></button>
             </div>
@@ -998,7 +1038,7 @@ function Figures({ figures }: { figures: QuestionFigure[] }) {
         <figure key={i} className="glass">
           <button type="button" className="figure-zoom" onClick={() => setOpen(i)}
             aria-label={`Enlarge image${f.caption ? `: ${f.caption}` : f.label ? `: ${f.label}` : ""}`}>
-            <img src={asset(f.src)} alt={f.label || f.caption || ""} loading="lazy" />
+            <img src={asset(f.src)} alt={f.caption || f.label || ""} loading="lazy" />
             <span className="figure-zoom-badge" aria-hidden><Maximize2 size={15} /></span>
           </button>
           {(f.label || f.caption) && <figcaption>{[f.label, f.caption].filter(Boolean).join(" — ")}</figcaption>}
@@ -1136,7 +1176,7 @@ function ImageLightbox({ figures, index, setIndex, close }: {
         onPointerUp={endPointer} onPointerCancel={endPointer}
         onDoubleClick={(e) => { if (Date.now() - gesture.current.lastToggle > 600 && (e.target as HTMLElement).tagName === "IMG") applyZoom(scale > 1 ? 1 : 2.5); }}>
         <div className="lightbox-matte" style={{ transform: `translate(${tx}px, ${ty}px) scale(${scale})` }}>
-          <img ref={imgRef} src={asset(f.src)} alt={f.label || f.caption || ""} draggable={false} />
+          <img ref={imgRef} src={asset(f.src)} alt={f.caption || f.label || ""} draggable={false} />
         </div>
       </div>
       {many && (
