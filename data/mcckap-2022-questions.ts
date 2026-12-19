@@ -529,7 +529,7 @@ export const mcckap2022Questions: Question[] = [
     "category": "PMCCKAP 2022",
     "references": [
       "Réisanen J, Heikkils J, Downs J, Nikki P, Vaisanen I, Viitanen A: Continuous positive airway pressure by face mask in acute cardiogenic pulmonary edema. Am J Cardiol. 1985 Feb 1;55(4):296-300.",
-      "Vital FM, Ladeira MT, Atallah AN. Non-invasive positive pressure ventilation (CPAP or bilevel NPPV) for cardiogenic pulmonary oedema. Cochrane Database Syst Rev. 2013 May 31;(5):CD005351."
+      "Vital FM, Ladeira MT, Atallah AN. Non-invasive positive pressure ventilation (CPAP or bilevel NPPV) for cardiogenic pulmonary edema. Cochrane Database Syst Rev. 2013 May 31;(5):CD005351."
     ]
   },
   {
@@ -863,7 +863,7 @@ export const mcckap2022Questions: Question[] = [
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
     "references": [
-      "Leibowitz D, Dubowitz V. Intellect and behaviour in Duchenne muscular dystrophy. Dev Med Child Neurol. 1981 Oct;23(5):577-90.",
+      "Leibowitz D, Dubowitz V. Intellect and behavior in Duchenne muscular dystrophy. Dev Med Child Neurol. 1981 Oct;23(5):577-90.",
       "Respiratory complications of neuromuscular disease. In: Stockwell JA, Preissig CM, eds. Comprehensive Critical Care: Pediatric. Society of Critical Care Medicine; 2012:chap 19."
     ]
   },
@@ -3595,7 +3595,7 @@ export const mcckap2022Questions: Question[] = [
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
     "references": [
-      "Ravelli A, Minoia F, Davi S, et al; Paediatric Rheumatology International Trials Organisation; Childhood Arthritis and Rheumatology Research Alliance; Pediatric Rheumatology Collaborative Study Group; Histiocyte Society. 2016 classification criteria for macrophage activation syndrome complicating systemic juvenile idiopathic arthritis: a European League Against Rheumatism/American College of Rheumatology/Pediatric Rheumatology International Trials Organisation Collaborative initiative. Arthritis Rheumatol. 2016 Mar;68(3):566-576."
+      "Ravelli A, Minoia F, Davi S, et al; Pediatric Rheumatology International Trials Organisation; Childhood Arthritis and Rheumatology Research Alliance; Pediatric Rheumatology Collaborative Study Group; Histiocyte Society. 2016 classification criteria for macrophage activation syndrome complicating systemic juvenile idiopathic arthritis: a European League Against Rheumatism/American College of Rheumatology/Pediatric Rheumatology International Trials Organisation Collaborative initiative. Arthritis Rheumatol. 2016 Mar;68(3):566-576."
     ]
   },
   {
@@ -3751,8 +3751,8 @@ export const mcckap2022Questions: Question[] = [
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
     "references": [
-      "Masilamani K, van der Voort J. The management of acute hyperkalaemia in neonates and children. Arch Dis Child. 2012 Apr;97(4):376-380.",
-      "Mahoney BA, Smith WA, Lo DS, Tsoi K, Tonelli M, Clase CM. Emergency interventions for hyperkalaemia. Cochrane Database Syst Rev. 2005 Apr 18;(2):CD003235."
+      "Masilamani K, van der Voort J. The management of acute hyperkalemia in neonates and children. Arch Dis Child. 2012 Apr;97(4):376-380.",
+      "Mahoney BA, Smith WA, Lo DS, Tsoi K, Tonelli M, Clase CM. Emergency interventions for hyperkalemia. Cochrane Database Syst Rev. 2005 Apr 18;(2):CD003235."
     ]
   },
   {
@@ -3899,8 +3899,8 @@ export const mcckap2022Questions: Question[] = [
     "references": [
       "Lin PY, Lin CC, Liu HC, et al. Rasburicase improves hyperuricemia in patients with acute kidney injury secondary to rhabdomyolysis caused by ecstasy intoxication and exertional heat stroke. Pediatr Crit Care Med. 2011 Nov;12(6):e424-427.",
       "Fleming GM, Walters S, Goldstein SL, et al; Prospective Pediatric Continuous Renal Replacement Therapy Registry Group. Nonrenal indications for continuous renal replacement therapy: a report from the Prospective Pediatric Continuous Renal Replacement Therapy Registry Group. Pediatr Crit Care Med. 2012 Sep;13(5):¢299-e304.",
-      "Cheuk DK, Chiang AK, Chan GC, Ha SY. Urate oxidase for the prevention and treatment of tumour lysis syndrome in children with cancer. Cochrane Database Syst Rev. 2017 Mar 8;3:CD006945.",
-      "Cairo MS, Coiffier B, Reiter A, Younes A; TLS Expert Panel. Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome (TLS) in adults and children with malignant diseases: an expert TLS panel consensus. Br J Haematol. 2010 May; 149(4):578-586."
+      "Cheuk DK, Chiang AK, Chan GC, Ha SY. Urate oxidase for the prevention and treatment of tumor lysis syndrome in children with cancer. Cochrane Database Syst Rev. 2017 Mar 8;3:CD006945.",
+      "Cairo MS, Coiffier B, Reiter A, Younes A; TLS Expert Panel. Recommendations for the evaluation of risk and prophylaxis of tumor lysis syndrome (TLS) in adults and children with malignant diseases: an expert TLS panel consensus. Br J Haematol. 2010 May; 149(4):578-586."
     ],
     "sourceNotes": [
       "The scan reports the hematocrit as 17.6 g/dL. The value and unit are retained as printed."

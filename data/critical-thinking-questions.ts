@@ -225,7 +225,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Hyperkalemia",
-    "explanation": "Hyperkalemia Rationale: A child with chronic renal failure having crush injury and intubated with succinylcholine is prone to develop hyperkalemia. Effects of hyperkalaemia on the electrocardiography (ECG) are given below. • Peaked T waves (usually the earliest sign of hyperkalemia) • P wave widens and flattens • PR segment lengthens • P waves eventually disappear • Prolonged QRS interval with bizarre QRS morphology • High-grade atrioventricular block with slow junctional and ventricular escape rhythms • Any kind of conduction block (bundle branch blocks, fascicular blocks) • Sinus bradycardia or slow atrial fibrillation • Development of a sine wave appearance (a preterminal rhythm) • Asystole • Ventricular fibrillation • PEA with bizarre, wide complex rhythm. In individual patients, the serum potassium level may not correlate closely with the ECG changes. Patients with relatively normal ECGs may still experience sudden hyperkalemic cardiac arrest.",
+    "explanation": "Hyperkalemia Rationale: A child with chronic renal failure having crush injury and intubated with succinylcholine is prone to develop hyperkalemia. Effects of hyperkalemia on the electrocardiography (ECG) are given below. • Peaked T waves (usually the earliest sign of hyperkalemia) • P wave widens and flattens • PR segment lengthens • P waves eventually disappear • Prolonged QRS interval with bizarre QRS morphology • High-grade atrioventricular block with slow junctional and ventricular escape rhythms • Any kind of conduction block (bundle branch blocks, fascicular blocks) • Sinus bradycardia or slow atrial fibrillation • Development of a sine wave appearance (a preterminal rhythm) • Asystole • Ventricular fibrillation • PEA with bizarre, wide complex rhythm. In individual patients, the serum potassium level may not correlate closely with the ECG changes. Patients with relatively normal ECGs may still experience sudden hyperkalemic cardiac arrest.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 01",
     "references": [
@@ -1791,7 +1791,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 08",
     "sourceNotes": [
-      "Hypercalcaemia also increases digoxin toxicity, but hypokalaemia is the classic keyed answer."
+      "Hypercalcaemia also increases digoxin toxicity, but hypokalemia is the classic keyed answer."
     ],
     "references": [
       "Patki, JPCC 2019;6(1):79-82 (Cardiovascular & vasoactive drugs)",
@@ -1906,7 +1906,7 @@ export const criticalThinkingQuestions: Question[] = [
   {
     "id": 10906,
     "title": "PICU Critical Thinking Quiz — Quiz 9, Question 6",
-    "scenario": "A 5-year-old child was admitted with life threatening shock after being involved in a motor vehicle accident. He suffered extensive limb and thoracic injuries requiring emergency surgery. Intra operative course was complicated by major blood loss and haemodynamic instability. Post operatively following return to ICU, he was noted to become hypotensive and febrile and oozy from various drip and operative sites. Red urine was noted. The following were the laboratory tests: Hb 8 gm%, TLC 18.9 x 109/L, platelets 127 x 109/L, urea 24 mg/dl, creatinine 0.6 mg/dl, creatinine kinase 2000U/L, urine myglobin trace, urine hemoglobin ++. Based on his clinical history and the lab report, what is the likely cause of his post operative deterioration?",
+    "scenario": "A 5-year-old child was admitted with life threatening shock after being involved in a motor vehicle accident. He suffered extensive limb and thoracic injuries requiring emergency surgery. Intra operative course was complicated by major blood loss and hemodynamic instability. Post operatively following return to ICU, he was noted to become hypotensive and febrile and oozy from various drip and operative sites. Red urine was noted. The following were the laboratory tests: Hb 8 gm%, TLC 18.9 x 109/L, platelets 127 x 109/L, urea 24 mg/dl, creatinine 0.6 mg/dl, creatinine kinase 2000U/L, urine myglobin trace, urine hemoglobin ++. Based on his clinical history and the lab report, what is the likely cause of his post operative deterioration?",
     "choices": {
       "A": "Rhabdomyolysis",
       "B": "Hemorrhagic shock",
@@ -1915,7 +1915,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Mismatched transfusion",
-    "explanation": "The urinary myoglobin is low, which also suggests that there is no rhabdomyolysis. The urinary haemoglobin is high, which demonstrate that there is intravascular haemolysis.",
+    "explanation": "The urinary myoglobin is low, which also suggests that there is no rhabdomyolysis. The urinary hemoglobin is high, which demonstrate that there is intravascular haemolysis.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 09",
     "references": [
@@ -2825,7 +2825,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "Oxygenated and deoxygenated hemoglobin",
-    "explanation": "oxygenated and deoxygenated haemoglobin Rationale: Pulse oximetry is based on the observation that the attenuation of light passing through blood-perfused tissue changes with pulsation of blood and that the alternating component of the light attenuation results from the composition of arterial blood. Hemoglobin has characteristic light-absorbing properties that change with oxygen binding. The deoxy form of hemoglobin (deoxyHb) has a single peak in the visible and near-infrared region. Oxyhemoglobin (oxyHb) has two peaks in the visible region but no significant peak in the near-infrared region. At any given wavelength, there is a difference in absorption between oxyHb and deoxyHb except where the spectra cross, at wavelengths called isosbestic wavelengths, where the absorption is the same for each state. At non-isosbestic wavelengths, the difference in absorption can be used to determine the fraction of oxyhemoglobin.",
+    "explanation": "oxygenated and deoxygenated hemoglobin Rationale: Pulse oximetry is based on the observation that the attenuation of light passing through blood-perfused tissue changes with pulsation of blood and that the alternating component of the light attenuation results from the composition of arterial blood. Hemoglobin has characteristic light-absorbing properties that change with oxygen binding. The deoxy form of hemoglobin (deoxyHb) has a single peak in the visible and near-infrared region. Oxyhemoglobin (oxyHb) has two peaks in the visible region but no significant peak in the near-infrared region. At any given wavelength, there is a difference in absorption between oxyHb and deoxyHb except where the spectra cross, at wavelengths called isosbestic wavelengths, where the absorption is the same for each state. At non-isosbestic wavelengths, the difference in absorption can be used to determine the fraction of oxyhemoglobin.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 13",
     "references": [
@@ -3109,7 +3109,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 75, 76."
     ]
   },
@@ -3129,7 +3129,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 75, 76."
     ]
   },
@@ -3149,7 +3149,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 75, 76, 77."
     ]
   },
@@ -3169,7 +3169,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 75, 77."
     ]
   },
@@ -3189,7 +3189,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 75, 77."
     ]
   },
@@ -3209,7 +3209,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 75, 76, 77."
     ]
   },
@@ -3232,7 +3232,7 @@ export const criticalThinkingQuestions: Question[] = [
       "The printed key reads 'A', but its rationale describes ciclosporin (option B)."
     ],
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 76, 77."
     ]
   },
@@ -3252,7 +3252,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 76, 77, 78."
     ]
   },
@@ -3272,7 +3272,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 76, 78."
     ]
   },
@@ -3292,7 +3292,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 15",
     "references": [
-      "Patki, JPCC 2018;5(3):114-117 (Paediatric transplant)",
+      "Patki, JPCC 2018;5(3):114-117 (Pediatric transplant)",
       "Original PICU QUIZ.pdf, PDF pages 76, 78."
     ]
   },
@@ -3432,7 +3432,7 @@ export const criticalThinkingQuestions: Question[] = [
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 16",
     "sourceNotes": [
-      "qSOFA was derived in adults; it is not validated for paediatric sepsis (Phoenix criteria, 2024)."
+      "qSOFA was derived in adults; it is not validated for pediatric sepsis (Phoenix criteria, 2024)."
     ],
     "references": [
       "Patki & Mittal, JPCC 2018;5(4):91-93 (Sepsis I)",
@@ -3925,7 +3925,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Following repair of congenital heart disease",
-    "explanation": "Post-cardiotomy support after congenital heart surgery (failure to wean from bypass or low cardiac output) is the largest paediatric cardiac ECMO group in ELSO data.",
+    "explanation": "Post-cardiotomy support after congenital heart surgery (failure to wean from bypass or low cardiac output) is the largest pediatric cardiac ECMO group in ELSO data.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -3967,7 +3967,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "False",
-    "explanation": "Neurological injury patterns (haemorrhage, infarction, seizures, developmental delay) are broadly similar in cardiac and respiratory ECMO survivors.",
+    "explanation": "Neurological injury patterns (hemorrhage, infarction, seizures, developmental delay) are broadly similar in cardiac and respiratory ECMO survivors.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -4275,7 +4275,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Central nervous system",
-    "explanation": "Intracranial haemorrhage is the most consequential bleeding complication (major cause of death and disability), particularly in neonates.",
+    "explanation": "Intracranial hemorrhage is the most consequential bleeding complication (major cause of death and disability), particularly in neonates.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 19",
     "sourceNotes": [
@@ -5150,7 +5150,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "C",
     "correctAnswerText": "Hypernatremia (high sodium in plasma), hypokalemia (low potassium in plasma) and alkalosis (low hydrogen ion activity in plasma)",
-    "explanation": "Aldosterone increases ENaC-mediated sodium reabsorption and K+/H+ secretion in the collecting duct → sodium retention, hypokalaemia and metabolic alkalosis.",
+    "explanation": "Aldosterone increases ENaC-mediated sodium reabsorption and K+/H+ secretion in the collecting duct → sodium retention, hypokalemia and metabolic alkalosis.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5195,7 +5195,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Action potentials repolarize because the net ionic current is outward.",
-    "explanation": "Repolarisation occurs when outward K+ current exceeds inward current. Hyperkalaemia depolarises (less negative) the membrane; cardioplegia uses HIGH K+ to arrest the heart; the upstroke is via voltage-gated Na+ channels, not the pump.",
+    "explanation": "Repolarisation occurs when outward K+ current exceeds inward current. Hyperkalemia depolarises (less negative) the membrane; cardioplegia uses HIGH K+ to arrest the heart; the upstroke is via voltage-gated Na+ channels, not the pump.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 22",
     "sourceNotes": [
@@ -5400,7 +5400,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "E",
     "correctAnswerText": "Gradient of 40 mm Hg between upper extremity and lower extremity",
-    "explanation": "After successful repair a large residual arm–leg gradient (40 mmHg) is uncommon. Recognised complications: paradoxical (rebound) hypertension, mesenteric arteritis (post-coarctectomy syndrome), spinal cord ischaemia, and associated berry aneurysm rupture.",
+    "explanation": "After successful repair a large residual arm–leg gradient (40 mmHg) is uncommon. Recognised complications: paradoxical (rebound) hypertension, mesenteric arteritis (post-coarctectomy syndrome), spinal cord ischemia, and associated berry aneurysm rupture.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5560,7 +5560,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Cerebral salt-wasting syndrome",
-    "explanation": "Hyponatraemia + high urine output + hypovolaemia (low CVP, poor perfusion) after brain injury = cerebral salt wasting. SIADH is euvolaemic with low urine output; DI causes hypernatraemia.",
+    "explanation": "Hyponatremia + high urine output + hypovolaemia (low CVP, poor perfusion) after brain injury = cerebral salt wasting. SIADH is euvolaemic with low urine output; DI causes hypernatremia.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 23",
     "sourceNotes": [
@@ -5671,7 +5671,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "D",
     "correctAnswerText": "Permissive hypercarbia to prevent ventilator-associated complications",
-    "explanation": "Low rate, long expiratory time and permissive hypercapnia limit dynamic hyperinflation, barotrauma and haemodynamic compromise; avoid prolonged paralysis (myopathy with steroids).",
+    "explanation": "Low rate, long expiratory time and permissive hypercapnia limit dynamic hyperinflation, barotrauma and hemodynamic compromise; avoid prolonged paralysis (myopathy with steroids).",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -5694,7 +5694,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Disruption of the alveolar-capillary barrier",
-    "explanation": "ARDS is fundamentally increased permeability of the alveolar–capillary membrane, causing protein-rich oedema; atelectasis, surfactant dysfunction and V/Q mismatch follow.",
+    "explanation": "ARDS is fundamentally increased permeability of the alveolar–capillary membrane, causing protein-rich edema; atelectasis, surfactant dysfunction and V/Q mismatch follow.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 24",
     "sourceNotes": [
@@ -6361,7 +6361,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "A",
     "correctAnswerText": "Four or more doses of epinephrine are associated with poor functional outcome in > 95% of patients.",
-    "explanation": "Original source answer: Four or more doses of epinephrine are associated with poor functional outcome in > 95% of patients.\n\nIn paediatric in-hospital arrest studies, needing ≥4 epinephrine doses (reflecting prolonged CPR) was associated with poor functional outcome in nearly all survivors.",
+    "explanation": "Original source answer: Four or more doses of epinephrine are associated with poor functional outcome in > 95% of patients.\n\nIn pediatric in-hospital arrest studies, needing ≥4 epinephrine doses (reflecting prolonged CPR) was associated with poor functional outcome in nearly all survivors.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 27",
     "sourceNotes": [
@@ -6655,7 +6655,7 @@ export const criticalThinkingQuestions: Question[] = [
     },
     "correctAnswer": "B",
     "correctAnswerText": "The pH of his blood is likely to fall more slowly than the pH of his CSF",
-    "explanation": "CO2 crosses the blood–brain barrier freely, but CSF has little protein and haemoglobin buffering, so CSF pH falls faster than blood pH. Renal compensation takes days.",
+    "explanation": "CO2 crosses the blood–brain barrier freely, but CSF has little protein and hemoglobin buffering, so CSF pH falls faster than blood pH. Renal compensation takes days.",
     "source": "PICU Critical Thinking Quiz",
     "category": "PICU Critical Thinking Quiz - Quiz 28",
     "sourceNotes": [
