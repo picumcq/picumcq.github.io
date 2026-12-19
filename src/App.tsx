@@ -158,7 +158,12 @@ export default function App() {
   const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
   const featured = ["prep-2026", "mcckap-2023", "study-all", "critical-thinking-quiz"]
     .map((id) => examGroups.find((x) => x.id === id)!).filter(Boolean);
-  const continueSessions = sessions.filter((s) => s.status === "active").slice(0, 3);
+  const continueSessions = [...sessions].filter((s) => s.status === "active")
+    .sort((a, b) => (b.updatedAt || "").localeCompare(a.updatedAt || ""));
+  const lastSession = continueSessions[0] || null;
+  const lastDone = lastSession ? Object.keys(lastSession.progress).length : 0;
+  const lastTotal = lastSession ? lastSession.questionIds.length : 0;
+  const lastPos = lastSession ? Math.min(lastSession.currentIndex + 1, Math.max(lastTotal, 1)) : 0;
   const tabs = [["today", Home, "Today"], ["library", Library, "Library"], ["exams", History, "Old Exams"], ["sessions", Clock3, "Sessions"], ["more", BookOpen, "More"]] as const;
   const tabIndex = tabs.findIndex(([id]) => id === tab);
 
@@ -175,6 +180,21 @@ export default function App() {
               <p className="last-update"><span className="last-update-dot" aria-hidden />Last update: {__BUILD_DATE__}</p>
             </header>
 
+            {lastSession && (
+              <button className="continue-card rise" style={{ ...stagger(1), background: sourceMeta(lastSession.examId).grad }}
+                onClick={() => setActiveId(lastSession.id)} aria-label={`Continue ${lastSession.examLabel}`}>
+                <span className="feature-glow" />
+                <span className="continue-play"><Play size={22} fill="currentColor" /></span>
+                <span className="continue-copy">
+                  <small className="continue-eyebrow">Continue where you left off</small>
+                  <strong>{lastSession.examLabel}</strong>
+                  <small>Question {lastPos} of {lastTotal.toLocaleString()} · {lastDone.toLocaleString()}/{lastTotal.toLocaleString()} answered</small>
+                  <span className="continue-bar"><i style={{ width: `${pct(lastDone, lastTotal)}%` }} /></span>
+                </span>
+                <span className="continue-go">Resume <ChevronRight size={16} /></span>
+              </button>
+            )}
+
             <section className="hero-card rise" style={stagger(1)}>
               <Ring value={stats.accuracy}>
                 <strong><CountUp value={stats.accuracy} suffix="%" /></strong>
@@ -185,8 +205,8 @@ export default function App() {
                 <p>{stats.answered
                   ? `${stats.correct} correct of ${stats.answered} answered. Pick up where you left off.`
                   : "Board-style PICU questions with clear explanations, at your pace."}</p>
-                <button className="pill-btn" onClick={() => setTab("library")}>
-                  <Play size={15} fill="currentColor" /> {stats.answered ? "Continue" : "Practice now"}
+                <button className="pill-btn" onClick={() => (lastSession ? setActiveId(lastSession.id) : setTab("library"))}>
+                  <Play size={15} fill="currentColor" /> {lastSession ? "Continue" : "Practice now"}
                 </button>
               </div>
             </section>
@@ -204,14 +224,6 @@ export default function App() {
               ))}
             </div>
 
-            {continueSessions.length > 0 && (
-              <>
-                <h3 className="section-title rise" style={stagger(5)}>Continue</h3>
-                <div className="grouped glass rise" style={stagger(6)}>
-                  {continueSessions.map((s) => <SessionRow key={s.id} s={s} onOpen={() => setActiveId(s.id)} />)}
-                </div>
-              </>
-            )}
 
             <h3 className="section-title rise" style={stagger(7)}>Featured sources</h3>
             <div className="featured-scroll rise" style={stagger(8)}>
