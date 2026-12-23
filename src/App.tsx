@@ -399,11 +399,11 @@ export default function App() {
                 </div>
               <div className="row static">
                 <span className="row-icon" style={{ background: "linear-gradient(135deg,#0b3d91,#2b7de0)" }}><GraduationCap size={18} /></span>
-                <span className="row-main"><strong>PICU MCQ Bank</strong><small>For education and exam preparation only — not medical advice.</small></span>
+                <span className="row-main"><strong>Sanad PICU</strong><small>For education and exam preparation only — not medical advice.</small></span>
               </div>
               <button className="row" onClick={() => setInstallOpen(true)}>
                 <span className="row-icon" style={{ background: "linear-gradient(135deg,#071633,#c9a227)" }}><Smartphone size={18} /></span>
-                <span className="row-main"><strong>Install the app</strong><small>Add PICU MCQ Bank to your Home Screen.</small></span>
+                <span className="row-main"><strong>Install the app</strong><small>Add Sanad PICU to your Home Screen.</small></span>
                 <ChevronRight size={17} className="chev" />
               </button>
               <div className="row static">
@@ -723,8 +723,8 @@ function InstallSheet({ close }: { close: () => void }) {
     <div className={`sheet-backdrop ${closing ? "closing" : ""}`} onClick={dismiss}>
       <div className="sheet install-sheet" onClick={(e) => e.stopPropagation()}>
         <div className="grabber" />
-        <img className="install-icon" src="./icons/icon-192.png" alt="PICU MCQ Bank icon" />
-        <h2>Install PICU MCQ Bank</h2>
+        <img className="install-icon" src="./icons/icon-192.png" alt="Sanad PICU icon" />
+        <h2>Install Sanad PICU</h2>
         <p className="subtitle install-sub">Keep it on your Home Screen — one tap, full-screen, works offline.</p>
         <div className="install-steps">
           {steps.map((st, i) => (
