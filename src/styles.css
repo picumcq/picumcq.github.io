@@ -354,7 +354,7 @@ a{color:var(--blue);text-decoration:none}
   .tabbar{left:20px;right:auto;top:20px;bottom:20px;transform:none;width:208px;
     display:flex;flex-direction:column;justify-content:flex-start;gap:6px;
     padding:26px 14px 20px;border-radius:34px}
-  .tabbar::before{content:"Sanad PICU";font-size:21px;font-weight:800;letter-spacing:-.025em;
+  .tabbar::before{content:"PICU MCQ";font-size:21px;font-weight:800;letter-spacing:-.025em;
     padding:2px 16px 4px;color:var(--text)}
   .tabbar::after{content:"Offline · progress stays on this device";margin-top:auto;
     padding:14px 16px 2px;font-size:12.5px;line-height:1.5;color:var(--secondary);
