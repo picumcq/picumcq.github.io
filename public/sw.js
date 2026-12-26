@@ -1,4 +1,4 @@
-const CACHE = "picu-mcq-v120";
+const CACHE = "picu-mcq-v121";
 const APP_SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
