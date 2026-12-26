@@ -15769,8 +15769,13 @@
  {
   "id": 599,
   "title": "PICU Final 2026 Q52",
-  "scenario": "PICU Final 2026 — Question 52",
-  "choices": {},
+  "scenario": "A ten-month old with hyperparathyroidism is admitted to PICU with hypercalcemia. What is the optimal modality of treatment?",
+  "choices": {
+   "A": "Isotonic saline hydration with diuresis",
+   "B": "Glucorticoids",
+   "C": "Indomethacin",
+   "D": "Aspirin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Isotonic saline hydration with diuresis",
   "explanation": "Exam answer: A. Isotonic saline hydration with diuresis",
@@ -15778,7 +15783,7 @@
    "PREP ICU 2024, PDF p. 145."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2026",
   "category": "PICU Final 2026",
   "visuals": {
@@ -63772,8 +63777,13 @@
  {
   "id": 2205,
   "title": "Master 2017–2026 Q751",
-  "scenario": "Question text missing in the recall (Final 2026 · Q52).",
-  "choices": {},
+  "scenario": "A ten-month old with hyperparathyroidism is admitted to PICU with hypercalcemia. What is the optimal modality of treatment?",
+  "choices": {
+   "A": "Isotonic saline hydration with diuresis",
+   "B": "Glucorticoids",
+   "C": "Indomethacin",
+   "D": "Aspirin"
+  },
   "correctAnswer": "A",
   "correctAnswerText": "Isotonic saline hydration with diuresis",
   "explanation": "Exam answer: A. Isotonic saline hydration with diuresis\n\nKey point: Restore intravascular volume with isotonic saline first; loop diuretics are not routine unless needed for fluid overload.",
@@ -63781,7 +63791,7 @@
    "PREP ICU 2024, PDF p. 145."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
