@@ -61,15 +61,20 @@
   "id": 3,
   "title": "PICU Final 2025 Q3",
   "scenario": "SLE with high Mg",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "calcium chloride",
-  "explanation": "Exam answer: calcium chloride",
+  "choices": {
+   "A": "Calcium chloride",
+   "B": "Calcium gluconate",
+   "C": "Insulin & glucose",
+   "D": "Sodium bicarbonate"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Calcium chloride",
+  "explanation": "Exam answer: A. Calcium chloride",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 777.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3316."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -261,15 +266,20 @@
   "id": 10,
   "title": "PICU Final 2025 Q10",
   "scenario": "BT on 100% oxygen with low cardiac output this will lead to",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "decreased oxygen delivery",
-  "explanation": "Exam answer: decreased oxygen delivery",
+  "choices": {
+   "A": "Decreased oxygen delivery",
+   "B": "Increased oxygen delivery",
+   "C": "Increased systemic oxygenation",
+   "D": "Decreased pulmonary blood flow"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Decreased oxygen delivery",
+  "explanation": "Exam answer: A. Decreased oxygen delivery",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Pediatric Cardiac Handbook, PDF page 26."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -286,15 +296,20 @@
   "id": 11,
   "title": "PICU Final 2025 Q11",
   "scenario": "BT shunt sick with hemodynamics instability",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "heparin bolus",
-  "explanation": "Exam answer: heparin bolus\n\nGive IV unfractionated heparin if bleeding risk permits and urgently activate the shunt-obstruction pathway",
+  "choices": {
+   "A": "Heparin bolus",
+   "B": "Fluid bolus",
+   "C": "Start epinephrine infusion",
+   "D": "Emergency sternotomy"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Heparin bolus",
+  "explanation": "Exam answer: A. Heparin bolus\n\nGive IV unfractionated heparin if bleeding risk permits and urgently activate the shunt-obstruction pathway",
   "references": [
    "Pediatric Cardiac Handbook, PDF page 18.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2431."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -311,15 +326,20 @@
   "id": 12,
   "title": "PICU Final 2025 Q12",
   "scenario": "Glen",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "20 ml/kg bolus fluids",
+   "B": "5 ml/kg bolus fluids",
+   "C": "IV furosemide",
+   "D": "Start inotropes without fluids"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "20 ml/kg bolus fluids",
-  "explanation": "Exam answer: 20 ml/kg bolus fluids",
+  "explanation": "Exam answer: A. 20 ml/kg bolus fluids",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 504.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 339."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -336,15 +356,20 @@
   "id": 13,
   "title": "PICU Final 2025 Q13",
   "scenario": "GI case received laxative for endoscopy (high mg)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "give calcium chloride",
-  "explanation": "Exam answer: give calcium chloride",
+  "choices": {
+   "A": "Calcium chloride",
+   "B": "Calcium gluconate",
+   "C": "Hemodialysis",
+   "D": "Insulin & glucose"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Calcium chloride",
+  "explanation": "Exam answer: A. Calcium chloride",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 777.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3316."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -361,15 +386,20 @@
   "id": 14,
   "title": "PICU Final 2025 Q14",
   "scenario": "ESRD with arrhythmia (?sine wave) first to do",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "calcium gluconate",
-  "explanation": "Exam answer: calcium gluconate",
+  "choices": {
+   "A": "Calcium gluconate",
+   "B": "Insulin & glucose",
+   "C": "Sodium bicarbonate",
+   "D": "Dialysis"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Calcium gluconate",
+  "explanation": "Exam answer: A. Calcium gluconate",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3281.; The Harriet Lane Handbook, 2026, PDF page 431.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -545,15 +575,20 @@
   "id": 20,
   "title": "PICU Final 2025 Q20",
   "scenario": "Cardiomyopathy on inotropes and PVV > improved, inotropes stopped, crashed after 2 hours of extubation",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "diastolic dysfunction",
-  "explanation": "Exam answer: diastolic dysfunction",
+  "choices": {
+   "A": "Diastolic dysfunction",
+   "B": "Systolic dysfunction",
+   "C": "Valvular regurgitation",
+   "D": "Pericardial tamponade"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Diastolic dysfunction",
+  "explanation": "Exam answer: A. Diastolic dysfunction",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2270.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 337."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -597,16 +632,21 @@
  {
   "id": 22,
   "title": "PICU Final 2025 Q22",
-  "scenario": "Chediak higashi",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "inclusion body",
-  "explanation": "Exam answer: inclusion body",
+  "scenario": "Chediak higashi — characteristic finding?",
+  "choices": {
+   "A": "Inclusion bodies (giant granules) in leukocytes",
+   "B": "Auer rods",
+   "C": "Döhle bodies",
+   "D": "Toxic granulation"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Inclusion bodies (giant granules) in leukocytes",
+  "explanation": "Exam answer: A. Inclusion bodies (giant granules) in leukocytes",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2599.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 898."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -622,16 +662,21 @@
  {
   "id": 23,
   "title": "PICU Final 2025 Q23",
-  "scenario": "2 questions about Organophosphorus toxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "one atropine and the other give second dose of atropine",
-  "explanation": "Exam answer: one atropine and the other give second dose of atropine",
+  "scenario": "Organophosphorus toxicity — first-line treatment?",
+  "choices": {
+   "A": "Atropine",
+   "B": "Pralidoxime",
+   "C": "Lidocaine",
+   "D": "Neostigmine"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Atropine",
+  "explanation": "Exam answer: A. Atropine",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2506.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1011.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -732,15 +777,20 @@
   "id": 28,
   "title": "PICU Final 2025 Q28",
   "scenario": "Salicylates toxicity, what to monitor to guide the intervention",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "blood gas",
-  "explanation": "Exam answer: blood gas\n\nSerial blood gases together with salicylate concentration, electrolytes, glucose, renal function and clinical status",
+  "choices": {
+   "A": "Blood gas",
+   "B": "Serum salicylate level alone",
+   "C": "Urine output",
+   "D": "Liver enzymes"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Blood gas",
+  "explanation": "Exam answer: A. Blood gas\n\nSerial blood gases together with salicylate concentration, electrolytes, glucose, renal function and clinical status",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1016.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2228."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -842,16 +892,21 @@
  {
   "id": 32,
   "title": "PICU Final 2025 Q32",
-  "scenario": "Calculation of GIR",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Formula question",
-  "explanation": "Exam answer: Formula question",
+  "scenario": "Calculation of GIR (glucose infusion rate) — which formula is correct?",
+  "choices": {
+   "A": "GIR = (rate mL/h × dextrose % × 10) ÷ (weight kg × 60)",
+   "B": "GIR = (rate mL/h × dextrose %) ÷ weight kg",
+   "C": "GIR = (weight kg × rate mL/h) ÷ dextrose %",
+   "D": "GIR = (rate mL/h × 60) ÷ (weight kg × dextrose %)"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "GIR = (rate mL/h × dextrose % × 10) ÷ (weight kg × 60)",
+  "explanation": "Exam answer: A. GIR = (rate mL/h × dextrose % × 10) ÷ (weight kg × 60)",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 966.; The Harriet Lane Handbook, 2026, PDF page 693."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -867,16 +922,21 @@
  {
   "id": 33,
   "title": "PICU Final 2025 Q33",
-  "scenario": "Calculation of CO2",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Oxygen content formula",
-  "explanation": "Exam answer: Oxygen content formula",
+  "scenario": "Calculation of arterial oxygen content (CaO2) — which formula is correct?",
+  "choices": {
+   "A": "CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)",
+   "B": "CaO2 = (1.34 × Hb × PaO2) + (0.003 × SaO2)",
+   "C": "CaO2 = (Hb × SaO2) ÷ PaO2",
+   "D": "CaO2 = (0.003 × Hb) + (1.34 × PaO2)"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)",
+  "explanation": "Exam answer: A. CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 327.; ELSO Red Book, 6th ed., PDF page 123."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1406,15 +1466,20 @@
   "id": 52,
   "title": "PICU Final 2025 Q52",
   "scenario": "Another case received 100 ml/kg fluids then got respiratory failure, reason",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "pulmonary edema",
-  "explanation": "Exam answer: pulmonary edema",
+  "choices": {
+   "A": "Pulmonary edema",
+   "B": "ARDS",
+   "C": "Pneumonia",
+   "D": "Pleural effusion"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Pulmonary edema",
+  "explanation": "Exam answer: A. Pulmonary edema",
   "references": [
    "ELSO Red Book, 6th ed., PDF page 242.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 475."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1489,16 +1554,21 @@
  {
   "id": 55,
   "title": "PICU Final 2025 Q55",
-  "scenario": "Flow wave showing missed inspiratory effort due autopeep",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Flow wave showing missed inspiratory effort — what is the cause?",
+  "choices": {
+   "A": "Auto-PEEP",
+   "B": "Double triggering",
+   "C": "Flow starvation",
+   "D": "Premature cycling"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Auto-PEEP",
-  "explanation": "Exam answer: Auto-PEEP",
+  "explanation": "Exam answer: A. Auto-PEEP",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 696.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 222."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1515,15 +1585,20 @@
   "id": 56,
   "title": "PICU Final 2025 Q56",
   "scenario": "ARDS intubated with Flow chart with short iT",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "increase inspiratory time",
-  "explanation": "Exam answer: increase inspiratory time\n\nIncrease inspiratory time cautiously if the waveform demonstrates premature cycling, while preserving adequate expiration and lung-protective pressures",
+  "choices": {
+   "A": "Increase inspiratory time",
+   "B": "Decrease inspiratory time",
+   "C": "Increase PEEP",
+   "D": "Decrease tidal volume"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Increase inspiratory time",
+  "explanation": "Exam answer: A. Increase inspiratory time\n\nIncrease inspiratory time cautiously if the waveform demonstrates premature cycling, while preserving adequate expiration and lung-protective pressures",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 237.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 912.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -1746,16 +1821,21 @@
  {
   "id": 64,
   "title": "PICU Final 2025 Q64",
-  "scenario": "TSS general",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "prognosis differs according to causative organism",
-  "explanation": "Exam answer: prognosis differs according to causative organism",
+  "scenario": "Toxic shock syndrome (TSS) — which statement is correct?",
+  "choices": {
+   "A": "Prognosis differs according to causative organism",
+   "B": "Prognosis is the same for all causative organisms",
+   "C": "It is caused only by Staphylococcus aureus",
+   "D": "It does not occur in children"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Prognosis differs according to causative organism",
+  "explanation": "Exam answer: A. Prognosis differs according to causative organism",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2853.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 524."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -2005,16 +2085,21 @@
  {
   "id": 73,
   "title": "PICU Final 2025 Q73",
-  "scenario": "Low Na, high K in shock + abnormal genitalia — IV hydrocortisone",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Low Na, high K in shock + abnormal genitalia — treatment?",
+  "choices": {
+   "A": "IV hydrocortisone",
+   "B": "IV insulin & glucose",
+   "C": "Oral hydrocortisone",
+   "D": "IV fludrocortisone"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "IV hydrocortisone",
-  "explanation": "Exam answer: IV hydrocortisone",
+  "explanation": "Exam answer: A. IV hydrocortisone",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3214.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 945."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2025",
   "category": "PICU Final 2025",
   "visuals": {
@@ -38794,16 +38879,21 @@
  {
   "id": 1493,
   "title": "Master 2017–2026 Q39",
-  "scenario": "scenario : calculate arterial oxygen content Cao2",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "CaO₂ formula",
-  "explanation": "Exam answer: CaO₂ formula\n\nKey point: The first term is hemoglobin-bound oxygen and dominates at usual PaO₂. The second is dissolved oxygen.\n\nCalculation:\nHb 10, SaO₂ 0.9, PaO₂ 60\n1.34 × 10 × 0.9 = 12.06 + 0.18 ≈ 12.2 mL/dL",
+  "scenario": "Calculation of arterial oxygen content (CaO2) — which formula is correct?",
+  "choices": {
+   "A": "CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)",
+   "B": "CaO2 = (1.34 × Hb × PaO2) + (0.003 × SaO2)",
+   "C": "CaO2 = (Hb × SaO2) ÷ PaO2",
+   "D": "CaO2 = (0.003 × Hb) + (1.34 × PaO2)"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)",
+  "explanation": "Exam answer: A. CaO2 = (1.34 × Hb × SaO2) + (0.003 × PaO2)\n\nKey point: The first term is hemoglobin-bound oxygen and dominates at usual PaO₂. The second is dissolved oxygen.\n\nCalculation:\nHb 10, SaO₂ 0.9, PaO₂ 60\n1.34 × 10 × 0.9 = 12.06 + 0.18 ≈ 12.2 mL/dL",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 327.; ELSO Red Book, 6th ed., PDF page 123."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -58625,16 +58715,21 @@
  {
   "id": 2037,
   "title": "Master 2017–2026 Q583",
-  "scenario": "Calculation of GIR",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Formula question",
-  "explanation": "Exam answer: Formula question\n\nKey point: A D% solution contains D grams per 100 mL, which converts to the bedside GIR formula.\n\nCalculation:\nGIR (mg/kg/min) = dextrose % × rate (mL/h) / (6 × weight kg)\nExample: D10 at 12 mL/h in 4 kg → 10 × 12 / (6 × 4) = 5 mg/kg/min",
+  "scenario": "Calculation of GIR (glucose infusion rate) — which formula is correct?",
+  "choices": {
+   "A": "GIR = (rate mL/h × dextrose % × 10) ÷ (weight kg × 60)",
+   "B": "GIR = (rate mL/h × dextrose %) ÷ weight kg",
+   "C": "GIR = (weight kg × rate mL/h) ÷ dextrose %",
+   "D": "GIR = (rate mL/h × 60) ÷ (weight kg × dextrose %)"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "GIR = (rate mL/h × dextrose % × 10) ÷ (weight kg × 60)",
+  "explanation": "Exam answer: A. GIR = (rate mL/h × dextrose % × 10) ÷ (weight kg × 60)\n\nKey point: A D% solution contains D grams per 100 mL, which converts to the bedside GIR formula.\n\nCalculation:\nGIR (mg/kg/min) = dextrose % × rate (mL/h) / (6 × weight kg)\nExample: D10 at 12 mL/h in 4 kg → 10 × 12 / (6 × 4) = 5 mg/kg/min",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 966.; The Harriet Lane Handbook, 2026, PDF page 693."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60003,15 +60098,20 @@
   "id": 2079,
   "title": "Master 2017–2026 Q625",
   "scenario": "SLE with high Mg",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "calcium chloride",
-  "explanation": "Exam answer: calcium chloride\n\nKey point: Calcium temporarily antagonizes membrane effects of magnesium but does not remove magnesium.",
+  "choices": {
+   "A": "Calcium chloride",
+   "B": "Calcium gluconate",
+   "C": "Insulin & glucose",
+   "D": "Sodium bicarbonate"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Calcium chloride",
+  "explanation": "Exam answer: A. Calcium chloride\n\nKey point: Calcium temporarily antagonizes membrane effects of magnesium but does not remove magnesium.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 777.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3316."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60098,15 +60198,20 @@
   "id": 2083,
   "title": "Master 2017–2026 Q629",
   "scenario": "BT on 100% oxygen with low cardiac output this will lead to",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "decreased oxygen delivery",
-  "explanation": "Exam answer: decreased oxygen delivery\n\nKey point: In parallel circulation, oxygen, alkalosis and low PVR may increase Qp:Qs at the expense of Qs.",
+  "choices": {
+   "A": "Decreased oxygen delivery",
+   "B": "Increased oxygen delivery",
+   "C": "Increased systemic oxygenation",
+   "D": "Decreased pulmonary blood flow"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Decreased oxygen delivery",
+  "explanation": "Exam answer: A. Decreased oxygen delivery\n\nKey point: In parallel circulation, oxygen, alkalosis and low PVR may increase Qp:Qs at the expense of Qs.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 600.; Pediatric Cardiac Handbook, PDF page 26."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60126,15 +60231,20 @@
   "id": 2084,
   "title": "Master 2017–2026 Q630",
   "scenario": "BT shunt sick with hemodynamics instability",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "heparin bolus",
-  "explanation": "Exam answer: heparin bolus\n\nGive IV unfractionated heparin if bleeding risk permits and urgently activate the shunt-obstruction pathway\n\nKey point: Acute shunt obstruction is a time-critical cause of hypoxemia and low pulmonary blood flow.",
+  "choices": {
+   "A": "Heparin bolus",
+   "B": "Fluid bolus",
+   "C": "Start epinephrine infusion",
+   "D": "Emergency sternotomy"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Heparin bolus",
+  "explanation": "Exam answer: A. Heparin bolus\n\nGive IV unfractionated heparin if bleeding risk permits and urgently activate the shunt-obstruction pathway\n\nKey point: Acute shunt obstruction is a time-critical cause of hypoxemia and low pulmonary blood flow.",
   "references": [
    "Pediatric Cardiac Handbook, PDF page 18.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2431."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60154,15 +60264,20 @@
   "id": 2085,
   "title": "Master 2017–2026 Q631",
   "scenario": "Glen",
-  "choices": {},
-  "correctAnswer": null,
+  "choices": {
+   "A": "20 ml/kg bolus fluids",
+   "B": "5 ml/kg bolus fluids",
+   "C": "IV furosemide",
+   "D": "Start inotropes without fluids"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "20 ml/kg bolus fluids",
-  "explanation": "Exam answer: 20 ml/kg bolus fluids\n\nKey point: Glenn flow is preload dependent, but excessive volume raises venous pressure and worsens effusions and edema.",
+  "explanation": "Exam answer: A. 20 ml/kg bolus fluids\n\nKey point: Glenn flow is preload dependent, but excessive volume raises venous pressure and worsens effusions and edema.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 504.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 339."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60182,15 +60297,20 @@
   "id": 2086,
   "title": "Master 2017–2026 Q632",
   "scenario": "GI case received laxative for endoscopy (high mg)",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "give calcium chloride",
-  "explanation": "Exam answer: give calcium chloride\n\nKey point: Bowel preparations can cause severe hypermagnesemia, especially with renal dysfunction or impaired gut motility.",
+  "choices": {
+   "A": "Calcium chloride",
+   "B": "Calcium gluconate",
+   "C": "Hemodialysis",
+   "D": "Insulin & glucose"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Calcium chloride",
+  "explanation": "Exam answer: A. Calcium chloride\n\nKey point: Bowel preparations can cause severe hypermagnesemia, especially with renal dysfunction or impaired gut motility.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 777.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3316."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60210,15 +60330,20 @@
   "id": 2087,
   "title": "Master 2017–2026 Q633",
   "scenario": "ESRD with arrhythmia (?sine wave) first to do",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "calcium gluconate",
-  "explanation": "Exam answer: calcium gluconate\n\nKey point: ECG toxicity makes hyperkalemia an immediate membrane-stabilization emergency.",
+  "choices": {
+   "A": "Calcium gluconate",
+   "B": "Insulin & glucose",
+   "C": "Sodium bicarbonate",
+   "D": "Dialysis"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Calcium gluconate",
+  "explanation": "Exam answer: A. Calcium gluconate\n\nKey point: ECG toxicity makes hyperkalemia an immediate membrane-stabilization emergency.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3281.; The Harriet Lane Handbook, 2026, PDF page 431.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60308,15 +60433,20 @@
   "id": 2090,
   "title": "Master 2017–2026 Q636",
   "scenario": "Cardiomyopathy on inotropes and PVV > improved, inotropes stopped, crashed after 2 hours of extubation",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "diastolic dysfunction (other choices are incorrect)",
-  "explanation": "Exam answer: diastolic dysfunction (other choices are incorrect)\n\nKey point: Extubation is a cardiovascular stress test in ventricular dysfunction.",
+  "choices": {
+   "A": "Diastolic dysfunction",
+   "B": "Systolic dysfunction",
+   "C": "Valvular regurgitation",
+   "D": "Pericardial tamponade"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Diastolic dysfunction",
+  "explanation": "Exam answer: A. Diastolic dysfunction\n\nKey point: Extubation is a cardiovascular stress test in ventricular dysfunction.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2270.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 337."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60335,16 +60465,21 @@
  {
   "id": 2091,
   "title": "Master 2017–2026 Q637",
-  "scenario": "Chediak higashi",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "inclusion body",
-  "explanation": "Exam answer: inclusion body\n\nKey point: LYST dysfunction causes abnormal lysosomal trafficking, partial albinism, recurrent infection and risk of an accelerated HLH-like phase.",
+  "scenario": "Chediak higashi — characteristic finding?",
+  "choices": {
+   "A": "Inclusion bodies (giant granules) in leukocytes",
+   "B": "Auer rods",
+   "C": "Döhle bodies",
+   "D": "Toxic granulation"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Inclusion bodies (giant granules) in leukocytes",
+  "explanation": "Exam answer: A. Inclusion bodies (giant granules) in leukocytes\n\nKey point: LYST dysfunction causes abnormal lysosomal trafficking, partial albinism, recurrent infection and risk of an accelerated HLH-like phase.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2599.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 898."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60363,16 +60498,21 @@
  {
   "id": 2092,
   "title": "Master 2017–2026 Q638",
-  "scenario": "2 questions about Organophosphorus toxicity",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "one atropine and the other give second dose of atropine",
-  "explanation": "Exam answer: one atropine and the other give second dose of atropine\n\nKey point: Atropine reverses muscarinic effects but not nicotinic weakness.",
+  "scenario": "Organophosphorus toxicity — first-line treatment?",
+  "choices": {
+   "A": "Atropine",
+   "B": "Pralidoxime",
+   "C": "Lidocaine",
+   "D": "Neostigmine"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Atropine",
+  "explanation": "Exam answer: A. Atropine\n\nKey point: Atropine reverses muscarinic effects but not nicotinic weakness.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2506.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1011.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60455,15 +60595,20 @@
   "id": 2096,
   "title": "Master 2017–2026 Q642",
   "scenario": "Salicylates toxicity, what to monitor to guide the intervention",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "blood gas",
-  "explanation": "Exam answer: blood gas\n\nSerial blood gases together with salicylate concentration, electrolytes, glucose, renal function and clinical status\n\nKey point: Severity correlates with acid-base status and clinical toxicity, not a single salicylate level.",
+  "choices": {
+   "A": "Blood gas",
+   "B": "Serum salicylate level alone",
+   "C": "Urine output",
+   "D": "Liver enzymes"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Blood gas",
+  "explanation": "Exam answer: A. Blood gas\n\nSerial blood gases together with salicylate concentration, electrolytes, glucose, renal function and clinical status\n\nKey point: Severity correlates with acid-base status and clinical toxicity, not a single salicylate level.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 1016.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 2228."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60827,15 +60972,20 @@
   "id": 2109,
   "title": "Master 2017–2026 Q655",
   "scenario": "Another case received 100 ml/kg fluids then got respiratory failure, reason",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "pulmonary edema",
-  "explanation": "Exam answer: pulmonary edema\n\nKey point: Large-volume resuscitation can increase hydrostatic lung edema and cumulative fluid balance, especially with myocardial dysfunction or capillary leak.",
+  "choices": {
+   "A": "Pulmonary edema",
+   "B": "ARDS",
+   "C": "Pneumonia",
+   "D": "Pleural effusion"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Pulmonary edema",
+  "explanation": "Exam answer: A. Pulmonary edema\n\nKey point: Large-volume resuscitation can increase hydrostatic lung edema and cumulative fluid balance, especially with myocardial dysfunction or capillary leak.",
   "references": [
    "ELSO Red Book, 6th ed., PDF page 242.; Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 475."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60887,16 +61037,21 @@
  {
   "id": 2111,
   "title": "Master 2017–2026 Q657",
-  "scenario": "Flow wave showing missed inspiratory effort due autopeep",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Flow wave showing missed inspiratory effort — what is the cause?",
+  "choices": {
+   "A": "Auto-PEEP",
+   "B": "Double triggering",
+   "C": "Flow starvation",
+   "D": "Premature cycling"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "Auto-PEEP",
-  "explanation": "Exam answer: Auto-PEEP\n\nKey point: The patient must overcome intrinsic PEEP before the ventilator senses an inspiratory effort.",
+  "explanation": "Exam answer: A. Auto-PEEP\n\nKey point: The patient must overcome intrinsic PEEP before the ventilator senses an inspiratory effort.",
   "references": [
    "Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 696.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 222."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60917,15 +61072,20 @@
   "id": 2112,
   "title": "Master 2017–2026 Q658",
   "scenario": "ARDS intubated with Flow chart with short iT",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "increase inspiratory time",
-  "explanation": "Exam answer: increase inspiratory time\n\nIncrease inspiratory time cautiously if the waveform demonstrates premature cycling, while preserving adequate expiration and lung-protective pressures\n\nKey point: Inspiratory time affects mean airway pressure, tidal delivery and synchrony.",
+  "choices": {
+   "A": "Increase inspiratory time",
+   "B": "Decrease inspiratory time",
+   "C": "Increase PEEP",
+   "D": "Decrease tidal volume"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Increase inspiratory time",
+  "explanation": "Exam answer: A. Increase inspiratory time\n\nIncrease inspiratory time cautiously if the waveform demonstrates premature cycling, while preserving adequate expiration and lung-protective pressures\n\nKey point: Inspiratory time affects mean airway pressure, tidal delivery and synchrony.",
   "references": [
    "Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 237.; Fuhrman & Zimmerman’s Pediatric Critical Care, 6th ed., PDF page 912.; Current guidance: See the independently verified guideline directory at the end of this document; local protocols and patient context remain decisive."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -60944,16 +61104,21 @@
  {
   "id": 2113,
   "title": "Master 2017–2026 Q659",
-  "scenario": "TSS general",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "prognosis differs according to causative organism",
-  "explanation": "Exam answer: prognosis differs according to causative organism\n\nKey point: Both syndromes cause toxin-mediated shock and multiorgan failure, but epidemiology and source differ.",
+  "scenario": "Toxic shock syndrome (TSS) — which statement is correct?",
+  "choices": {
+   "A": "Prognosis differs according to causative organism",
+   "B": "Prognosis is the same for all causative organisms",
+   "C": "It is caused only by Staphylococcus aureus",
+   "D": "It does not occur in children"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Prognosis differs according to causative organism",
+  "explanation": "Exam answer: A. Prognosis differs according to causative organism\n\nKey point: Both syndromes cause toxin-mediated shock and multiorgan failure, but epidemiology and source differ.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 2853.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 524."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
@@ -61005,16 +61170,21 @@
  {
   "id": 2115,
   "title": "Master 2017–2026 Q661",
-  "scenario": "Low Na, high K in shock + abnormal genitalia — IV hydrocortisone",
-  "choices": {},
-  "correctAnswer": null,
+  "scenario": "Low Na, high K in shock + abnormal genitalia — treatment?",
+  "choices": {
+   "A": "IV hydrocortisone",
+   "B": "IV insulin & glucose",
+   "C": "Oral hydrocortisone",
+   "D": "IV fludrocortisone"
+  },
+  "correctAnswer": "A",
   "correctAnswerText": "IV hydrocortisone",
-  "explanation": "Exam answer: IV hydrocortisone\n\nKey point: Salt-wasting 21-hydroxylase deficiency causes cortisol and aldosterone deficiency with life-threatening volume depletion and hyperkalemia.",
+  "explanation": "Exam answer: A. IV hydrocortisone\n\nKey point: Salt-wasting 21-hydroxylase deficiency causes cortisol and aldosterone deficiency with life-threatening volume depletion and hyperkalemia.",
   "references": [
    "Rogers’ Textbook of Pediatric Intensive Care, 5th ed., PDF page 3214.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 945."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "Master 2017–2026",
   "category": "Master 2017–2026",
   "visuals": {
