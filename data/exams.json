@@ -11820,16 +11820,18 @@
  {
   "id": 423,
   "title": "PICU Final 2024 Q115",
-  "scenario": "action of Precedex (dexmedetomidine) : central 2 agonist",
-  "choices": {},
-  "correctAnswer": null,
-  "correctAnswerText": "Central alpha-2 agonist.",
+  "scenario": "action of Precedex (dexmedetomidine) :",
+  "choices": {
+   "A": "Central alpha-2 agonist"
+  },
+  "correctAnswer": "A",
+  "correctAnswerText": "Central alpha-2 agonist",
   "explanation": "Exam answer: Central alpha-2 agonist.",
   "references": [
    "Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 2603.; Comprehensive Critical Care Pediatrics, 3rd ed. (SCCM), 2025, PDF page 1304."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -59414,7 +59416,7 @@
   "title": "Master 2017–2026 Q611",
   "scenario": "action of Precedex (dexmedetomidine) :",
   "choices": {
-   "A": "central 2 agonist"
+   "A": "Central alpha-2 agonist"
   },
   "correctAnswer": "A",
   "correctAnswerText": "Central alpha-2 agonist",
