@@ -11785,8 +11785,13 @@
  {
   "id": 422,
   "title": "PICU Final 2024 Q114",
-  "scenario": "patient with JET you want to sedate what is the best sedation ? Precedex (dexmedetomidine)",
-  "choices": {},
+  "scenario": "patient with JET you want to sedate what is the best sedation ?",
+  "choices": {
+   "A": "Propofol",
+   "B": "Midazolam",
+   "C": "Cis-atracurium",
+   "D": "Dexmedetomidine"
+  },
   "correctAnswer": "D",
   "correctAnswerText": "Dexmedetomidine",
   "explanation": "Exam answer: D. Dexmedetomidine",
@@ -11794,7 +11799,7 @@
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 531."
   ],
   "sourceNotes": [],
-  "answerOnly": true,
+  "answerOnly": false,
   "source": "PICU Final 2024",
   "category": "PICU Final 2024",
   "visuals": {
@@ -59371,11 +59376,14 @@
   "title": "Master 2017–2026 Q610",
   "scenario": "patient with JET you want to sedate what is the best sedation ?",
   "choices": {
-   "A": "Precedex (dexmedetomidine)"
+   "A": "Propofol",
+   "B": "Midazolam",
+   "C": "Cis-atracurium",
+   "D": "Dexmedetomidine"
   },
-  "correctAnswer": "A",
+  "correctAnswer": "D",
   "correctAnswerText": "Dexmedetomidine",
-  "explanation": "Exam answer: A. Dexmedetomidine\n\nKey point: Postoperative arrhythmias are often driven by temperature, catecholamines, electrolytes and conduction injury.",
+  "explanation": "Exam answer: D. Dexmedetomidine\n\nKey point: Dexmedetomidine is the best sedative in JET — it reduces central sympathetic outflow and the catecholamine drive that triggers postoperative JET, and it sedates without respiratory depression. Cis-atracurium is a muscle relaxant, not a sedative.",
   "references": [
    "Rogers Textbook of Pediatric Intensive Care, 5th ed., PDF page 2348.; Fuhrman & Zimmerman Pediatric Critical Care, 6th ed., PDF page 531."
   ],
