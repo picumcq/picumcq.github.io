@@ -20,7 +20,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 4; answer slide 5.",
       "Course notes, PDF p. 2"
     ]
   },
@@ -41,7 +40,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 6; answer slide 7.",
       "Course notes, PDF p. 3"
     ]
   },
@@ -62,7 +60,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 8; answer slide 9.",
       "Course notes, PDF p. 5–7"
     ]
   },
@@ -83,7 +80,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 10; answer slide 11.",
       "Course notes, PDF p. 7–8"
     ]
   },
@@ -104,7 +100,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 12; answer slide 13.",
       "Course notes, PDF p. 8–9"
     ]
   },
@@ -125,7 +120,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 14; answer slide 15.",
       "Course notes, PDF p. 10–11"
     ]
   },
@@ -146,7 +140,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 16; answer slide 17.",
       "Course notes, PDF p. 11–12"
     ]
   },
@@ -167,7 +160,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 18; answer slide 19.",
       "Course notes, PDF p. 13–14"
     ]
   },
@@ -188,7 +180,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 20; answer slide 21.",
       "Course notes, PDF p. 15"
     ],
     "visuals": {
@@ -218,7 +209,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Contractility & Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 22; answer slide 23.",
       "Course notes, PDF p. 19"
     ]
   },
@@ -239,7 +229,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 25; answer slide 26.",
       "Course notes, PDF p. 24"
     ],
     "visuals": {
@@ -269,7 +258,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 27; answer slide 28.",
       "Course notes, PDF p. 25"
     ]
   },
@@ -290,7 +278,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 29; answer slide 30.",
       "Course notes, PDF p. 28–29"
     ],
     "visuals": {
@@ -320,7 +307,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 31; answer slide 32.",
       "Course notes, PDF p. 35–36"
     ],
     "visuals": {
@@ -350,7 +336,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 33; answer slide 34.",
       "Course notes, PDF p. 36, 40"
     ]
   },
@@ -371,7 +356,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 35; answer slide 36.",
       "Course notes, PDF p. 41"
     ],
     "visuals": {
@@ -401,7 +385,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 37; answer slide 38.",
       "Course notes, PDF p. 43"
     ]
   },
@@ -422,7 +405,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 39; answer slide 40.",
       "Course notes, PDF p. 44–45"
     ]
   },
@@ -443,7 +425,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 41; answer slide 42.",
       "Course notes, PDF p. 46–47"
     ]
   },
@@ -464,7 +445,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Electrophysiology & Blood Flow",
     "references": [
-      "Supplied PowerPoint: question slide 43; answer slide 44.",
       "Course notes, PDF p. 48–49"
     ]
   },
@@ -485,7 +465,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Congenital Heart Disease",
     "references": [
-      "Supplied PowerPoint: question slide 46; answer slide 47.",
       "Course notes, PDF p. 55–56"
     ],
     "visuals": {
@@ -515,7 +494,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Congenital Heart Disease",
     "references": [
-      "Supplied PowerPoint: question slide 48; answer slide 49.",
       "Course notes, PDF p. 62"
     ],
     "visuals": {
@@ -545,7 +523,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Congenital Heart Disease",
     "references": [
-      "Supplied PowerPoint: question slide 50; answer slide 51.",
       "Course notes, PDF p. 63–64"
     ]
   },
@@ -566,7 +543,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Congenital Heart Disease",
     "references": [
-      "Supplied PowerPoint: question slide 52; answer slide 53.",
       "Course notes, PDF p. 66–68"
     ]
   },
@@ -587,7 +563,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Congenital Heart Disease",
     "references": [
-      "Supplied PowerPoint: question slide 54; answer slide 55.",
       "Course notes, PDF p. 69"
     ]
   },
@@ -608,7 +583,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Congenital Heart Disease",
     "references": [
-      "Supplied PowerPoint: question slide 56; answer slide 57.",
       "Course notes, PDF p. 71–72"
     ]
   },
@@ -629,7 +603,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 59; answer slide 60.",
       "Course notes, PDF p. 75–77"
     ]
   },
@@ -650,7 +623,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 61; answer slide 62.",
       "Course notes, PDF p. 78"
     ]
   },
@@ -671,7 +643,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 63; answer slide 64.",
       "Course notes, PDF p. 80"
     ]
   },
@@ -692,7 +663,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 65; answer slide 66.",
       "Course notes, PDF p. 81"
     ],
     "visuals": {
@@ -722,7 +692,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 67; answer slide 68.",
       "Course notes, PDF p. 83"
     ]
   },
@@ -743,7 +712,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 69; answer slide 70.",
       "Course notes, PDF p. 84"
     ]
   },
@@ -764,7 +732,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 71; answer slide 72.",
       "Course notes, PDF p. 88"
     ]
   },
@@ -785,7 +752,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Cardiovascular: Medical Illnesses",
     "references": [
-      "Supplied PowerPoint: question slide 73; answer slide 74.",
       "Course notes, PDF p. 89–90"
     ],
     "visuals": {
@@ -815,7 +781,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 76; answer slide 77.",
       "Course notes, PDF p. 93–96"
     ]
   },
@@ -836,7 +801,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 78; answer slide 79.",
       "Course notes, PDF p. 95–96"
     ]
   },
@@ -856,7 +820,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 80; answer slide 81.",
       "Course notes, PDF p. 95–96"
     ],
     "visuals": {
@@ -891,7 +854,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 82; answer slide 83.",
       "Course notes, PDF p. 96"
     ]
   },
@@ -912,7 +874,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 84; answer slide 85.",
       "Answer key, PDF p. 116"
     ]
   },
@@ -933,7 +894,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 86; answer slide 87.",
       "Course notes, PDF p. 99"
     ],
     "visuals": {
@@ -968,10 +928,9 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 88; answer slide 89.",
       "Answer key, PDF p. 117"
     ],
-    "displayScenario": "Shared case from source Q40: An 8-week-old infant (weight 4.8 kg) has history of stridor since birth with intermittent respiratory distress. He is brought to PICU for flexible bronchoscopy under sedation. You recommend that only light sedation be administered in order to visualize dynamic airway changes. Pre-sedation physical examination shows: T 98.6 °F, heart rate of 136 beats/min, respiratory rate of 42 breaths/min, blood pressure of 78/42 mmHg and oxygen saturation of 95% in ambient air. Static images from bronchoscopy findings are shown below. Bronchoscopic View What is the most likely diagnosis?\n\nSource Q41: The same patient presents two weeks later with increased respiratory distress associated with low-grade fever and nasal congestion. Physical examination at this time shows: T 101 ºF, heart rate of 165 beats/min, respiratory rate of 58 breaths/min, blood pressure of 85/48 mmHg and oxygen saturation of 86% while receiving 2 L/minute oxygen by nasal prongs. Breath sounds are symmetrical, but significant nasal flaring, stridor and faint expiratory wheezing with inspiratory rales are noted. Which intervention is likely to reduce the respiratory distress the most at this time?",
+    "displayScenario": "An 8-week-old infant (weight 4.8 kg) has history of stridor since birth with intermittent respiratory distress. He is brought to PICU for flexible bronchoscopy under sedation. You recommend that only light sedation be administered in order to visualize dynamic airway changes. Pre-sedation physical examination shows: T 98.6 °F, heart rate of 136 beats/min, respiratory rate of 42 breaths/min, blood pressure of 78/42 mmHg and oxygen saturation of 95% in ambient air. Static images from bronchoscopy findings are shown below.\n\nThe same patient presents two weeks later with increased respiratory distress associated with low-grade fever and nasal congestion. Physical examination at this time shows: T 101 ºF, heart rate of 165 beats/min, respiratory rate of 58 breaths/min, blood pressure of 85/48 mmHg and oxygen saturation of 86% while receiving 2 L/minute oxygen by nasal prongs. Breath sounds are symmetrical, but significant nasal flaring, stridor and faint expiratory wheezing with inspiratory rales are noted. Which intervention is likely to reduce the respiratory distress the most at this time?",
     "visuals": {
       "question": [
         {
@@ -1004,7 +963,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 90; answer slide 91.",
       "Course notes, PDF p. 100"
     ]
   },
@@ -1025,7 +983,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 92; answer slide 93.",
       "Not covered in the notes"
     ]
   },
@@ -1046,7 +1003,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 94; answer slide 95.",
       "Course notes, PDF p. 101"
     ]
   },
@@ -1067,7 +1023,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 96; answer slide 97.",
       "Course notes, PDF p. 103"
     ]
   },
@@ -1088,7 +1043,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 98; answer slide 99.",
       "Course notes, PDF p. 105, 113"
     ]
   },
@@ -1109,7 +1063,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 100; answer slide 101.",
       "Course notes, PDF p. 106"
     ],
     "visuals": {
@@ -1139,7 +1092,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 103; answer slide 104.",
       "Course notes, PDF p. 107–108"
     ],
     "visuals": {
@@ -1184,7 +1136,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 105; answer slide 106.",
       "Course notes, PDF p. 109–110"
     ],
     "visuals": {
@@ -1214,7 +1165,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 107; answer slide 108.",
       "Course notes, PDF p. 109–110"
     ],
     "visuals": {
@@ -1231,7 +1181,7 @@ export const passMachineQuestions: Question[] = [
         }
       ]
     },
-    "displayScenario": "Shared case from source Q49: A 15-month-old girl has a 1-month history of a “runny nose” and cough with increasing respiratory distress. Treatment with albuterol “has not worked.” She is now in obvious distress with retractions, prolonged expiratory phase and inspiratory/ expiratory wheezing. A chest radiograph is shown below. The next step in the evaluation of this patient should be?\n\nSource Q50: The most likely diagnosis is?"
+    "displayScenario": "A 15-month-old girl has a 1-month history of a “runny nose” and cough with increasing respiratory distress. Treatment with albuterol “has not worked.” She is now in obvious distress with retractions, prolonged expiratory phase and inspiratory/ expiratory wheezing. A chest radiograph is shown below.\n\nThe most likely diagnosis is?"
   },
   {
     "id": 5055,
@@ -1250,7 +1200,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 109; answer slide 110.",
       "Course notes, PDF p. 110"
     ],
     "visuals": {
@@ -1280,7 +1229,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 111; answer slide 112.",
       "Not covered in the notes"
     ]
   },
@@ -1301,7 +1249,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 113; answer slide 114.",
       "Answer key, PDF p. 122"
     ]
   },
@@ -1322,7 +1269,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 115; answer slide 116.",
       "Not covered in the notes"
     ]
   },
@@ -1343,7 +1289,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 117; answer slide 118.",
       "Course notes, PDF p. 112"
     ]
   },
@@ -1363,7 +1308,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 119; answer slide 120.",
       "Course notes, PDF p. 113"
     ],
     "displayScenario": "You are evaluating a chest radiograph of a 6 y.o. with perforated appendicitis who subsequently developed systemic inflammatory response syndrome (SIRS), followed by ARDS.\n\nArterial blood gases in this patient (on FiO2 0.7) will most likely show?"
@@ -1385,7 +1329,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 122; answer slide 123.",
       "Course notes, PDF p. 113–114"
     ],
     "visuals": {
@@ -1414,7 +1357,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 124; answer slide 125.",
       "Not covered in the notes"
     ]
   },
@@ -1434,7 +1376,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 126; answer slide 127.",
       "Not covered in the notes"
     ]
   },
@@ -1455,7 +1396,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 128; answer slide 129.",
       "Course notes, PDF p. 114"
     ],
     "visuals": {
@@ -1485,7 +1425,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 130; answer slide 131.",
       "Course notes, PDF p. 114"
     ],
     "visuals": {
@@ -1497,12 +1436,13 @@ export const passMachineQuestions: Question[] = [
         }
       ]
     },
-    "displayScenario": "Shared case from source Q60: A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago What would you do?\n\nSource Q61: Thoracentesis yields 320 mL of the fluid as shown in the photograph. The most appropriate initial therapy is?"
+    "displayScenario": "A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago\n\nThoracentesis yields 320 mL of the fluid as shown in the photograph. The most appropriate initial therapy is?"
   },
   {
     "id": 8062,
     "title": "American Physician Institute Q62",
     "scenario": "Analysis of the fluid is most likely to show which of the following? (WBC/diff · protein · triglycerides · cholesterol)",
+    "displayScenario": "A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago\n\nThoracentesis yields 320 mL of the fluid as shown in the photograph. The most appropriate initial therapy is?\n\nAnalysis of the fluid is most likely to show which of the following? (WBC/diff · protein · triglycerides · cholesterol)",
     "choices": {
       "A": "5 / 90% PMNs · 35 mg/dL · TG 115 · Chol 5",
       "B": "1567 / 90% lymph · 1153 mg/dL · TG 1236 · Chol 115",
@@ -1516,7 +1456,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Development of the Respiratory System",
     "references": [
-      "Supplied PowerPoint: question slide 132; answer slide 133.",
       "Answer key, PDF p. 124"
     ],
     "visuals": {
@@ -1546,7 +1485,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 135; answer slide 136.",
       "Not covered in the notes"
     ]
   },
@@ -1567,7 +1505,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 137; answer slide 138.",
       "Course notes, PDF p. 125"
     ],
     "visuals": {
@@ -1597,7 +1534,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 139; answer slide 140.",
       "Course notes, PDF p. 125–126"
     ],
     "visuals": {
@@ -1627,7 +1563,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 141; answer slide 142.",
       "Course notes, PDF p. 127"
     ],
     "visuals": {
@@ -1657,7 +1592,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 143; answer slide 144.",
       "Course notes, PDF p. 129"
     ],
     "visuals": {
@@ -1687,7 +1621,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 145; answer slide 146.",
       "Course notes, PDF p. 130"
     ]
   },
@@ -1708,7 +1641,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 147; answer slide 148.",
       "Course notes, PDF p. 132"
     ],
     "visuals": {
@@ -1738,7 +1670,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 149; answer slide 150.",
       "Course notes, PDF p. 132–133"
     ]
   },
@@ -1759,7 +1690,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Pulmonary Physiology",
     "references": [
-      "Supplied PowerPoint: question slide 151; answer slide 152.",
       "Course notes, PDF p. 133"
     ]
   },
@@ -1780,7 +1710,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 154; answer slide 155.",
       "Course notes, PDF p. 137–138"
     ]
   },
@@ -1801,7 +1730,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 156; answer slide 157.",
       "Course notes, PDF p. 137"
     ],
     "visuals": {
@@ -1836,7 +1764,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 158; answer slide 159.",
       "Course notes, PDF p. 137"
     ],
     "visuals": {
@@ -1870,7 +1797,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 160; answer slide 161.",
       "Course notes, PDF p. 139"
     ],
     "visuals": {
@@ -1899,7 +1825,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 162; answer slide 163.",
       "Course notes, PDF p. 139"
     ],
     "visuals": {
@@ -1929,7 +1854,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 164; answer slide 165.",
       "Course notes, PDF p. 139–141"
     ],
     "visuals": {
@@ -1964,7 +1888,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 166; answer slide 167.",
       "Course notes, PDF p. 141"
     ]
   },
@@ -1985,7 +1908,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 168; answer slide 169.",
       "Course notes, PDF p. 143"
     ],
     "visuals": {
@@ -2015,10 +1937,9 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 170; answer slide 171.",
       "Course notes, PDF p. 143"
     ],
-    "displayScenario": "Shared case from source Q79: The below ventilator waveforms show:\n\nSource Q80: Which of the following interventions is least likely to be helpful in this patient?",
+    "displayScenario": "The below ventilator waveforms show:\n\nWhich of the following interventions is least likely to be helpful in this patient?",
     "visuals": {
       "question": [
         {
@@ -2046,7 +1967,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 172; answer slide 173.",
       "Answer key, PDF p. 149"
     ],
     "visuals": {
@@ -2076,7 +1996,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 174; answer slide 175.",
       "Course notes, PDF p. 144"
     ],
     "visuals": {
@@ -2106,7 +2025,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 176; answer slide 177.",
       "Course notes, PDF p. 144"
     ],
     "visuals": {
@@ -2136,7 +2054,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 178; answer slide 179.",
       "Course notes, PDF p. 145"
     ]
   },
@@ -2157,7 +2074,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 180; answer slide 181.",
       "Course notes, PDF p. 145"
     ]
   },
@@ -2178,7 +2094,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 182; answer slide 183.",
       "Course notes, PDF p. 137–138"
     ]
   },
@@ -2199,7 +2114,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 184; answer slide 185.",
       "Course notes, PDF p. 139"
     ]
   },
@@ -2220,7 +2134,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 186; answer slide 187.",
       "Answer key, PDF p. 151"
     ],
     "visuals": {
@@ -2250,7 +2163,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 188; answer slide 189.",
       "Course notes, PDF p. 146"
     ],
     "visuals": {
@@ -2280,7 +2192,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 190; answer slide 191.",
       "Course notes, PDF p. 147"
     ],
     "visuals": {
@@ -2320,7 +2231,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanics of Breathing & Modes of Mechanical Ventilation",
     "references": [
-      "Supplied PowerPoint: question slide 192; answer slide 193.",
       "Answer key, PDF p. 153"
     ]
   },
@@ -2341,7 +2251,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 195; answer slide 196.",
       "Course notes, PDF p. 155"
     ]
   },
@@ -2362,7 +2271,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 197; answer slide 198.",
       "Course notes, PDF p. 156–158"
     ]
   },
@@ -2383,7 +2291,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 199; answer slide 200.",
       "Course notes, PDF p. 156–158"
     ],
     "visuals": {
@@ -2418,7 +2325,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 201; answer slide 202.",
       "Course notes, PDF p. 160–161"
     ]
   },
@@ -2439,7 +2345,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 203; answer slide 204.",
       "Answer key, PDF p. 167"
     ]
   },
@@ -2460,7 +2365,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 205; answer slide 206.",
       "Course notes, PDF p. 162"
     ],
     "visuals": {
@@ -2490,7 +2394,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 207; answer slide 208.",
       "Course notes, PDF p. 162"
     ],
     "visuals": {
@@ -2520,7 +2423,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 209; answer slide 210.",
       "Course notes, PDF p. 163"
     ]
   },
@@ -2541,7 +2443,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 211; answer slide 212.",
       "Course notes, PDF p. 163"
     ]
   },
@@ -2562,7 +2463,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 213; answer slide 214.",
       "Course notes, PDF p. 164"
     ]
   },
@@ -2583,7 +2483,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 215; answer slide 216.",
       "Answer key, PDF p. 168"
     ]
   },
@@ -2604,7 +2503,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Respiration: Mechanical Abnormalities of Pulmonary Function",
     "references": [
-      "Supplied PowerPoint: question slide 217; answer slide 218.",
       "Answer key, PDF p. 168"
     ],
     "sourceNotes": [
@@ -2628,7 +2526,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immunology",
     "references": [
-      "Supplied PowerPoint: question slide 220; answer slide 221.",
       "Course notes, PDF p. 170"
     ]
   },
@@ -2649,7 +2546,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immunology",
     "references": [
-      "Supplied PowerPoint: question slide 222; answer slide 223.",
       "Course notes, PDF p. 171–172"
     ]
   },
@@ -2670,7 +2566,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immunology",
     "references": [
-      "Supplied PowerPoint: question slide 224; answer slide 225.",
       "Course notes, PDF p. 173–174"
     ]
   },
@@ -2691,7 +2586,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immunology",
     "references": [
-      "Supplied PowerPoint: question slide 226; answer slide 227.",
       "Not covered in the notes"
     ]
   },
@@ -2712,7 +2606,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immunology",
     "references": [
-      "Supplied PowerPoint: question slide 228; answer slide 229.",
       "Course notes, PDF p. 177"
     ]
   },
@@ -2733,7 +2626,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immunology",
     "references": [
-      "Supplied PowerPoint: question slide 230; answer slide 231.",
       "Course notes, PDF p. 177"
     ]
   },
@@ -2754,7 +2646,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immune Dysfunction",
     "references": [
-      "Supplied PowerPoint: question slide 233; answer slide 234.",
       "Course notes, PDF p. 181–182"
     ]
   },
@@ -2775,7 +2666,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immune Dysfunction",
     "references": [
-      "Supplied PowerPoint: question slide 235; answer slide 236.",
       "Course notes, PDF p. 183"
     ]
   },
@@ -2796,7 +2686,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immune Dysfunction",
     "references": [
-      "Supplied PowerPoint: question slide 237; answer slide 238.",
       "Course notes, PDF p. 184"
     ]
   },
@@ -2817,7 +2706,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immune Dysfunction",
     "references": [
-      "Supplied PowerPoint: question slide 239; answer slide 240.",
       "Course notes, PDF p. 185–187"
     ]
   },
@@ -2838,7 +2726,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Immune Dysfunction",
     "references": [
-      "Supplied PowerPoint: question slide 241; answer slide 242.",
       "Course notes, PDF p. 187–188"
     ]
   },
@@ -2859,7 +2746,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infectious Syndromes",
     "references": [
-      "Supplied PowerPoint: question slide 244; answer slide 245.",
       "Course notes, PDF p. 192"
     ]
   },
@@ -2880,7 +2766,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infectious Syndromes",
     "references": [
-      "Supplied PowerPoint: question slide 246; answer slide 247.",
       "Course notes, PDF p. 193"
     ]
   },
@@ -2901,7 +2786,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infectious Syndromes",
     "references": [
-      "Supplied PowerPoint: question slide 248; answer slide 249.",
       "Not covered in the notes"
     ]
   },
@@ -2922,7 +2806,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infectious Syndromes",
     "references": [
-      "Supplied PowerPoint: question slide 250; answer slide 251.",
       "Course notes, PDF p. 196"
     ]
   },
@@ -2943,7 +2826,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infectious Syndromes",
     "references": [
-      "Supplied PowerPoint: question slide 252; answer slide 253.",
       "Course notes, PDF p. 197–199"
     ]
   },
@@ -2964,7 +2846,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infectious Syndromes",
     "references": [
-      "Supplied PowerPoint: question slide 254; answer slide 255.",
       "Course notes, PDF p. 199"
     ]
   },
@@ -2985,7 +2866,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infections in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 257; answer slide 258.",
       "Course notes, PDF p. 203–204"
     ]
   },
@@ -3006,7 +2886,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infections in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 259; answer slide 260.",
       "Course notes, PDF p. 205"
     ]
   },
@@ -3027,7 +2906,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infections in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 261; answer slide 262.",
       "Course notes, PDF p. 206"
     ]
   },
@@ -3048,7 +2926,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infections in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 263; answer slide 264.",
       "Course notes, PDF p. 209–210"
     ]
   },
@@ -3069,7 +2946,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Infections in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 265; answer slide 266.",
       "Course notes, PDF p. 210–211"
     ]
   },
@@ -3090,7 +2966,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 268; answer slide 269.",
       "Course notes, PDF p. 218"
     ]
   },
@@ -3111,7 +2986,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 270; answer slide 271.",
       "Course notes, PDF p. 218"
     ]
   },
@@ -3132,7 +3006,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 272; answer slide 273.",
       "Course notes, PDF p. 219"
     ]
   },
@@ -3153,7 +3026,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 274; answer slide 275.",
       "Course notes, PDF p. 220"
     ]
   },
@@ -3174,7 +3046,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 276; answer slide 277.",
       "Course notes, PDF p. 222"
     ]
   },
@@ -3195,7 +3066,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 278; answer slide 279.",
       "Course notes, PDF p. 223"
     ],
     "visuals": {
@@ -3225,7 +3095,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 280; answer slide 281.",
       "Course notes, PDF p. 223"
     ]
   },
@@ -3246,7 +3115,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular I: Neurological Evaluation",
     "references": [
-      "Supplied PowerPoint: question slide 282; answer slide 283.",
       "Course notes, PDF p. 224"
     ],
     "visuals": {
@@ -3276,7 +3144,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 285; answer slide 286.",
       "Course notes, PDF p. 227"
     ]
   },
@@ -3297,7 +3164,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 287; answer slide 288.",
       "Course notes, PDF p. 229–231"
     ]
   },
@@ -3318,7 +3184,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 289; answer slide 290.",
       "Course notes, PDF p. 232"
     ]
   },
@@ -3339,7 +3204,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 291; answer slide 292.",
       "Course notes, PDF p. 233"
     ],
     "visuals": {
@@ -3369,7 +3233,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 293; answer slide 294.",
       "Course notes, PDF p. 234"
     ]
   },
@@ -3390,7 +3253,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 295; answer slide 296.",
       "Course notes, PDF p. 235"
     ],
     "visuals": {
@@ -3420,7 +3282,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 297; answer slide 298.",
       "Course notes, PDF p. 235–236"
     ]
   },
@@ -3441,7 +3302,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular II: Brain Vasculature & Disorders",
     "references": [
-      "Supplied PowerPoint: question slide 299; answer slide 300.",
       "Course notes, PDF p. 237–239"
     ],
     "visuals": {
@@ -3471,7 +3331,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 302; answer slide 303.",
       "Course notes, PDF p. 243–244"
     ]
   },
@@ -3492,7 +3351,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 304; answer slide 305.",
       "Course notes, PDF p. 245"
     ]
   },
@@ -3513,7 +3371,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 306; answer slide 307.",
       "Course notes, PDF p. 245–247"
     ]
   },
@@ -3534,7 +3391,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 308; answer slide 309.",
       "Course notes, PDF p. 247–248"
     ]
   },
@@ -3555,7 +3411,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 310; answer slide 311.",
       "Course notes, PDF p. 248–249"
     ]
   },
@@ -3576,7 +3431,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 312; answer slide 313.",
       "Course notes, PDF p. 250"
     ],
     "visuals": {
@@ -3606,7 +3460,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 314; answer slide 315.",
       "Course notes, PDF p. 253"
     ],
     "sourceNotes": [
@@ -3639,7 +3492,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Neurology & Neuromuscular III: Intracranial Vault & Spinal Cord Pathology",
     "references": [
-      "Supplied PowerPoint: question slide 316; answer slide 317.",
       "Course notes, PDF p. 253"
     ]
   },
@@ -3660,7 +3512,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 319; answer slide 320.",
       "Course notes, PDF p. 260"
     ]
   },
@@ -3681,7 +3532,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 321; answer slide 322.",
       "Course notes, PDF p. 260"
     ]
   },
@@ -3702,7 +3552,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 323; answer slide 324.",
       "Course notes, PDF p. 261–262"
     ]
   },
@@ -3723,7 +3572,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 325; answer slide 326.",
       "Course notes, PDF p. 262–263"
     ]
   },
@@ -3744,7 +3592,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 327; answer slide 328.",
       "Course notes, PDF p. 263"
     ]
   },
@@ -3765,7 +3612,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 329; answer slide 330.",
       "Course notes, PDF p. 264"
     ]
   },
@@ -3786,7 +3632,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 331; answer slide 332.",
       "Course notes, PDF p. 262–263"
     ]
   },
@@ -3807,7 +3652,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 333; answer slide 334.",
       "Course notes, PDF p. 265"
     ]
   },
@@ -3828,7 +3672,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 335; answer slide 336.",
       "Course notes, PDF p. 266–267"
     ]
   },
@@ -3849,7 +3692,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 337; answer slide 338.",
       "Course notes, PDF p. 267"
     ]
   },
@@ -3870,7 +3712,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 339; answer slide 340.",
       "Course notes, PDF p. 268"
     ],
     "visuals": {
@@ -3900,7 +3741,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 341; answer slide 342.",
       "Course notes, PDF p. 268–269"
     ],
     "sourceNotes": [
@@ -3924,7 +3764,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 343; answer slide 344.",
       "Course notes, PDF p. 269"
     ],
     "visuals": {
@@ -3954,7 +3793,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 345; answer slide 346.",
       "Answer key, PDF p. 277"
     ],
     "visuals": {
@@ -3984,7 +3822,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 347; answer slide 348.",
       "Answer key, PDF p. 277"
     ],
     "sourceNotes": [
@@ -3999,7 +3836,7 @@ export const passMachineQuestions: Question[] = [
         }
       ]
     },
-    "displayScenario": "Shared case from source Q163: The NICU at your hospital performed a screening test on on 130 high-risk newborns who received IV gentamicin after birth and were at risk for hearing loss. The investigator tells you that each patient was re-evaluated at 3 years of age with Brain stem auditory evoke response test and the results are shown in the following table: The specificity of this this hearing test is:\n\nSource Q164: Considering the scenario mentioned in the last question: What is the prevalence of hearing loss in this population?"
+    "displayScenario": "The NICU at your hospital performed a screening test on on 130 high-risk newborns who received IV gentamicin after birth and were at risk for hearing loss. The investigator tells you that each patient was re-evaluated at 3 years of age with Brain stem auditory evoke response test and the results are shown in the following table:\n\nWhat is the prevalence of hearing loss in this population?"
   },
   {
     "id": 5198,
@@ -4018,7 +3855,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 349; answer slide 350.",
       "Course notes, PDF p. 272"
     ]
   },
@@ -4039,7 +3875,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Biostatistics",
     "references": [
-      "Supplied PowerPoint: question slide 351; answer slide 352.",
       "Course notes, PDF p. 273"
     ]
   },
@@ -4060,7 +3895,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Study Design & Ethics",
     "references": [
-      "Supplied PowerPoint: question slide 354; answer slide 355.",
       "Course notes, PDF p. 279"
     ]
   },
@@ -4081,7 +3915,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Study Design & Ethics",
     "references": [
-      "Supplied PowerPoint: question slide 356; answer slide 357.",
       "Answer key, PDF p. 284"
     ],
     "sourceNotes": [
@@ -4114,7 +3947,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Study Design & Ethics",
     "references": [
-      "Supplied PowerPoint: question slide 358; answer slide 359.",
       "Course notes, PDF p. 281"
     ]
   },
@@ -4135,7 +3967,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Core Knowledge in Scholarly Activities: Study Design & Ethics",
     "references": [
-      "Supplied PowerPoint: question slide 360; answer slide 361.",
       "Course notes, PDF p. 282–283"
     ]
   },
@@ -4156,7 +3987,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 363; answer slide 364.",
       "Course notes, PDF p. 285"
     ]
   },
@@ -4177,7 +4007,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 365; answer slide 366.",
       "Course notes, PDF p. 286"
     ]
   },
@@ -4198,7 +4027,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 367; answer slide 368.",
       "Course notes, PDF p. 286"
     ]
   },
@@ -4219,7 +4047,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 369; answer slide 370.",
       "Course notes, PDF p. 286–288"
     ]
   },
@@ -4240,7 +4067,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 371; answer slide 372.",
       "Course notes, PDF p. 288"
     ]
   },
@@ -4261,7 +4087,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 373; answer slide 374.",
       "Course notes, PDF p. 291–292"
     ]
   },
@@ -4282,7 +4107,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 375; answer slide 376.",
       "Course notes, PDF p. 290–293"
     ]
   },
@@ -4303,7 +4127,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Pharmacokinetics & Pharmacodynamics",
     "references": [
-      "Supplied PowerPoint: question slide 377; answer slide 378.",
       "Course notes, PDF p. 294"
     ],
     "visuals": {
@@ -4333,7 +4156,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 380; answer slide 381.",
       "Course notes, PDF p. 297–298"
     ]
   },
@@ -4354,7 +4176,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 382; answer slide 383.",
       "Course notes, PDF p. 297–299"
     ]
   },
@@ -4375,7 +4196,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 384; answer slide 385.",
       "Course notes, PDF p. 300–302"
     ]
   },
@@ -4396,7 +4216,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 386; answer slide 387.",
       "Course notes, PDF p. 302"
     ]
   },
@@ -4417,7 +4236,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 388; answer slide 389.",
       "Course notes, PDF p. 302"
     ]
   },
@@ -4438,7 +4256,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 390; answer slide 391.",
       "Course notes, PDF p. 303"
     ]
   },
@@ -4459,7 +4276,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 392; answer slide 393.",
       "Course notes, PDF p. 304"
     ]
   },
@@ -4480,7 +4296,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 394; answer slide 395.",
       "Course notes, PDF p. 305"
     ]
   },
@@ -4501,7 +4316,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 396; answer slide 397.",
       "Course notes, PDF p. 306–307"
     ]
   },
@@ -4522,7 +4336,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pharmacology: Common Drugs in the PICU",
     "references": [
-      "Supplied PowerPoint: question slide 398; answer slide 399.",
       "Course notes, PDF p. 308"
     ]
   },
@@ -4543,7 +4356,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 401; answer slide 402.",
       "Answer key, PDF p. 328"
     ],
     "visuals": {
@@ -4573,7 +4385,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 403; answer slide 404.",
       "Course notes, PDF p. 313"
     ]
   },
@@ -4594,7 +4405,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 405; answer slide 406.",
       "Answer key, PDF p. 328"
     ]
   },
@@ -4615,7 +4425,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 407; answer slide 408.",
       "Course notes, PDF p. 316"
     ]
   },
@@ -4636,7 +4445,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 409; answer slide 410.",
       "Course notes, PDF p. 319"
     ]
   },
@@ -4657,7 +4465,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 411; answer slide 412.",
       "Course notes, PDF p. 319–320"
     ]
   },
@@ -4678,7 +4485,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 413; answer slide 414.",
       "Course notes, PDF p. 320"
     ],
     "visuals": {
@@ -4708,7 +4514,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 415; answer slide 416.",
       "Answer key, PDF p. 330"
     ],
     "visuals": {
@@ -4738,7 +4543,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Renal & Electrolytes",
     "references": [
-      "Supplied PowerPoint: question slide 417; answer slide 418.",
       "Course notes, PDF p. 326"
     ]
   },
@@ -4759,7 +4563,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 420; answer slide 421.",
       "Course notes, PDF p. 332"
     ]
   },
@@ -4780,7 +4583,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 422; answer slide 423.",
       "Course notes, PDF p. 333"
     ]
   },
@@ -4801,7 +4603,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 424; answer slide 425.",
       "Course notes, PDF p. 334–335"
     ]
   },
@@ -4822,7 +4623,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 426; answer slide 427.",
       "Course notes, PDF p. 336"
     ]
   },
@@ -4843,7 +4643,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 428; answer slide 429.",
       "Course notes, PDF p. 337"
     ],
     "visuals": {
@@ -4873,7 +4672,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 430; answer slide 431.",
       "Course notes, PDF p. 337"
     ]
   },
@@ -4894,7 +4692,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 432; answer slide 433.",
       "Course notes, PDF p. 338"
     ]
   },
@@ -4915,7 +4712,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Acid Base Balance, Renal Failure, & Hypertension",
     "references": [
-      "Supplied PowerPoint: question slide 434; answer slide 435.",
       "Course notes, PDF p. 340–341"
     ]
   },
@@ -4936,7 +4732,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pediatric Anesthesia, Perioperative Care, & Procedural Sedation",
     "references": [
-      "Supplied PowerPoint: question slide 437; answer slide 438.",
       "Course notes, PDF p. 349–350"
     ],
     "sourceNotes": [
@@ -4960,7 +4755,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pediatric Anesthesia, Perioperative Care, & Procedural Sedation",
     "references": [
-      "Supplied PowerPoint: question slide 439; answer slide 440.",
       "Course notes, PDF p. 350"
     ]
   },
@@ -4981,7 +4775,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pediatric Anesthesia, Perioperative Care, & Procedural Sedation",
     "references": [
-      "Supplied PowerPoint: question slide 441; answer slide 442.",
       "Course notes, PDF p. 354"
     ]
   },
@@ -5002,7 +4795,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pediatric Anesthesia, Perioperative Care, & Procedural Sedation",
     "references": [
-      "Supplied PowerPoint: question slide 443; answer slide 444.",
       "Course notes, PDF p. 354–355"
     ]
   },
@@ -5023,7 +4815,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pediatric Anesthesia, Perioperative Care, & Procedural Sedation",
     "references": [
-      "Supplied PowerPoint: question slide 445; answer slide 446.",
       "Course notes, PDF p. 358–359"
     ]
   },
@@ -5044,7 +4835,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Pediatric Anesthesia, Perioperative Care, & Procedural Sedation",
     "references": [
-      "Supplied PowerPoint: question slide 447; answer slide 448.",
       "Course notes, PDF p. 366–367"
     ]
   },
@@ -5065,7 +4855,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 450; answer slide 451.",
       "Course notes, PDF p. 370"
     ]
   },
@@ -5086,7 +4875,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 452; answer slide 453.",
       "Course notes, PDF p. 373"
     ]
   },
@@ -5107,7 +4895,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 454; answer slide 455.",
       "Course notes, PDF p. 377–378"
     ]
   },
@@ -5128,7 +4915,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 456; answer slide 457.",
       "Course notes, PDF p. 379–380"
     ]
   },
@@ -5149,7 +4935,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 458; answer slide 459.",
       "Course notes, PDF p. 381–382"
     ],
     "visuals": {
@@ -5179,7 +4964,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 460; answer slide 461.",
       "Course notes, PDF p. 384"
     ]
   },
@@ -5200,7 +4984,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Gastroenterology & Nutrition",
     "references": [
-      "Supplied PowerPoint: question slide 462; answer slide 463.",
       "Course notes, PDF p. 386–387"
     ],
     "sourceNotes": [
@@ -5224,7 +5007,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 465; answer slide 466.",
       "Course notes, PDF p. 391–392"
     ]
   },
@@ -5245,7 +5027,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 467; answer slide 468.",
       "Course notes, PDF p. 394–395"
     ]
   },
@@ -5266,7 +5047,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 469; answer slide 470.",
       "Course notes, PDF p. 396"
     ]
   },
@@ -5287,10 +5067,9 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 471; answer slide 472.",
       "Course notes, PDF p. 396"
     ],
-    "displayScenario": "Shared case from source Q220: A 6-month-old female patient presents with severe macrocytic anemia, low reticulocyte count, and normal WBC and platelet counts. Her erythropoietin level is elevated. A bone marrow aspirate is most likely to show:\n\nSource Q222: The patient from our previous scenario receives a PRBC transfusion. She immediately develops increased work of breathing, hypoxia and agitation. Her X-ray reveals bilateral, diffuse patchy infiltrates. Her clinical presentation is consistent with:"
+    "displayScenario": "A 6-month-old female patient presents with severe macrocytic anemia, low reticulocyte count, and normal WBC and platelet counts. Her erythropoietin level is elevated.\n\nThe patient from our previous scenario receives a PRBC transfusion. She immediately develops increased work of breathing, hypoxia and agitation. Her X-ray reveals bilateral, diffuse patchy infiltrates. Her clinical presentation is consistent with:"
   },
   {
     "id": 5286,
@@ -5309,7 +5088,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 473; answer slide 474.",
       "Course notes, PDF p. 396–397"
     ]
   },
@@ -5330,7 +5108,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 475; answer slide 476.",
       "Course notes, PDF p. 397"
     ],
     "sourceNotes": [
@@ -5354,7 +5131,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 477; answer slide 478.",
       "Course notes, PDF p. 397–398"
     ]
   },
@@ -5375,7 +5151,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 479; answer slide 480.",
       "Course notes, PDF p. 398"
     ]
   },
@@ -5396,7 +5171,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 481; answer slide 482.",
       "Course notes, PDF p. 399"
     ]
   },
@@ -5417,7 +5191,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 483; answer slide 484.",
       "Course notes, PDF p. 400"
     ]
   },
@@ -5438,7 +5211,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 485; answer slide 486.",
       "Course notes, PDF p. 400"
     ]
   },
@@ -5459,7 +5231,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Hematology/Oncology",
     "references": [
-      "Supplied PowerPoint: question slide 487; answer slide 488.",
       "Course notes, PDF p. 401"
     ]
   },
@@ -5480,7 +5251,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 490; answer slide 491.",
       "Course notes, PDF p. 405–406"
     ]
   },
@@ -5501,7 +5271,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 492; answer slide 493.",
       "Course notes, PDF p. 406–408"
     ]
   },
@@ -5522,7 +5291,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 494; answer slide 495.",
       "Course notes, PDF p. 409–410"
     ]
   },
@@ -5543,7 +5311,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 496; answer slide 497.",
       "Course notes, PDF p. 412–416"
     ],
     "sourceNotes": [
@@ -5567,7 +5334,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 498; answer slide 499.",
       "Course notes, PDF p. 416–418"
     ]
   },
@@ -5588,7 +5354,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 500; answer slide 501.",
       "Course notes, PDF p. 419"
     ]
   },
@@ -5609,7 +5374,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Poisonings, Toxins, & Overdoses",
     "references": [
-      "Supplied PowerPoint: question slide 502; answer slide 503.",
       "Course notes, PDF p. 420"
     ]
   },
@@ -5630,7 +5394,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 505; answer slide 506.",
       "Course notes, PDF p. 423–424"
     ]
   },
@@ -5651,7 +5414,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 507; answer slide 508.",
       "Course notes, PDF p. 424"
     ]
   },
@@ -5672,7 +5434,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 509; answer slide 510.",
       "Course notes, PDF p. 424–425"
     ]
   },
@@ -5693,7 +5454,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 511; answer slide 512.",
       "Course notes, PDF p. 425"
     ]
   },
@@ -5714,7 +5474,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 513; answer slide 514.",
       "Course notes, PDF p. 426–427"
     ]
   },
@@ -5735,7 +5494,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 515; answer slide 516.",
       "Course notes, PDF p. 428"
     ]
   },
@@ -5756,7 +5514,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 517; answer slide 518.",
       "Course notes, PDF p. 429–430"
     ]
   },
@@ -5777,7 +5534,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 519; answer slide 520.",
       "Course notes, PDF p. 431"
     ]
   },
@@ -5798,7 +5554,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 521; answer slide 522.",
       "Course notes, PDF p. 432"
     ]
   },
@@ -5819,7 +5574,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Trauma & Burns",
     "references": [
-      "Supplied PowerPoint: question slide 523; answer slide 524.",
       "Course notes, PDF p. 432–434"
     ]
   },
@@ -5840,7 +5594,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 526; answer slide 527.",
       "Course notes, PDF p. 441"
     ]
   },
@@ -5861,7 +5614,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 528; answer slide 529.",
       "Course notes, PDF p. 442"
     ],
     "visuals": {
@@ -5891,7 +5643,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 530; answer slide 531.",
       "Course notes, PDF p. 445"
     ]
   },
@@ -5912,7 +5663,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 532; answer slide 533.",
       "Course notes, PDF p. 446"
     ]
   },
@@ -5933,7 +5683,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 534; answer slide 535.",
       "Course notes, PDF p. 447–448"
     ]
   },
@@ -5954,7 +5703,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 536; answer slide 537.",
       "Course notes, PDF p. 449–450"
     ]
   },
@@ -5975,7 +5723,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 538; answer slide 539.",
       "Course notes, PDF p. 451–452"
     ]
   },
@@ -5996,7 +5743,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Metabolism & Endocrinology",
     "references": [
-      "Supplied PowerPoint: question slide 540; answer slide 541.",
       "Course notes, PDF p. 453–456"
     ]
   },
@@ -6017,7 +5763,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 543; answer slide 544.",
       "Course notes, PDF p. 462–463"
     ]
   },
@@ -6038,7 +5783,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 545; answer slide 546.",
       "Course notes, PDF p. 463"
     ]
   },
@@ -6059,7 +5803,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 547; answer slide 548.",
       "Course notes, PDF p. 464"
     ]
   },
@@ -6074,7 +5817,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 549; answer slide 550.",
       "Course notes, PDF p. 466"
     ],
     "answerOnly": true,
@@ -6108,7 +5850,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 551; answer slide 552.",
       "Course notes, PDF p. 466–470"
     ]
   },
@@ -6129,7 +5870,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 553; answer slide 554.",
       "Answer key, PDF p. 473"
     ]
   },
@@ -6150,7 +5890,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 555; answer slide 556.",
       "Course notes, PDF p. 470"
     ]
   },
@@ -6171,7 +5910,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 557; answer slide 558.",
       "Course notes, PDF p. 470"
     ],
     "visuals": {
@@ -6201,7 +5939,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 559; answer slide 560.",
       "Answer key, PDF p. 474"
     ]
   },
@@ -6222,7 +5959,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 561; answer slide 562.",
       "Answer key, PDF p. 475"
     ]
   },
@@ -6243,7 +5979,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 563; answer slide 564.",
       "Course notes, PDF p. 471"
     ],
     "sourceNotes": [
@@ -6267,7 +6002,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Principles of Monitoring",
     "references": [
-      "Supplied PowerPoint: question slide 565; answer slide 566.",
       "Answer key, PDF p. 476"
     ]
   },
@@ -6288,7 +6022,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Technical Procedures",
     "references": [
-      "Supplied PowerPoint: question slide 568; answer slide 569.",
       "Course notes, PDF p. 477"
     ]
   },
@@ -6309,7 +6042,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Technical Procedures",
     "references": [
-      "Supplied PowerPoint: question slide 570; answer slide 571.",
       "Course notes, PDF p. 478"
     ]
   },
@@ -6330,7 +6062,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Technical Procedures",
     "references": [
-      "Supplied PowerPoint: question slide 572; answer slide 573.",
       "Course notes, PDF p. 481–482"
     ]
   },
@@ -6351,7 +6082,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Technical Procedures",
     "references": [
-      "Supplied PowerPoint: question slide 574; answer slide 575.",
       "Course notes, PDF p. 483"
     ]
   },
@@ -6372,7 +6102,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Technical Procedures",
     "references": [
-      "Supplied PowerPoint: question slide 576; answer slide 577.",
       "Course notes, PDF p. 484"
     ]
   },
@@ -6393,7 +6122,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Technical Procedures",
     "references": [
-      "Supplied PowerPoint: question slide 578; answer slide 579.",
       "Course notes, PDF p. 486–487"
     ]
   },
@@ -6414,7 +6142,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Special Critical Care Issues",
     "references": [
-      "Supplied PowerPoint: question slide 581; answer slide 582.",
       "Course notes, PDF p. 489"
     ]
   },
@@ -6435,7 +6162,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Special Critical Care Issues",
     "references": [
-      "Supplied PowerPoint: question slide 583; answer slide 584.",
       "Course notes, PDF p. 490"
     ]
   },
@@ -6456,7 +6182,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Special Critical Care Issues",
     "references": [
-      "Supplied PowerPoint: question slide 585; answer slide 586.",
       "Course notes, PDF p. 491–492"
     ]
   },
@@ -6477,7 +6202,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Special Critical Care Issues",
     "references": [
-      "Supplied PowerPoint: question slide 587; answer slide 588.",
       "Course notes, PDF p. 492–493"
     ]
   },
@@ -6498,7 +6222,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Special Critical Care Issues",
     "references": [
-      "Supplied PowerPoint: question slide 589; answer slide 590.",
       "Course notes, PDF p. 494"
     ]
   },
@@ -6519,7 +6242,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Special Critical Care Issues",
     "references": [
-      "Supplied PowerPoint: question slide 591; answer slide 592.",
       "Course notes, PDF p. 495"
     ]
   },
@@ -6540,7 +6262,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Test-Taking Strategies",
     "references": [
-      "Supplied PowerPoint: question slide 594; answer slide 595.",
       "Answer key, PDF p. 502"
     ]
   },
@@ -6561,7 +6282,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Test-Taking Strategies",
     "references": [
-      "Supplied PowerPoint: question slide 596; answer slide 597.",
       "Answer key, PDF p. 502"
     ]
   },
@@ -6582,7 +6302,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Test-Taking Strategies",
     "references": [
-      "Supplied PowerPoint: question slide 598; answer slide 599.",
       "Answer key, PDF p. 503"
     ]
   },
@@ -6603,7 +6322,6 @@ export const passMachineQuestions: Question[] = [
     "source": "American Physician Institute 2012-2020",
     "category": "American Physician Institute 2012-2020 - Test-Taking Strategies",
     "references": [
-      "Supplied PowerPoint: question slide 600; answer slide 601.",
       "Answer key, PDF p. 503"
     ]
   }
