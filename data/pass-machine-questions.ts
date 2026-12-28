@@ -880,7 +880,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5047,
     "title": "American Physician Institute Q40",
-    "scenario": "An 8-week-old infant (weight 4.8 kg) has history of stridor since birth with intermittent respiratory distress. He is brought to PICU for flexible bronchoscopy under sedation. You recommend that only light sedation be administered in order to visualize dynamic airway changes. Pre-sedation physical examination shows: T 98.6 °F, heart rate of 136 beats/min, respiratory rate of 42 breaths/min, blood pressure of 78/42 mmHg and oxygen saturation of 95% in ambient air. Static images from bronchoscopy findings are shown below. Bronchoscopic View What is the most likely diagnosis?",
+    "scenario": "An 8-week-old infant (weight 4.8 kg) has history of stridor since birth with intermittent respiratory distress. He is brought to PICU for flexible bronchoscopy under sedation. You recommend that only light sedation be administered in order to visualize dynamic airway changes. Pre-sedation physical examination shows: T 98.6 °F, heart rate of 136 beats/min, respiratory rate of 42 breaths/min, blood pressure of 78/42 mmHg and oxygen saturation of 95% in ambient air. Static images from bronchoscopy findings are shown below.\nBronchoscopic View\n\nWhat is the most likely diagnosis?",
     "choices": {
       "A": "Laryngeal web",
       "B": "Laryngomalacia",
@@ -1049,7 +1049,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5053,
     "title": "American Physician Institute Q47",
-    "scenario": "A 7-month-old infant has significant inspiratory and expiratory noises. His mother states that he has had noisy breathing for several months. An esophagogram is done and is shown below. Barium Esophagogram The most likely diagnosis is?",
+    "scenario": "A 7-month-old infant has significant inspiratory and expiratory noises. His mother states that he has had noisy breathing for several months. An esophagogram is done and is shown below.\nBarium Esophagogram\n\nThe most likely diagnosis is?",
     "choices": {
       "A": "A non-radiopaque foreign body",
       "B": "Subglottic hemangioma",
@@ -1382,7 +1382,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5059,
     "title": "American Physician Institute Q60",
-    "scenario": "A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago What would you do?",
+    "scenario": "A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago\n\nWhat would you do?",
     "choices": {
       "A": "Intubation and mechanical ventilation",
       "B": "IV antibiotics",
@@ -1442,7 +1442,7 @@ export const passMachineQuestions: Question[] = [
     "id": 8062,
     "title": "American Physician Institute Q62",
     "scenario": "Analysis of the fluid is most likely to show which of the following? (WBC/diff · protein · triglycerides · cholesterol)",
-    "displayScenario": "A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago\n\nThoracentesis yields 320 mL of the fluid as shown in the photograph. The most appropriate initial therapy is?\n\nAnalysis of the fluid is most likely to show which of the following? (WBC/diff · protein · triglycerides · cholesterol)",
+    "displayScenario": "A 3 y.o. with “difficulty breathing” for a few weeks, worse for one week:\n• Has “turned blue” a few times in the past two days and is “breathing faster”\n• H/O of Bartter syndrome with poor compliance with K supps. and the need for frequent blood draws\n• A “port” was inserted 8 months ago\n\nThoracentesis yields 320 mL of the fluid as shown in the photograph.\n\nAnalysis of the fluid is most likely to show which of the following? (WBC/diff · protein · triglycerides · cholesterol)",
     "choices": {
       "A": "5 / 90% PMNs · 35 mg/dL · TG 115 · Chol 5",
       "B": "1567 / 90% lymph · 1153 mg/dL · TG 1236 · Chol 115",
@@ -2149,7 +2149,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5096,
     "title": "American Physician Institute Q89",
-    "scenario": "The X-ray below is of a 13 y.o. with life-threatening asthma who was intubated in the ED for depressed mental status and is now on conventional mechanical ventilation (CMV) in the PICU. He is on IV midazolam, fentanyl, and vecuronium infusions Which of the following best reflects an improvement in airway resistance over time while he is on mechanical ventilation?",
+    "scenario": "The X-ray below is of a 13 y.o. with life-threatening asthma who was intubated in the ED for depressed mental status and is now on conventional mechanical ventilation (CMV) in the PICU. He is on IV midazolam, fentanyl, and vecuronium infusions\n\nWhich of the following best reflects an improvement in airway resistance over time while he is on mechanical ventilation?",
     "choices": {
       "A": "A change in the slope of the plateau waveform on end-tidal CO2",
       "B": "A significant decrease in systolic BP with inspiration",
