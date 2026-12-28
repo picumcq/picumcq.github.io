@@ -1366,7 +1366,7 @@ export const passMachineQuestions: Question[] = [
       "Supplied PowerPoint: question slide 119; answer slide 120.",
       "Course notes, PDF p. 113"
     ],
-    "displayScenario": "Shared case from source Q55: You are evaluating a chest radiograph of a 6 y.o. with perforated appendicitis who subsequently developed systemic inflammatory response syndrome (SIRS), followed by ARDS. You should state that the cells most likely to manifest injury at the onset of ARDS are?\n\nSource Q56: Arterial blood gases in this patient (on FiO2 0.7) will most likely show?"
+    "displayScenario": "You are evaluating a chest radiograph of a 6 y.o. with perforated appendicitis who subsequently developed systemic inflammatory response syndrome (SIRS), followed by ARDS.\n\nArterial blood gases in this patient (on FiO2 0.7) will most likely show?"
   },
   {
     "id": 8057,
