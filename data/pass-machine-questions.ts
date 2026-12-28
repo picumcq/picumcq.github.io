@@ -3081,7 +3081,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5149,
     "title": "American Physician Institute Q132",
-    "scenario": "His parents indicate that they have “googled” the subject of meningitis and now are concerned about possible hearing impairment in their child. They ask you about the chances of a hearing loss in their child. The most appropriate statement is:",
+    "scenario": "Same patient as in Q131 (the 8-year-old with meningitis): His parents indicate that they have “googled” the subject of meningitis and now are concerned about possible hearing impairment in their child. They ask you about the chances of a hearing loss in their child. The most appropriate statement is:",
     "choices": {
       "A": "Their child is at high risk of conductive hearing loss",
       "B": "Their child is at risk of damage to the incus",
