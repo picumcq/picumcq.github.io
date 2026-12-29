@@ -698,7 +698,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5040,
     "title": "American Physician Institute Q32",
-    "scenario": "A 12 y.o. is 194 cm tall (99 %ile) and has been struggling to gain weight. He is presently 55 kg. He is in the PICU with CHF symptoms. On exam you note long thin fingers, scoliosis and a 2/6 diastolic murmur at the aortic position. What additional evaluation is required?",
+    "scenario": "A 12 y.o. is 194 cm tall (99th percentile) and has been struggling to gain weight. He is presently 55 kg. He is in the PICU with CHF symptoms. On exam you note long thin fingers, scoliosis and a 2/6 diastolic murmur at the aortic position. What additional evaluation is required?",
     "choices": {
       "A": "Blood cultures",
       "B": "ECG",
@@ -3032,7 +3032,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5147,
     "title": "American Physician Institute Q130",
-    "scenario": "A 3-month-old is having tonic-clonic seizures. History reveals that his parents have been diluting his formula due to financial constraints for the past two days. Physical examination reveals a well-hydrated infant having multifocal seizures. Vital signs include: heart rate 196 beats/min, respirations 32 breaths/min, 37 oC, blood pressure 78/40 mmHg and SpO2 92% while breathing room air. His seizure activity has not stopped after 2 doses of lorazepam. Of the following, the most appropriate next intervention is:",
+    "scenario": "A 3-month-old is having tonic-clonic seizures. History reveals that his parents have been diluting his formula due to financial constraints for the past two days. Physical examination reveals a well-hydrated infant having multifocal seizures. Vital signs include: heart rate 196 beats/min, respirations 32 breaths/min, 37 °C, blood pressure 78/40 mmHg and SpO2 92% while breathing room air. His seizure activity has not stopped after 2 doses of lorazepam. Of the following, the most appropriate next intervention is:",
     "choices": {
       "A": "IV lorazepam",
       "B": "IV phenobarbital",
@@ -3052,7 +3052,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5148,
     "title": "American Physician Institute Q131",
-    "scenario": "A previously healthy 8-year- old has fever and complains that his head hurts. Vital signs: 39.1 oC, heart rate 149 beats/min, respirations 32 breaths/min, blood pressure 110/80 mmHg, SpO2 100% while breathing ambient air. Some restriction in the movement of his neck is noted. The balance of his physical examination was normal. Cerebrospinal fluid analysis is shown. The most likely diagnosis is:",
+    "scenario": "A previously healthy 8-year- old has fever and complains that his head hurts. Vital signs: 39.1 °C, heart rate 149 beats/min, respirations 32 breaths/min, blood pressure 110/80 mmHg, SpO2 100% while breathing ambient air. Some restriction in the movement of his neck is noted. The balance of his physical examination was normal. Cerebrospinal fluid analysis is shown. The most likely diagnosis is:",
     "choices": {
       "A": "Coxsackie virus meningitis",
       "B": "Herpes simplex type I meningitis",
@@ -3288,7 +3288,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5160,
     "title": "American Physician Institute Q141",
-    "scenario": "An unrestrained 16-year-old driver was ejected and had a brief cardiac arrest. Now he is moaning, eyes closed, and decorticate posturing in response to pain. Pulse 74 beats/min, respirations 12 breaths/min, blood pressure 89/40 mmHg, 36 oC and SpO2 99% breathing ambient air. His CT scan is shown next. Na+ is 135 mEq/L; hemoglobin 11 G/dL. CT scan of head Of the following, the most compelling reason for placement of an ICP monitor is:",
+    "scenario": "An unrestrained 16-year-old driver was ejected and had a brief cardiac arrest. Now he is moaning, eyes closed, and decorticate posturing in response to pain. Pulse 74 beats/min, respirations 12 breaths/min, blood pressure 89/40 mmHg, 36 °C and SpO2 99% breathing ambient air. His CT scan is shown next. Na+ is 135 mEq/L; hemoglobin 11 G/dL. CT scan of head Of the following, the most compelling reason for placement of an ICP monitor is:",
     "choices": {
       "A": "Seizures",
       "B": "Cardiac arrest",
@@ -3317,7 +3317,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5167,
     "title": "American Physician Institute Q142",
-    "scenario": "A 10-month-old boy is admitted with vomiting and irritability for three weeks. Physical examination: pulse 69 beats/min, 28 breaths/min, blood pressure 110/78 mmHg, 37oC, SpO2 99% while breathing ambient air, weight 50%ile, height 50%ile, head circumference >95%ile. There is downward deviation of both eyes. He does not follow a bright object above the horizontal line, but is able to track the object laterally. Of the following, the most likely diagnosis is:",
+    "scenario": "A 10-month-old boy is admitted with vomiting and irritability for three weeks. Physical examination: heart rate 69 beats/min, respiratory rate 28 breaths/min, blood pressure 110/78 mmHg, temperature 37 °C, SpO2 99% while breathing ambient air; weight at the 50th percentile, height at the 50th percentile, head circumference above the 95th percentile. There is downward deviation of both eyes. He does not follow a bright object above the horizontal line, but is able to track the object laterally. Of the following, the most likely diagnosis is:",
     "choices": {
       "A": "Aqueduct stenosis",
       "B": "Dandy-Walker malformation",
@@ -3377,7 +3377,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5175,
     "title": "American Physician Institute Q145",
-    "scenario": "A 17-year-old boy, ejected from a vehicle 26 hours ago, has been flaccid with no cough or gag reflexes, and pupils are fixed and dilated. His vital signs are within normal range for age, temperature 34.8 oC, and SpO2 100% on FiO2 0.25 via mechanical ventilation. Of the following, the most appropriate statement about the determination of death by neurological examination is:",
+    "scenario": "A 17-year-old boy, ejected from a vehicle 26 hours ago, has been flaccid with no cough or gag reflexes, and pupils are fixed and dilated. His vital signs are within normal range for age, temperature 34.8 °C, and SpO2 100% on FiO2 0.25 via mechanical ventilation. Of the following, the most appropriate statement about the determination of death by neurological examination is:",
     "choices": {
       "A": "He may be declared dead with one comprehensive brain death examination performed at this time",
       "B": "A confirmatory test with an EEG will be necessary to declare him brain dead",
@@ -5629,7 +5629,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5316,
     "title": "American Physician Institute Q250",
-    "scenario": "A 16 y.o. has been in psychiatry overnight due to a week of agitated behavior. She is jittery and speaks rapidly. PICU transfer is requested due to her vital signs: HR 147 (sinus), BP 172/104 (wide pulse pressure), temp 40.5 oC. Your initial management consists of what drug?",
+    "scenario": "A 16 y.o. has been in psychiatry overnight due to a week of agitated behavior. She is jittery and speaks rapidly. PICU transfer is requested due to her vital signs: HR 147 (sinus), BP 172/104 (wide pulse pressure), temp 40.5 °C. Your initial management consists of what drug?",
     "choices": {
       "A": "Iodide",
       "B": "Beta-blockers",
@@ -5856,7 +5856,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 8261,
     "title": "American Physician Institute Q261",
-    "scenario": "A 7 y.o. boy (body surface area (BSA) 0.8 m2) has sepsis with multiple organ dysfunction syndrome (MODS) and is on mechanical ventilation via a cuffed endotracheal tube (ETT) and is being sedated and paralyzed with FiO2 0.6, tidal volume (TV) 300, synchronized intermittent mandatory ventilation (SIMV) 30, positive end-expiratory pressure (PEEP) 6. The peak inspiratory pressure (PIP) is 36. One second following airway occlusion the pressure measured is 31 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 oC. ABGs: pH 7.29, PO2 105, PaCO2 34 and sat 99%. Mixed venous blood gas: pH 7.21, PO2 43, PaCO2 37 and sat 74%. CBC shows a hemoglobin of 7.6 g/dL, WBC 4 with 35% bands and a platelet count of 73,000/mm3. Cardiac output measured by thermodilution technique is 3.5 L/min, CVP is 8, pulmonary artery pressure (PAP) 36/20 (25), pulmonary artery occlusion pressure (PAOP) is 5. The pulmonary vascular resistance (in mmHg/L/min/m2) in this patient is:",
+    "scenario": "A 7 y.o. boy (body surface area (BSA) 0.8 m2) has sepsis with multiple organ dysfunction syndrome (MODS) and is on mechanical ventilation via a cuffed endotracheal tube (ETT) and is being sedated and paralyzed with FiO2 0.6, tidal volume (TV) 300, synchronized intermittent mandatory ventilation (SIMV) 30, positive end-expiratory pressure (PEEP) 6. The peak inspiratory pressure (PIP) is 36. One second following airway occlusion the pressure measured is 31 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 °C. ABGs: pH 7.29, PO2 105, PaCO2 34 and sat 99%. Mixed venous blood gas: pH 7.21, PO2 43, PaCO2 37 and sat 74%. CBC shows a hemoglobin of 7.6 g/dL, WBC 4 with 35% bands and a platelet count of 73,000/mm3. Cardiac output measured by thermodilution technique is 3.5 L/min, CVP is 8, pulmonary artery pressure (PAP) 36/20 (25), pulmonary artery occlusion pressure (PAOP) is 5. The pulmonary vascular resistance (in mmHg/L/min/m2) in this patient is:",
     "choices": {
       "A": "2.4",
       "B": "3.4",
@@ -5945,7 +5945,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5322,
     "title": "American Physician Institute Q265",
-    "scenario": "An 8 y.o. boy (BSA 0.9 m2) has sepsis with MODS and is on mechanical ventilation via a cuffed ETT and is being sedated and paralyzed with FiO2 0.6, TV 220, SIMV 25, PEEP 6 with a flow rate of 30 L/min. The PIP is 36. One second following airway occlusion the pressure measured is 28 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 oC. ABGs: pH 7.29, PO2 105, PaCO2 34 and sat 99%. Mixed venous blood gas: pH 7.21, PO2 43, PaCO2 37 and sat 74%. CBC shows a hemoglobin of 7.6 g/dL, WBC 4 with 35% bands and a platelet count of 73,000/mm3. Cardiac output measured by thermodilution technique is 3.5 L/min, CVP is 8, PAP 36/20 (25), PAOP is 5. What is the static lung-chest wall compliance in this child?",
+    "scenario": "An 8 y.o. boy (BSA 0.9 m2) has sepsis with MODS and is on mechanical ventilation via a cuffed ETT and is being sedated and paralyzed with FiO2 0.6, TV 220, SIMV 25, PEEP 6 with a flow rate of 30 L/min. The PIP is 36. One second following airway occlusion the pressure measured is 28 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 °C. ABGs: pH 7.29, PO2 105, PaCO2 34 and sat 99%. Mixed venous blood gas: pH 7.21, PO2 43, PaCO2 37 and sat 74%. CBC shows a hemoglobin of 7.6 g/dL, WBC 4 with 35% bands and a platelet count of 73,000/mm3. Cardiac output measured by thermodilution technique is 3.5 L/min, CVP is 8, PAP 36/20 (25), PAOP is 5. What is the static lung-chest wall compliance in this child?",
     "choices": {
       "A": "9 mL/cm H2O",
       "B": "10 mL/cm H2O",
