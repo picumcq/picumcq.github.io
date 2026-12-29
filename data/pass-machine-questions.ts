@@ -1078,7 +1078,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 8048,
     "title": "American Physician Institute Q48",
-    "scenario": "A 12 y.o. presented with dyspnea and wheezing for one week. Seen in the ED and treated with albuterol and discharged home on systemic steroids:\n• A chest radiograph was obtained in the emergency department and is shown below. He was lost to follow-up (the address provided was the wrong address). He returned to the ED 37 days later with wheezing and respiratory distress and this time another chest radiograph was obtained and is shown below.\n• Laboratory analysis shows: WBC18 K · Hb 7.2 g% · Platelets 43 K\n• The oncology team approaches you about proceeding with a computerized tomography (CT) of the chest to further delineate the mass. You suggest that, because of the age of the child, it may be done without any sedation. The CT scan is completed and is shown next.\nYou meet with the oncology team again and discuss with them that the best initial approach to establishing the oncological diagnosis would be?",
+    "scenario": "A 12 y.o. presented with dyspnea and wheezing for one week. Seen in the ED and treated with albuterol and discharged home on systemic steroids:\n• A chest radiograph was obtained in the emergency department and is shown below. He was lost to follow-up (the address provided was the wrong address). He returned to the ED 37 days later with wheezing and respiratory distress and this time another chest radiograph was obtained and is shown below.\n• Laboratory analysis shows:\n• WBC: 18 K\n• Hb: 7.2 g%\n• Platelets: 43 K\n• The oncology team approaches you about proceeding with a computerized tomography (CT) of the chest to further delineate the mass. You suggest that, because of the age of the child, it may be done without any sedation. The CT scan is completed and is shown next.\nYou meet with the oncology team again and discuss with them that the best initial approach to establishing the oncological diagnosis would be?",
     "choices": {
       "A": "Open mediastinal biopsy under general inhalation anesthesia",
       "B": "Intubate the child in the PICU under sedation and neuromuscular blockade and perform fine needle aspiration of the lymph node",
@@ -2469,7 +2469,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 8102,
     "title": "American Physician Institute Q102",
-    "scenario": "A 16 y.o. is on mechanical ventilation for respiratory failure. The estimated oxygen consumption is 160 mL/min and his Hb is 15 g/dL. ABG 7.38, PaO2 75 torr, PaCO2 39, SaO2 100. VBG 7.30, PvCO2 44, SvO2 75% (Co-oximetry). His cardiac output is:",
+    "scenario": "A 16 y.o. is on mechanical ventilation for respiratory failure. The estimated oxygen consumption is 160 mL/min and his Hb is 15 g/dL. ABG:\n• pH: 7.38\n• PaO2: 75 torr\n• PaCO2: 39\n• SaO2: 100\nVBG:\n• pH: 7.30\n• PvCO2: 44\n• SvO2: 75% (Co-oximetry) His cardiac output is:",
     "choices": {
       "A": "1200 mL/min",
       "B": "220 mL/min",
@@ -4262,7 +4262,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5228,
     "title": "American Physician Institute Q185",
-    "scenario": "A 7 y.o. intubated patient is noted to have the following labs: serum Na 131, K 2.7, Ca 7.6, pH 7.49, PaCO2 50, HCO3 38, base excess +12. Which of the following was most likely part of his diuretic regimen?",
+    "scenario": "A 7 y.o. intubated patient is noted to have the following labs:\n• Serum Na: 131\n• K: 2.7\n• Ca: 7.6\n• pH: 7.49\n• PaCO2: 50\n• HCO3: 38\n• Base excess: +12\nWhich of the following was most likely part of his diuretic regimen?",
     "choices": {
       "A": "Acetazolamide",
       "B": "Furosemide",
@@ -4500,7 +4500,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 8196,
     "title": "American Physician Institute Q196",
-    "scenario": "A 9 y.o. 30 kg male patient after removal of posterior fossa tumor admitted to PICU intubated on 0.9% NaCl infusion at 100 cc/h due to hypotension in the OR at the conclusion of the case. Within 2 hours and with resolution of hypotension patient weaned to 70 cc/h. His vital signs were stable and he was extubated without difficulty later that evening. The following morning resident informs you that patient remains hemodynamically stable but his urine output is <0.5 cc/kg/h and patient has following electrolytes: Na 130 mEq/L, K 3.5 mEq/L, BUN 18 mg/dL, glucose 150 mg/dL. Serum osmolarity 275 mOsm/L You suspect SIADH. Please select the set of parameters corresponding to this diagnosis:",
+    "scenario": "A 9 y.o. 30 kg male patient after removal of posterior fossa tumor admitted to PICU intubated on 0.9% NaCl infusion at 100 cc/h due to hypotension in the OR at the conclusion of the case. Within 2 hours and with resolution of hypotension patient weaned to 70 cc/h. His vital signs were stable and he was extubated without difficulty later that evening. The following morning resident informs you that patient remains hemodynamically stable but his urine output is <0.5 cc/kg/h and patient has the following electrolytes:\n• Na: 130 mEq/L\n• K: 3.5 mEq/L\n• BUN: 18 mg/dL\n• Glucose: 150 mg/dL\n• Serum osmolarity: 275 mOsm/L\nYou suspect SIADH. Please select the set of parameters corresponding to this diagnosis:",
     "choices": {
       "A": "Row A of the table",
       "B": "Row B of the table",
@@ -4549,7 +4549,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5247,
     "title": "American Physician Institute Q198",
-    "scenario": "A 15 y.o. male with type I diabetes presents to the ER with 24 hours of severe nausea, vomiting, and abdominal pain. The patient appears moderately dehydrated and anxious with Kussmaul breathing. Arterial blood gas analysis reveals pH 7.15, pCO2 25, pO2 88. Blood chemistry testing reveals sodium 138, potassium 5.0, chloride 88, bicarbonate 11, creatinine 1.1. Which of the following scenarios fully accounts for the patient’s acid/base disorder?",
+    "scenario": "A 15 y.o. male with type I diabetes presents to the ER with 24 hours of severe nausea, vomiting, and abdominal pain. The patient appears moderately dehydrated and anxious with Kussmaul breathing. Arterial blood gas analysis reveals:\n• pH: 7.15\n• pCO2: 25\n• pO2: 88\nBlood chemistry testing reveals:\n• Sodium: 138\n• Potassium: 5.0\n• Chloride: 88\n• Bicarbonate: 11\n• Creatinine: 1.1 Which of the following scenarios fully accounts for the patient’s acid/base disorder?",
     "choices": {
       "A": "Diabetic ketoacidosis with narcotic overdose",
       "B": "Salicylate toxicity",
@@ -4658,7 +4658,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5244,
     "title": "American Physician Institute Q203",
-    "scenario": "A 5 y.o. girl presented with a 5-day history of diarrhea without vomiting. She is visibly pale. She has had no diarrhea today, but her mother has noticed his eyes were swollen and her urine was dark colored this morning. Physical examination reveals that the girl has a temperature of 37.2°C, a pulse rate of 110 beats/min, a respiratory rate of 25 breaths/min, and blood pressure of 120/78 mm Hg. Her capillary refill time was approximately 3 seconds. Wt 20 kg, Ht 110 cm, BSA 0.78 m2. After vascular access secured and the laboratory tests were drawn, the patient was initially given 0.9% NaCl at 20 mL/kg. The following are the results of the patient’s laboratory tests:\n• WBC 19,000/μL, with 86% neutrophils, 10% lymphocytes, 3% monocytes, and 1% eosinophils, Hb 6 g/dL, Hct 18 %, PLT 30 × 103/μL (30 × 109/L)\n• Na 140 mEq/L, K 4.4 mEq/L , Cl 110 mEq/L , CO2 18 mEq/L , Ca 9.0 mg/dL\n• Albumin, 3.3 g/dL, BUN 44 mg/dL, creatinine, 0.9 mg/dL A urinary catheter was placed and there was no urine present. The patient was given a second bolus of 20 mL/kg over 30 minutes. Now, an hour later, there is still no urine present. You elect to place the patient on intravenous fluids. Of the following the fluids that should be given to this patient:",
+    "scenario": "A 5 y.o. girl presented with a 5-day history of diarrhea without vomiting. She is visibly pale. She has had no diarrhea today, but her mother has noticed her eyes were swollen and her urine was dark colored this morning. Physical examination reveals that the girl has a temperature of 37.2°C, a pulse rate of 110 beats/min, a respiratory rate of 25 breaths/min, and blood pressure of 120/78 mm Hg. Her capillary refill time was approximately 3 seconds. Wt 20 kg, Ht 110 cm, BSA 0.78 m². After vascular access secured and the laboratory tests were drawn, the patient was initially given 0.9% NaCl at 20 mL/kg. The following are the results of the patient’s laboratory tests:\nCBC:\n• WBC: 19,000/μL\n• Neutrophils: 86%\n• Lymphocytes: 10%\n• Monocytes: 3%\n• Eosinophils: 1%\n• Hb: 6 g/dL\n• Hct: 18%\n• PLT: 30 × 10³/μL (30 × 10⁹/L)\nChemistry:\n• Na: 140 mEq/L\n• K: 4.4 mEq/L\n• Cl: 110 mEq/L\n• CO2: 18 mEq/L\n• Ca: 9.0 mg/dL\n• Albumin: 3.3 g/dL\n• BUN: 44 mg/dL\n• Creatinine: 0.9 mg/dL\nA urinary catheter was placed and there was no urine present. The patient was given a second bolus of 20 mL/kg over 30 minutes. Now, an hour later, there is still no urine present. You elect to place the patient on intravenous fluids. Of the following the fluids that should be given to this patient:",
     "choices": {
       "A": "5% dextrose water + 0.45% NaCl at 10 mL/h (230 mL/day)",
       "B": "5% dextrose water + 0.45% NaCl at 40 mL/h (1,000 mL/day)",
@@ -5297,7 +5297,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5292,
     "title": "American Physician Institute Q234",
-    "scenario": "Laboratory tests in an unresponsive 3 y.o. reveal: Na+ 145 mEq/L, K+ 4 mEq/L, Cl- 113 mEq/L, HCO3- 15 mEq/L, BUN 42 mg/dL, serum osmolality 290 mOsm/L, and glucose 54 mg/dL. Which of the following statements is NOT correct?",
+    "scenario": "Laboratory tests in an unresponsive 3 y.o. reveal:\n• Na+: 145 mEq/L\n• K+: 4 mEq/L\n• Cl-: 113 mEq/L\n• HCO3-: 15 mEq/L\n• BUN: 42 mg/dL\n• Serum osmolality: 290 mOsm/L\n• Glucose: 54 mg/dL Which of the following statements is NOT correct?",
     "choices": {
       "A": "The anion gap is elevated",
       "B": "The osmolar gap is 18",
@@ -5856,7 +5856,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 8261,
     "title": "American Physician Institute Q261",
-    "scenario": "A 7 y.o. boy (body surface area (BSA) 0.8 m2) has sepsis with multiple organ dysfunction syndrome (MODS) and is on mechanical ventilation via a cuffed endotracheal tube (ETT) and is being sedated and paralyzed with FiO2 0.6, tidal volume (TV) 300, synchronized intermittent mandatory ventilation (SIMV) 30, positive end-expiratory pressure (PEEP) 6. The peak inspiratory pressure (PIP) is 36. One second following airway occlusion the pressure measured is 31 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 °C. ABGs: pH 7.29, PO2 105, PaCO2 34 and sat 99%. Mixed venous blood gas: pH 7.21, PO2 43, PaCO2 37 and sat 74%. CBC shows a hemoglobin of 7.6 g/dL, WBC 4 with 35% bands and a platelet count of 73,000/mm3. Cardiac output measured by thermodilution technique is 3.5 L/min, CVP is 8, pulmonary artery pressure (PAP) 36/20 (25), pulmonary artery occlusion pressure (PAOP) is 5. The pulmonary vascular resistance (in mmHg/L/min/m2) in this patient is:",
+    "scenario": "A 7 y.o. boy (body surface area (BSA) 0.8 m²) has sepsis with multiple organ dysfunction syndrome (MODS) and is on mechanical ventilation via a cuffed endotracheal tube (ETT) and is being sedated and paralyzed with FiO2 0.6, tidal volume (TV) 300, synchronized intermittent mandatory ventilation (SIMV) 30, positive end-expiratory pressure (PEEP) 6. The peak inspiratory pressure (PIP) is 36. One second following airway occlusion the pressure measured is 31 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 °C. ABGs:\n• pH: 7.29\n• PO2: 105\n• PaCO2: 34\n• Sat: 99%\nMixed venous blood gas:\n• pH: 7.21\n• PO2: 43\n• PaCO2: 37\n• Sat: 74% CBC shows:\n• Hemoglobin: 7.6 g/dL\n• WBC: 4 (35% bands)\n• Platelet count: 73,000/mm³ Cardiac output measured by thermodilution technique is 3.5 L/min.\n• CVP: 8\n• Pulmonary artery pressure (PAP): 36/20 (25)\n• Pulmonary artery occlusion pressure (PAOP): 5 The pulmonary vascular resistance (in mmHg/L/min/m²) in this patient is:",
     "choices": {
       "A": "2.4",
       "B": "3.4",
@@ -5945,7 +5945,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5322,
     "title": "American Physician Institute Q265",
-    "scenario": "An 8 y.o. boy (BSA 0.9 m2) has sepsis with MODS and is on mechanical ventilation via a cuffed ETT and is being sedated and paralyzed with FiO2 0.6, TV 220, SIMV 25, PEEP 6 with a flow rate of 30 L/min. The PIP is 36. One second following airway occlusion the pressure measured is 28 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 °C. ABGs: pH 7.29, PO2 105, PaCO2 34 and sat 99%. Mixed venous blood gas: pH 7.21, PO2 43, PaCO2 37 and sat 74%. CBC shows a hemoglobin of 7.6 g/dL, WBC 4 with 35% bands and a platelet count of 73,000/mm3. Cardiac output measured by thermodilution technique is 3.5 L/min, CVP is 8, PAP 36/20 (25), PAOP is 5. What is the static lung-chest wall compliance in this child?",
+    "scenario": "An 8 y.o. boy (BSA 0.9 m²) has sepsis with MODS and is on mechanical ventilation via a cuffed ETT and is being sedated and paralyzed with FiO2 0.6, TV 220, SIMV 25, PEEP 6 with a flow rate of 30 L/min. The PIP is 36. One second following airway occlusion the pressure measured is 28 cm H2O. Vital signs include: P 121 bpm, BP 115/56, temperature 39.6 °C. ABGs:\n• pH: 7.29\n• PO2: 105\n• PaCO2: 34\n• Sat: 99%\nMixed venous blood gas:\n• pH: 7.21\n• PO2: 43\n• PaCO2: 37\n• Sat: 74% CBC shows:\n• Hemoglobin: 7.6 g/dL\n• WBC: 4 (35% bands)\n• Platelet count: 73,000/mm³ Cardiac output measured by thermodilution technique is 3.5 L/min.\n• CVP: 8\n• PAP: 36/20 (25)\n• PAOP: 5 What is the static lung-chest wall compliance in this child?",
     "choices": {
       "A": "9 mL/cm H2O",
       "B": "10 mL/cm H2O",
@@ -6268,7 +6268,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5347,
     "title": "American Physician Institute Q281",
-    "scenario": "A 7 y.o. girl presents with several week history of polyuria, polydipsia and weight loss. She sleepy but responds to questions. Her capillary refill is 2 seconds and he has dry mucous membranes. Vitals: HR 105 bpm, BP 98/42 mmHg, RR 38 breaths/min, Temperature 37 °C. Serum glucose 784 mg/dL, pH 7.10/pCO2 25/pO2 98/HCO3 7. What is the next best step to improve this child’s metabolic condition?",
+    "scenario": "A 7 y.o. girl presents with several week history of polyuria, polydipsia and weight loss. She sleepy but responds to questions. Her capillary refill is 2 seconds and he has dry mucous membranes. Vitals: HR 105 bpm, BP 98/42 mmHg, RR 38 breaths/min, Temperature 37 °C. • Serum glucose: 784 mg/dL\n• pH: 7.10\n• pCO2: 25\n• pO2: 98\n• HCO3: 7 What is the next best step to improve this child’s metabolic condition?",
     "choices": {
       "A": "Fluid bolus of 20 mL/kg of normal saline and begin an insulin drip at 0.01 U/kg/h",
       "B": "Initiate intravenous fluids with potassium acetate",
@@ -6308,7 +6308,7 @@ export const passMachineQuestions: Question[] = [
   {
     "id": 5351,
     "title": "American Physician Institute Q283",
-    "scenario": "An 8 month-old boy admitted with dehydration has the following initial labs: serum Na 128, urine Na 20, serum Cr 2.0 and urine Cr 4.0. Following two 20 mL/kg normal saline boluses the repeat labs indicate a serum Na 130, a serum Cr of 1.5 and unchanged urine values. These values indicate which of the following?",
+    "scenario": "An 8 month-old boy admitted with dehydration has the following initial labs:\n• Serum Na: 128\n• Urine Na: 20\n• Serum Cr: 2.0\n• Urine Cr: 4.0 Following two 20 mL/kg normal saline boluses the repeat labs indicate a serum Na 130, a serum Cr of 1.5 and unchanged urine values. These values indicate which of the following?",
     "choices": {
       "A": "The presence of intrinsic renal dysfunction",
       "B": "The values are unreliable in the presence of dehydration",
