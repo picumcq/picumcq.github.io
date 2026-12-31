@@ -8,6 +8,7 @@ import { passMachineQuestions } from "./pass-machine-questions";
 import { prep2026Questions } from "./prep-2026-questions";
 import { criticalThinkingQuestions } from "./critical-thinking-questions";
 import { selfAssessment2024Questions } from "./self-assessment-2024-questions";
+import { selfAssessment2026Questions } from "./self-assessment-2026-questions";
 import { picuMcqVisualAssets } from "./picumcq-figures";
 import { prep2021VisualAssets } from "./prep-2021-figures";
 import { prep2022VisualAssets } from "./prep-2022-figures";
@@ -28169,6 +28170,7 @@ export const importedQuestions: Question[] = [
   ...prep2026Questions,
   ...criticalThinkingQuestions,
   ...selfAssessment2024Questions,
+  ...selfAssessment2026Questions,
 ];
 
 const cleanImportedText = (value: string | null | undefined, repairPdfWrapping = false) => {
@@ -28247,11 +28249,11 @@ const deduplicatedQuestions = normalizedQuestions.filter((question) => {
     ? `${question.source}|${question.id}|`
     : question.source === "PICU Critical Thinking Quiz"
     ? `${question.source}|${question.category}|`
-    : /^Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 202[23]$/.test(question.source ?? "") || question.source === "American Physician Institute 2012-2020" || question.category.startsWith("PREP 2026") || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2024"
+    : /^Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 202[23]$/.test(question.source ?? "") || question.source === "American Physician Institute 2012-2020" || question.category.startsWith("PREP 2026") || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2024" || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2026"
     ? `${question.source}|`
     : "";
   // Identical graph questions can have different answers because their figures differ.
-  const figureScope = question.category.startsWith("Study Guide") || question.source === "American Physician Institute 2012-2020" || question.category.startsWith("PREP 2026") || question.source === "PICU Critical Thinking Quiz" || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2024"
+  const figureScope = question.category.startsWith("Study Guide") || question.source === "American Physician Institute 2012-2020" || question.category.startsWith("PREP 2026") || question.source === "PICU Critical Thinking Quiz" || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2024" || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2026"
     ? `|${(question.visuals?.question ?? []).map(figure => figure.src).join("|")}`
     : "";
   const fingerprint = `${sourceScope}${question.scenario.toLowerCase()}|${Object.entries(question.choices).map(([key, value]) => `${key}:${value}`).join("|")}${figureScope}`;
