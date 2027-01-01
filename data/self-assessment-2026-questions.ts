@@ -527,43 +527,13 @@ export const selfAssessment2026Questions: Question[] = [
     "source": "Advanced Knowledge Assessment in Pediatric Critical Care 2026",
     "category": "Self Assessment 2026",
     "visuals": {
-      "choices": {
-        "A": [
-          {
-            "src": "/PICUMCQBANK/images/self-assessment-2026/q030-choice-a-p060-1.png",
-            "label": "Question 30 — Choice A",
-            "caption": "Original figure supplied with Self Assessment 2026, Question 30, choice A."
-          }
-        ],
-        "B": [
-          {
-            "src": "/PICUMCQBANK/images/self-assessment-2026/q030-choice-b-p060-2.png",
-            "label": "Question 30 — Choice B",
-            "caption": "Original figure supplied with Self Assessment 2026, Question 30, choice B."
-          }
-        ],
-        "C": [
-          {
-            "src": "/PICUMCQBANK/images/self-assessment-2026/q030-choice-c-p060-3.png",
-            "label": "Question 30 — Choice C",
-            "caption": "Original figure supplied with Self Assessment 2026, Question 30, choice C."
-          }
-        ],
-        "D": [
-          {
-            "src": "/PICUMCQBANK/images/self-assessment-2026/q030-choice-d-p060-4.png",
-            "label": "Question 30 — Choice D",
-            "caption": "Original figure supplied with Self Assessment 2026, Question 30, choice D."
-          }
-        ],
-        "E": [
-          {
-            "src": "/PICUMCQBANK/images/self-assessment-2026/q030-choice-e-p060-5.png",
-            "label": "Question 30 — Choice E",
-            "caption": "Original figure supplied with Self Assessment 2026, Question 30, choice E."
-          }
-        ]
-      }
+      "question": [
+        {
+          "src": "/PICUMCQBANK/images/self-assessment-2026/q030-question-p060-1.png",
+          "label": "Question 30 — Figure 1",
+          "caption": "Original figure or table supplied with Self Assessment 2026, Question 30."
+        }
+      ]
     }
   },
   {
